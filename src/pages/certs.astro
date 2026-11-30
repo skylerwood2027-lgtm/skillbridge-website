@@ -1,0 +1,180 @@
+---
+// Every link from the "Free certificates for every career" Reels, one section
+// per career at /certs#<career>. Pinned comments point here when the DM bot
+// has a long line, and the homepage's certs Reel cards link to their section.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteConfig from '../config.json';
+import data from '../data/certs.json';
+
+const careers = [...data.careers].sort((a, b) => b.part - a.part);
+---
+
+<BaseLayout
+  title="Free certificates for every career — SkillBridge"
+  description="Every free certificate from the SkillBridge Reels, by career: three for each, with how long they take and the age rules."
+  header="minimal"
+  footer={false}
+  newsletter={false}
+>
+  <div class="certs">
+    <div class="container certs__top">
+      <h1 class="certs__title">Free certificates for <i class="serif">every career</i>.</h1>
+      <p class="certs__lede">Three for each career from our Reels. All of them are free. Pick your career:</p>
+      <nav class="certs__jump" aria-label="Careers">
+        {careers.map((c) => <a class="certs__chip" href={`#${c.id}`}>{c.name}</a>)}
+      </nav>
+    </div>
+
+    <div class="container certs__list">
+      {
+        careers.map((c) => (
+          <section class="career" id={c.id}>
+            <p class="career__part">Part {c.part}</p>
+            <h2 class="career__name">{c.name}</h2>
+            <p class="career__for">{c.for}</p>
+            <ol class="career__courses">
+              {c.courses.map((k) => (
+                <li class="course">
+                  <a class="course__title" href={k.url} target="_blank" rel="noopener noreferrer">
+                    {k.title}
+                  </a>
+                  <p class="course__by">{k.by}</p>
+                  <p class="course__facts">{k.facts}</p>
+                  <p class="course__what">{k.what}</p>
+                </li>
+              ))}
+            </ol>
+            {'note' in c && c.note && <p class="career__note">{c.note}</p>}
+            <a class="textlink career__reel" href={c.reel} target="_blank" rel="noopener noreferrer">
+              Watch the {c.name.toLowerCase()} video
+            </a>
+          </section>
+        ))
+      }
+    </div>
+
+    <div class="certs__close">
+      <div class="container">
+        <a class="sb-btn sb-btn--ondark certs__follow" href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer">
+          Follow {siteConfig.handle} for the next career.
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .certs {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 60px);
+    overflow-x: clip;
+  }
+  .certs__top {
+    padding-block: 0.75rem 2rem;
+  }
+  .certs__title {
+    font-size: clamp(2.4rem, 10vw, 4.5rem);
+    max-width: 11em;
+  }
+  .certs__lede {
+    margin-top: 1rem;
+    max-width: 30rem;
+    color: var(--ink-70);
+  }
+  .certs__jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.1rem;
+  }
+  .certs__chip {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--ink-16);
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .certs__chip:hover {
+    border-color: currentColor;
+  }
+
+  .certs__list {
+    display: grid;
+    gap: 3rem;
+    padding-bottom: clamp(2.75rem, 2rem + 3vw, 4.5rem);
+  }
+  .career {
+    scroll-margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--ink-16);
+  }
+  .career__part {
+    color: var(--ink-70);
+    font-size: 0.94em;
+  }
+  .career__name {
+    margin-top: 0.2rem;
+    font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.4rem);
+    letter-spacing: -0.025em;
+  }
+  .career__for {
+    margin-top: 0.4rem;
+    color: var(--ink-70);
+  }
+  .career__courses {
+    display: grid;
+    gap: 1.4rem;
+    margin-top: 1.4rem;
+    padding-left: 1.4rem;
+  }
+  .course::marker {
+    font-family: var(--font-head);
+    font-weight: 700;
+  }
+  .course__title {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+    overflow-wrap: anywhere;
+  }
+  .course__by {
+    margin-top: 0.25rem;
+    font-weight: 600;
+  }
+  .course__facts {
+    margin-top: 0.2rem;
+    color: var(--ink-70);
+    font-size: 0.94em;
+  }
+  .course__what {
+    margin-top: 0.35rem;
+    max-width: 34rem;
+  }
+  .career__note {
+    margin-top: 1.2rem;
+    max-width: 34rem;
+    font-size: 0.94em;
+    color: var(--ink-70);
+  }
+  .career__reel {
+    display: inline-block;
+    margin-top: 1.1rem;
+  }
+
+  .certs__close {
+    --focus-ring: var(--blue);
+    margin-top: auto;
+    background: var(--dark);
+    padding-block: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+  }
+  .certs__follow { width: 100%; }
+  @media (min-width: 40rem) {
+    .certs__follow { width: auto; }
+  }
+</style>

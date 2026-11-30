@@ -1,0 +1,216 @@
+{
+  "_note": "The 'Free certificates for every career' Reel series. Each career's three links are the ones its DM sends, checked when that Reel was made. Add a career here when its Reel posts; /certs and the homepage Reel cards read this file.",
+  "careers": [
+    {
+      "id": "law",
+      "part": 7,
+      "name": "Law",
+      "for": "Want to be a lawyer or a police officer?",
+      "reel": "https://www.instagram.com/reel/DgWDV9jtw_t/",
+      "courses": [
+        {
+          "title": "Introduction to Litigation",
+          "by": "Mayer Brown, on Forage",
+          "facts": "1-2 hours · certificate at the end · 16+",
+          "what": "You take a pretend client's court case all the way to the closing argument.",
+          "url": "https://www.theforage.com/simulations/mayer-brown/intro-litigation-wtmm"
+        },
+        {
+          "title": "CS50 for Lawyers",
+          "by": "Harvard",
+          "facts": "About 10 weeks · free certificate once you pass all the assignments · 13+",
+          "what": "The tech that shows up in legal cases now, like privacy and cybersecurity.",
+          "url": "https://cs50.harvard.edu/law/"
+        },
+        {
+          "title": "Community Policing Defined",
+          "by": "U.S. Department of Justice",
+          "facts": "4 hours · certificate when you pass the final test · US accounts only",
+          "what": "How police team up with a neighborhood to solve problems before they turn into crimes.",
+          "url": "https://copstrainingportal.org/offering/community-policing-defined/"
+        }
+      ]
+    },
+    {
+      "id": "psychology",
+      "part": 6,
+      "name": "Psychology",
+      "for": "Want to be a therapist, a counselor or a psychologist?",
+      "reel": "https://www.instagram.com/reel/DgVS3K3pPLe/",
+      "courses": [
+        {
+          "title": "The Be There Certificate",
+          "by": "Jack.org and Born This Way Foundation",
+          "facts": "Under 2 hours · free PDF certificate · 16+",
+          "what": "What to say, and what not to say, when a friend is going through something.",
+          "url": "https://www.betherecertificate.org/"
+        },
+        {
+          "title": "Introduction to Adolescent Mental Health",
+          "by": "The Open University",
+          "facts": "24 hours · free digital badge · 13+",
+          "what": "How to tell when someone your age is struggling, and where they can get help.",
+          "url": "https://www.open.edu/openlearn/health-sports-psychology/introduction-adolescent-mental-health/content-section-overview"
+        },
+        {
+          "title": "Forensic Psychology",
+          "by": "The Open University",
+          "facts": "24 hours · free digital badge · 13+",
+          "what": "Why eyewitnesses often remember a crime wrong, and how police interview them.",
+          "url": "https://www.open.edu/openlearn/health-sports-psychology/forensic-psychology/content-section-overview"
+        }
+      ],
+      "note": "For each Open University badge, pass 2 short quizzes (you can retake them). In the US, call or text 988 if you or a friend is struggling right now."
+    },
+    {
+      "id": "finance",
+      "part": 5,
+      "name": "Finance",
+      "for": "Want to work in banking, accounting or investing?",
+      "reel": "https://www.instagram.com/reel/DgT-IkYt57f/",
+      "courses": [
+        {
+          "title": "Audit Job Simulation",
+          "by": "KPMG, on Forage",
+          "facts": "3-4 hours · certificate at the end · 16+",
+          "what": "Made for high schoolers: you play a first-year auditor checking the books of a pretend ice cream company.",
+          "url": "https://www.theforage.com/simulations/kpmg-us/audit-high-school-l4xp"
+        },
+        {
+          "title": "FRED Data Practitioner badges",
+          "by": "Federal Reserve Bank of St. Louis",
+          "facts": "7 short modules · a free digital badge for each · a parent's OK if you're under 18",
+          "what": "Finding and graphing real numbers like inflation and unemployment.",
+          "url": "https://fred.stlouisfed.org/digital-badges/fred-data-practitioner"
+        },
+        {
+          "title": "Introduction to Bookkeeping and Accounting",
+          "by": "The Open University",
+          "facts": "8 hours · free statement of participation · 13+",
+          "what": "How a business keeps track of each dollar coming in and going out.",
+          "url": "https://www.open.edu/openlearn/money-business/introduction-bookkeeping-and-accounting/content-section-overview"
+        }
+      ]
+    },
+    {
+      "id": "computer-science",
+      "part": 4,
+      "name": "Computer science",
+      "for": "Want to code, build apps or work in tech?",
+      "reel": "https://www.instagram.com/reel/DgNfD3qBm15/",
+      "courses": [
+        {
+          "title": "Intro to Programming",
+          "by": "Kaggle",
+          "facts": "5 hours · certificate at the end · a parent's OK first if you're 16 or younger",
+          "what": "Made for people who've never coded.",
+          "url": "https://www.kaggle.com/learn/intro-to-programming"
+        },
+        {
+          "title": "Introduction to Cybersecurity",
+          "by": "Cisco Networking Academy",
+          "facts": "6 hours · digital badge · check Cisco's age rules when you sign up",
+          "what": "How hackers break into accounts and what companies do to stop them.",
+          "url": "https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US"
+        },
+        {
+          "title": "CS50",
+          "by": "Harvard",
+          "facts": "About 12 weeks · the certificate is free once you pass all the assignments · free edX and GitHub accounts (13+)",
+          "what": "Harvard's intro coding class: you learn Python and make your own website.",
+          "url": "https://cs50.harvard.edu/x/"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "part": 3,
+      "name": "Healthcare",
+      "for": "Want to be a nurse, a doctor or an EMT?",
+      "reel": "https://www.instagram.com/reel/DgMAtHSxg6m/",
+      "courses": [
+        {
+          "title": "ICS 100",
+          "by": "FEMA",
+          "facts": "2 hours · certificate when you pass the final test · free Login.gov account (13+)",
+          "what": "In a disaster, hospitals and EMTs use this system so everyone knows who's in charge.",
+          "url": "https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en"
+        },
+        {
+          "title": "Human Research Protection training",
+          "by": "U.S. Department of Health and Human Services",
+          "facts": "About 5 hours · a printable certificate after each lesson · no account needed",
+          "what": "The safety rules researchers follow when they test a new treatment on real people.",
+          "url": "https://www.hhs.gov/ohrp/education-and-outreach/human-research-protection-training/human-research-protection-foundational-training/index.html"
+        },
+        {
+          "title": "Caring for Adults",
+          "by": "The Open University",
+          "facts": "15 hours · free digital badge · free OpenLearn account (13+)",
+          "what": "What caregivers and nursing aides do every day, like talking with patients and respecting their choices.",
+          "url": "https://www.open.edu/openlearn/health-sports-psychology/social-care-social-work/caring-adults/"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "part": 2,
+      "name": "Business",
+      "for": "Ever made a flyer, sold something online or had a business idea?",
+      "reel": "https://www.instagram.com/reel/DgLVqwTBpw-/",
+      "courses": [
+        {
+          "title": "Graphic Design Essentials",
+          "by": "Canva",
+          "facts": "Under an hour · certificate after a short test · 13+",
+          "what": "Making posts and graphics that don't look homemade.",
+          "url": "https://www.canva.com/design-school/courses/graphic-design-essentials/"
+        },
+        {
+          "title": "Fundamentals of Digital Marketing",
+          "by": "Google",
+          "facts": "About 40 hours, so treat it as a summer project · digital badge · 13+",
+          "what": "How a small business gets customers online, like showing up when people search.",
+          "url": "https://skillshop.exceedlms.com/student/collection/1384851"
+        },
+        {
+          "title": "Discovering Entrepreneurship",
+          "by": "Cisco Networking Academy",
+          "facts": "20 hours · digital badge · check Cisco's age rules when you sign up",
+          "what": "You practice turning your own idea into a pitch.",
+          "url": "https://www.netacad.com/courses/discovering-entrepreneurship"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "part": 1,
+      "name": "Engineering",
+      "for": "Want to be an engineer?",
+      "reel": "https://www.instagram.com/reel/DgJaJKjhXcc/",
+      "courses": [
+        {
+          "title": "MATLAB Onramp",
+          "by": "MathWorks",
+          "facts": "A couple of hours · a parent's OK to sign up if you're under 18",
+          "what": "Engineers use MATLAB to do the math behind a design and check test results.",
+          "url": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted"
+        },
+        {
+          "title": "CAD Basics",
+          "by": "Onshape",
+          "facts": "About 7 hours · certificate at the end · 13+",
+          "what": "Drawing a part in 3D before anyone builds it.",
+          "url": "https://learn.onshape.com/learn/learning-path/introduction-to-cad"
+        },
+        {
+          "title": "Intro to IoT",
+          "by": "Cisco Networking Academy",
+          "facts": "6 hours · digital badge · check Cisco's age rules when you sign up",
+          "what": "The tech that lets smart devices talk to each other, like a doorbell camera putting a video on your phone.",
+          "url": "https://www.netacad.com/courses/introduction-iot"
+        }
+      ]
+    }
+  ]
+}

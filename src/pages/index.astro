@@ -7,6 +7,7 @@ import siteConfig from '../config.json';
 import reelData from '../data/reels.json';
 import story from '../data/ourStory.json';
 import catalog from '../data/resources.json';
+import certs from '../data/certs.json';
 import { keywordNoun } from '../lib/keywords';
 
 // reels.json keeps every Reel the site links to (the /get pages use the older
@@ -19,6 +20,14 @@ const reels = [...reelData.reels]
   .sort((a, b) => viewCount(b.views) - viewCount(a.views))
   .slice(0, 5);
 const lead = reels[0];
+
+// A certs Reel's card opens its career on /certs (all 3 links) instead of Instagram.
+const code = (url: string) => url.match(/\/reel\/([^/]+)/)?.[1] ?? url;
+const certsPage = new Map(certs.careers.map((c) => [code(c.reel), `/certs#${c.id}`]));
+const reelLink = (r: { url: string }) => {
+  const page = certsPage.get(code(r.url));
+  return page ? { href: page } : { href: r.url, target: '_blank', rel: 'noopener noreferrer' };
+};
 
 // The About heading is the Our Story headline, with its one serif word.
 const [headBefore, headAfter] = story.headline.split('LinkedIn');
@@ -64,10 +73,8 @@ const published = catalog.resources.filter((r) => r.status === 'published');
         </figure>
         <a
           class="print print--reel"
-          href={lead.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`${lead.title}${lead.views ? `, ${lead.views} views` : ''}. Watch the Reel on Instagram.`}
+          {...reelLink(lead)}
+          aria-label={`${lead.title}${lead.views ? `, ${lead.views} views` : ''}. ${certsPage.has(code(lead.url)) ? 'See all 3 free certificates.' : 'Watch the Reel on Instagram.'}`}
         >
           <ReelCard reel={lead} />
         </a>
@@ -85,10 +92,12 @@ const published = catalog.resources.filter((r) => r.status === 'published');
         {
           reels.map((r) => (
             <li class="reel">
-              <a class="reel__link" href={r.url} target="_blank" rel="noopener noreferrer">
+              <a class="reel__link" {...reelLink(r)}>
                 <ReelCard reel={r} />
                 <span class="reel__title">{r.title}</span>
-                {r.keyword && (
+                {certsPage.has(code(r.url)) ? (
+                  <span class="reel__kw">See all 3 free certificates</span>
+                ) : r.keyword && (
                   <span class="reel__kw">
                     Comment <b>{r.keyword}</b> for the {keywordNoun(r.keyword)}
                   </span>
