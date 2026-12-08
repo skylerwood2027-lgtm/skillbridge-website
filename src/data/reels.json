@@ -1,16 +1,16 @@
 {
   "_readme": "Real @realskillbridge Reels. Views are read from the @realskillbridge Reels grid on Instagram on the date in viewsAsOf (rounded down); show a count only where views is not null. Thumbnails in /public/reels are 9:16 (540x960). The homepage shows these in order, and the first one is the hero card.",
   "totals": {
-    "reelViews": "3.8M+",
-    "asOf": "2026-12-06",
-    "note": "Sum of views across all 62 Reels from the Instagram API on 2026-12-06 was 3,847,032; shown rounded down."
+    "reelViews": "4M+",
+    "asOf": "2026-12-07",
+    "note": "Sum of views across all 64 Reels from the Instagram API on 2026-12-07 was 4,016,324; shown rounded down."
   },
   "reels": [
     {
       "id": "certs-healthcare",
       "title": "Free certificates: healthcare",
-      "views": "839K",
-      "viewsAsOf": "2026-12-06",
+      "views": "856K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgMAtHSxg6m/",
       "thumb": "/reels/certs-healthcare.webp",
       "keyword": "CERTS"
@@ -18,8 +18,8 @@
     {
       "id": "reel-dgwdv9jtwt",
       "title": "Free certificates for every career: law",
-      "views": "611K",
-      "viewsAsOf": "2026-12-06",
+      "views": "625K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgWDV9jtw_t/",
       "thumb": "/reels/reel-dgwdv9jtwt.webp",
       "keyword": "CERTS"
@@ -27,8 +27,8 @@
     {
       "id": "reel-dgvs3k3pple",
       "title": "Free certificates for every career: psychology",
-      "views": "572K",
-      "viewsAsOf": "2026-12-06",
+      "views": "591K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgVS3K3pPLe/",
       "thumb": "/reels/reel-dgvs3k3pple.webp",
       "keyword": "CERTS"
@@ -36,8 +36,8 @@
     {
       "id": "reel-dgtikyt57f",
       "title": "Free certificates for every career: finance",
-      "views": "337K",
-      "viewsAsOf": "2026-12-06",
+      "views": "361K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgT-IkYt57f/",
       "thumb": "/reels/reel-dgtikyt57f.webp",
       "keyword": "CERTS"
@@ -45,8 +45,8 @@
     {
       "id": "certs",
       "title": "Free certificates: engineering",
-      "views": "315K",
-      "viewsAsOf": "2026-12-06",
+      "views": "331K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgJaJKjhXcc/",
       "thumb": "/reels/certs.webp",
       "keyword": "CERTS"
@@ -54,8 +54,8 @@
     {
       "id": "certs-business",
       "title": "Free certificates: business",
-      "views": "210K",
-      "viewsAsOf": "2026-12-06",
+      "views": "215K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgLVqwTBpw-/",
       "thumb": "/reels/certs-business.webp",
       "keyword": "CERTS"
@@ -63,8 +63,8 @@
     {
       "id": "certs-computer-science",
       "title": "Free certificates: computer science",
-      "views": "192K",
-      "viewsAsOf": "2026-12-06",
+      "views": "197K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgNfD3qBm15/",
       "thumb": "/reels/certs-computer-science.webp",
       "keyword": "CERTS"
@@ -72,8 +72,8 @@
     {
       "id": "resume",
       "title": "The 10/10 high school résumé",
-      "views": "148K",
-      "viewsAsOf": "2026-12-06",
+      "views": "149K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DgEV_iNpvl5/",
       "thumb": "/reels/resume.webp",
       "keyword": "RESUME"
@@ -81,8 +81,8 @@
     {
       "id": "linkedin-noob-pro",
       "title": "LinkedIn noob vs. LinkedIn pro",
-      "views": "74K",
-      "viewsAsOf": "2026-12-06",
+      "views": "75K",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DZLdTZXyX2K/",
       "thumb": "/reels/linkedin-noob-pro.webp",
       "keyword": null
@@ -99,8 +99,8 @@
     {
       "id": "project",
       "title": "Create experience without a job",
-      "views": "3,936",
-      "viewsAsOf": "2026-12-06",
+      "views": "4,000",
+      "viewsAsOf": "2026-12-07",
       "url": "https://www.instagram.com/reel/DbT1-5wyrBv/",
       "thumb": "/reels/project.webp",
       "keyword": "PROJECT"
