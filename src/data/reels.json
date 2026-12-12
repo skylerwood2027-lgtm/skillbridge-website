@@ -1,16 +1,16 @@
 {
   "_readme": "Real @realskillbridge Reels. Views are read from the @realskillbridge Reels grid on Instagram on the date in viewsAsOf (rounded down); show a count only where views is not null. Thumbnails in /public/reels are 9:16 (540x960). The homepage shows these in order, and the first one is the hero card.",
   "totals": {
-    "reelViews": "4.6M+",
-    "asOf": "2026-12-10",
-    "note": "Sum of views across all 67 Reels from the Instagram API on 2026-12-10 was 4,677,284; shown rounded down."
+    "reelViews": "4.8M+",
+    "asOf": "2026-12-11",
+    "note": "Sum of views across all 68 Reels from the Instagram API on 2026-12-11 was 4,847,420; shown rounded down."
   },
   "reels": [
     {
       "id": "certs-healthcare",
       "title": "Free certificates: healthcare",
-      "views": "885K",
-      "viewsAsOf": "2026-12-10",
+      "views": "890K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgMAtHSxg6m/",
       "thumb": "/reels/certs-healthcare.webp",
       "keyword": "CERTS"
@@ -18,8 +18,8 @@
     {
       "id": "reel-dgwdv9jtwt",
       "title": "Free certificates for every career: law",
-      "views": "659K",
-      "viewsAsOf": "2026-12-10",
+      "views": "665K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgWDV9jtw_t/",
       "thumb": "/reels/reel-dgwdv9jtwt.webp",
       "keyword": "CERTS"
@@ -27,8 +27,8 @@
     {
       "id": "reel-dgvs3k3pple",
       "title": "Free certificates for every career: psychology",
-      "views": "631K",
-      "viewsAsOf": "2026-12-10",
+      "views": "638K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgVS3K3pPLe/",
       "thumb": "/reels/reel-dgvs3k3pple.webp",
       "keyword": "CERTS"
@@ -36,8 +36,8 @@
     {
       "id": "reel-dgtikyt57f",
       "title": "Free certificates for every career: finance",
-      "views": "416K",
-      "viewsAsOf": "2026-12-10",
+      "views": "420K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgT-IkYt57f/",
       "thumb": "/reels/reel-dgtikyt57f.webp",
       "keyword": "CERTS"
@@ -45,8 +45,8 @@
     {
       "id": "certs",
       "title": "Free certificates: engineering",
-      "views": "368K",
-      "viewsAsOf": "2026-12-10",
+      "views": "376K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgJaJKjhXcc/",
       "thumb": "/reels/certs.webp",
       "keyword": "CERTS"
@@ -54,8 +54,8 @@
     {
       "id": "certs-business",
       "title": "Free certificates: business",
-      "views": "232K",
-      "viewsAsOf": "2026-12-10",
+      "views": "236K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgLVqwTBpw-/",
       "thumb": "/reels/certs-business.webp",
       "keyword": "CERTS"
@@ -63,8 +63,8 @@
     {
       "id": "certs-computer-science",
       "title": "Free certificates: computer science",
-      "views": "216K",
-      "viewsAsOf": "2026-12-10",
+      "views": "220K",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DgNfD3qBm15/",
       "thumb": "/reels/certs-computer-science.webp",
       "keyword": "CERTS"
@@ -99,8 +99,8 @@
     {
       "id": "project",
       "title": "Create experience without a job",
-      "views": "4,221",
-      "viewsAsOf": "2026-12-10",
+      "views": "4,260",
+      "viewsAsOf": "2026-12-11",
       "url": "https://www.instagram.com/reel/DbT1-5wyrBv/",
       "thumb": "/reels/project.webp",
       "keyword": "PROJECT"
