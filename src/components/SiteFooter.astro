@@ -14,6 +14,7 @@ const socials = [
 <footer class="site-footer">
   <div class="container site-footer__inner">
     <Logo variant="white" href="/" />
+    <div class="site-footer__middle">
     <nav class="site-footer__links" aria-label="Footer">
       <ul class="site-footer__group">
         {
@@ -29,6 +30,8 @@ const socials = [
         <li><a href="/our-story">Our story</a></li>
       </ul>
     </nav>
+      <a class="site-footer__contact" href="mailto:support@joinskillbridge.com">Partnerships: support@joinskillbridge.com</a>
+    </div>
     <p class="site-footer__copy">© {year} SkillBridge</p>
   </div>
 </footer>
@@ -63,6 +66,25 @@ const socials = [
     text-decoration: none;
   }
   .site-footer__group a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.35em;
+  }
+  .site-footer__middle {
+    display: grid;
+    justify-items: start;
+    gap: 0.25rem;
+  }
+  .site-footer__contact {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .site-footer__contact:hover {
     color: var(--blue);
     text-decoration: underline;
     text-decoration-thickness: 2px;
