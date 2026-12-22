@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/thinkneuro",
+      "destination": "https://www.thinkneuro.org/access-application-tn30977080",
+      "permanent": false
+    }
+  ]
+}
