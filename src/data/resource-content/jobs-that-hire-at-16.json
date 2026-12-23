@@ -1,0 +1,82 @@
+{
+  "slug": "jobs-that-hire-at-16",
+  "title": "3 Jobs That Hire at 16",
+  "subtitle": "The pay, the age rules, and where to apply. None of them are fast food.",
+  "fromVideo": "From the video: 3 jobs that hire at 16",
+  "intro": "We read each posting on December 19, 2026. Pay and age rules depend on where you live, so use these as examples and check the posting near you.",
+  "rulePosition": "bottom",
+  "rule": {
+    "title": "Before you apply",
+    "items": [
+      "Search your city’s name and “lifeguard jobs” or “caddie program” to find the ones near you.",
+      "Read the age line first. Some roles at the same place are 18+.",
+      "Ask your school about a work permit. Some states require one if you’re under 18."
+    ]
+  },
+  "entries": [
+    {
+      "n": "1",
+      "provider": "City pools and state beaches",
+      "title": "Lifeguard",
+      "lead": "The postings we found pay about $15 to $27 an hour.",
+      "items": [
+        "Some cities hire at 16. Check the age rule in your city.",
+        "You need a lifeguard certification first.",
+        "Wichita starts at $14.86. San Diego pays $22.20 to $26.73 and also asks for a swim instructor certificate. Massachusetts state beaches paid $22 to $27 in 2026."
+      ],
+      "note": "One city we found discounts the class. In Round Rock, Texas, it’s $75 if you commit to work the full season, and $215 on its own.",
+      "action": {
+        "label": "Find a lifeguard class",
+        "url": "https://www.redcross.org/take-a-class/lifeguarding"
+      }
+    },
+    {
+      "n": "2",
+      "provider": "Vail Resorts",
+      "title": "Ski resort jobs",
+      "lead": "Starting pay is $20 an hour for jobs like instructor, shop and restaurant crew.",
+      "items": [
+        "Many of these roles take 16-year-olds.",
+        "Employees get a free ski and snowboard pass.",
+        "These are winter season jobs, and you need a way to get to the mountain."
+      ],
+      "note": "Some roles, like lift operator, are 18+. In tipped jobs, the $20 includes tips.",
+      "action": {
+        "label": "See Vail Resorts jobs",
+        "url": "https://jobs.vailresortscareers.com/"
+      }
+    },
+    {
+      "n": "3",
+      "provider": "Arizona Caddie & Leadership Academy",
+      "title": "Golf caddie",
+      "lead": "This Phoenix program pays $60 for each 18-hole round, plus tips.",
+      "items": [
+        "For students 14 and older.",
+        "It runs from November to May.",
+        "You carry a golfer’s bag for 18 holes."
+      ],
+      "action": {
+        "label": "Open the Academy’s page",
+        "url": "https://azcaddieandleadershipacademy.org/"
+      }
+    },
+    {
+      "n": "+",
+      "provider": "Evans Scholars Foundation",
+      "title": "The caddie scholarship",
+      "lead": "The Evans Scholarship covers full college tuition and housing for caddies.",
+      "items": [
+        "Caddie regularly for at least two years.",
+        "Finish junior year with above a B average in college prep classes.",
+        "Show financial need and strong character."
+      ],
+      "action": {
+        "label": "Read about the Evans Scholarship",
+        "url": "https://wgaesf.org/"
+      }
+    }
+  ],
+  "verified": "2026-12-19",
+  "verifyNote": "Pay, ages and openings change every season, so read the current posting before you apply."
+}

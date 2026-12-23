@@ -59,6 +59,88 @@
   ],
   "resources": [
     {
+      "id": "free-pro-tools-for-high-schoolers",
+      "slug": "free-pro-tools-for-high-schoolers",
+      "status": "published",
+      "title": "3 Pro Tools High Schoolers Get Free",
+      "description": "AutoCAD, the GitHub Student Developer Pack and Figma Professional: how to get each one free and what you need to apply.",
+      "outcome": "You leave knowing which tool to start with and what to have ready.",
+      "category": "toolkit",
+      "format": "pdf",
+      "action": {
+        "label": "Download the guide",
+        "url": "/resources/free-pro-tools-for-high-schoolers.pdf",
+        "download": true
+      },
+      "friction": [
+        "no-account"
+      ],
+      "source": {
+        "kind": "creator-flow-job",
+        "job": "content/batches/2026-12-19-free-for-students/SCRIPT v2.txt",
+        "content": "src/data/resource-content/free-pro-tools-for-high-schoolers.json",
+        "generator": "scripts/build-resource-pdfs.mjs"
+      },
+      "lastVerified": "2026-12-19",
+      "cta": {
+        "keyword": "TOOLS",
+        "videoJobId": "2026-12-19-free-for-students"
+      },
+      "featured": false,
+      "latest": true,
+      "group": "skills",
+      "bestFor": "You want pro software for free",
+      "searchTerms": [
+        "free software",
+        "student discount",
+        "autocad",
+        "github",
+        "copilot",
+        "figma"
+      ]
+    },
+    {
+      "id": "jobs-that-hire-at-16",
+      "slug": "jobs-that-hire-at-16",
+      "status": "published",
+      "title": "3 Jobs That Hire at 16",
+      "description": "Lifeguard, ski resort and golf caddie jobs: the pay, the age rules and where to apply.",
+      "outcome": "You leave with three jobs to look up near you.",
+      "category": "applying",
+      "format": "pdf",
+      "action": {
+        "label": "Download the guide",
+        "url": "/resources/jobs-that-hire-at-16.pdf",
+        "download": true
+      },
+      "friction": [
+        "no-account"
+      ],
+      "source": {
+        "kind": "creator-flow-job",
+        "job": "content/batches/2026-12-19-jobs-at-16/SCRIPT v2.txt",
+        "content": "src/data/resource-content/jobs-that-hire-at-16.json",
+        "generator": "scripts/build-resource-pdfs.mjs"
+      },
+      "lastVerified": "2026-12-19",
+      "cta": {
+        "keyword": "JOBS",
+        "videoJobId": "2026-12-19-jobs-at-16"
+      },
+      "featured": false,
+      "latest": true,
+      "group": "experience",
+      "bestFor": "You want a first job at 16",
+      "searchTerms": [
+        "jobs at 16",
+        "first job",
+        "lifeguard",
+        "caddie",
+        "teen jobs",
+        "evans scholarship"
+      ]
+    },
+    {
       "id": "scholarships-if-your-gpa-isnt-a-4",
       "slug": "scholarships-if-your-gpa-isnt-a-4",
       "status": "published",
