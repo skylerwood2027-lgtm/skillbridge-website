@@ -54,13 +54,13 @@
     {
       "n": "4",
       "title": "Reach out directly",
-      "lead": "Outreach is not begging. You are introducing yourself and explaining why their work interests you. Keep it short and stop after these three things.",
+      "lead": "Say how you're connected and ask for 10 minutes, not an internship.",
       "items": [
-        "Who are you?",
-        "Why are you reaching out to this person in particular?",
-        "What are you hoping to learn or help with?"
+        "If your parents know them: \"Hi [Name], I'm [your name]. My [mom/dad], [their name], said you'd be a good person to ask about [their field]. I'm curious how you got into it. Would you have 10 minutes for a quick call?\"",
+        "If they went to your school: \"Hi [Name], I'm a [grade] at [school] and saw you went here too. I'm curious how you got into [their job]. Would you have 10 minutes for a quick call?\"",
+        "No connection? Name one thing about their work instead."
       ],
-      "note": "Here is an example. Hi [Name], I'm a junior at [school] and I've been following [specific work of theirs]. I want to learn how [field] works day to day. Would you be open to a 10-minute call, or to having a student help out this summer?",
+      "note": "On the call, ask: \"If you were in my position, how would you spend this summer?\"",
       "warn": "If you plan to meet someone you do not know, tell a parent or guardian first and keep it to a video call or a public place.",
       "action": {
         "label": "Get the networking questions",
