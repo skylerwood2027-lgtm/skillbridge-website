@@ -1,6 +1,66 @@
 {
-  "_note": "The 'Free certificates for every career' Reel series. Each career's three links are the ones its DM sends, checked when that Reel was made. Add a career here when its Reel posts; /certs and the homepage Reel cards read this file.",
+  "_note": "The 'Free certificates for every career' Reel series. Each career's three links are the ones its DM sends, checked when that Reel was made. Add a career before its Reel posts (the DM button opens its section) and add \"reel\" once it's up; /certs and the homepage Reel cards read this file.",
   "careers": [
+    {
+      "id": "animals",
+      "part": 9,
+      "name": "Animals",
+      "for": "Want to be a vet, a zookeeper or a wildlife biologist?",
+      "courses": [
+        {
+          "title": "eBird Essentials",
+          "by": "Cornell Lab of Ornithology",
+          "facts": "About 3 hours · certificate at the end · 13+",
+          "what": "How to find birds near you and report what you see, so scientists can use it to help protect them.",
+          "url": "https://academy.allaboutbirds.org/product/ebird-essentials/"
+        },
+        {
+          "title": "Animals in Disasters",
+          "by": "FEMA",
+          "facts": "4 hours · certificate when you pass the final test · 13+",
+          "what": "What disasters do to animals, and how owners can get ready.",
+          "url": "https://training.fema.gov/is/courseoverview.aspx?code=IS-10.a&lang=en"
+        },
+        {
+          "title": "Ecology and Ecosystems",
+          "by": "The Open University",
+          "facts": "5 hours · free statement of participation · 13+",
+          "what": "How scientists study the places where animals live, and how people are changing them.",
+          "url": "https://www.open.edu/openlearn/nature-environment/environmental-studies/introducing-the-environment-ecology-and-ecosystems/content-section-0"
+        }
+      ],
+      "note": "For the FEMA course, get your free FEMA student ID first. Cornell also sells education credits; you can skip those, the certificate is free without them."
+    },
+    {
+      "id": "teaching",
+      "part": 8,
+      "name": "Teaching",
+      "for": "Want to be a teacher, a coach or work with kids?",
+      "courses": [
+        {
+          "title": "Coach Beyond: Youth Coaching",
+          "by": "Ohio State's LiFEsports, on NFHS Learn",
+          "facts": "1 hour · certificate at the end · free account",
+          "what": "How to plan a practice for kids that's safe and fun.",
+          "url": "https://www.nfhslearn.com/courses/coaching-youth-sports"
+        },
+        {
+          "title": "Supporting Children's Development",
+          "by": "The Open University",
+          "facts": "15 hours · free digital badge · 13+",
+          "what": "How kids learn and why they act the way they do, from preschool to high school.",
+          "url": "https://www.open.edu/openlearn/education-development/childhood-youth/supporting-childrens-development/content-section-overview"
+        },
+        {
+          "title": "Teaching Mathematics",
+          "by": "The Open University",
+          "facts": "24 hours · free digital badge · 13+",
+          "what": "Where kids get confused in math and how to explain it better.",
+          "url": "https://www.open.edu/openlearn/education-development/teaching-mathematics/content-section-overview"
+        }
+      ],
+      "note": "For each Open University badge, make a free account before you start and pass the quizzes."
+    },
     {
       "id": "law",
       "part": 7,

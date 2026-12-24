@@ -45,9 +45,11 @@ const careers = [...data.careers].sort((a, b) => b.part - a.part);
               ))}
             </ol>
             {'note' in c && c.note && <p class="career__note">{c.note}</p>}
+            {'reel' in c && c.reel && (
             <a class="textlink career__reel" href={c.reel} target="_blank" rel="noopener noreferrer">
               Watch the {c.name.toLowerCase()} video
             </a>
+            )}
           </section>
         ))
       }

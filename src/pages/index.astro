@@ -23,7 +23,7 @@ const lead = reels[0];
 
 // A certs Reel's card opens its career on /certs (all 3 links) instead of Instagram.
 const code = (url: string) => url.match(/\/reel\/([^/]+)/)?.[1] ?? url;
-const certsPage = new Map(certs.careers.map((c) => [code(c.reel), `/certs#${c.id}`]));
+const certsPage = new Map(certs.careers.flatMap((c) => ('reel' in c && c.reel ? [[code(c.reel), `/certs#${c.id}`] as const] : [])));
 const reelLink = (r: { url: string }) => {
   const page = certsPage.get(code(r.url));
   return page ? { href: page } : { href: r.url, target: '_blank', rel: 'noopener noreferrer' };
