@@ -9,7 +9,7 @@ const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
 ---
 
 <section class="hsec fb" id="feedback" data-page={page} data-url={siteConfig.feedbackUrl} hidden>
-  <h2 class="hsec__name" id="fb-q">Was this useful?</h2>
+  <h2 class="hsec__name" id="fb-q">Was this page useful?</h2>
   <div class="fb__votes" role="group" aria-labelledby="fb-q">
     {votes.map(([value, label]) => (
       <button type="button" class="sb-btn sb-btn--secondary fb__vote" data-vote={value} aria-pressed="false">{label}</button>
@@ -21,7 +21,7 @@ const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
     <button class="sb-btn sb-btn--primary">Send</button>
   </form>
   <p class="fb__status" role="status"></p>
-  <p class="fb__fine">You don't need to give a name. We count answers and copy taps, and we might quote what you write.</p>
+  <p class="fb__fine">This is fully anonymous. We count answers and copy taps, and we might quote what you write.</p>
 </section>
 
 <style>
