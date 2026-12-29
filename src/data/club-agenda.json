@@ -173,6 +173,14 @@
     "Thank you again. We're looking forward to meeting you!",
     "[your name]\n[club name], [school]"
   ],
+  "speakerList": [
+    "Hi [Mr. or Ms. last name],",
+    "Thank you so much for agreeing to speak to our club on [day]. A lot of our members are interested in [their field], and we're excited to hear about your work. Here's the plan for the meeting:",
+    "• [time]: We introduce you\n• [time] to [time]: You speak for about 20 minutes, with some time for questions\n• [time] to [time]: Everyone does [activity], and we'd love for you to stay for it if you have time",
+    "We'll be in [room]. When you arrive, please check in at the front office and I'll meet you there. We have a projector if you'd like to use slides, and you can reach me at [number] if you have any questions.",
+    "Thank you again. We're looking forward to meeting you!",
+    "[your name]\n[club name], [school]"
+  ],
   "form": {
     "why": "Put the link or a QR code on your last slide so people do it before they leave. All 21 people who answered our first one said the meeting was useful, but 16 said it was long. That's why we cut the talk.",
     "questions": [

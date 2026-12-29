@@ -73,10 +73,13 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
     <h2 class="hsec__name">Messaging your guest speaker</h2>
     <p class="hsec__why">Write it in your own words and send it a few days before. These are the important things to keep in mind:</p>
     <ul class="tips">{data.speakerTips.map((t) => <li><strong>{t.tip}</strong> {t.why}</li>)}</ul>
-    <h3 class="msg__label">Example message</h3>
-    <p class="msg__why">Here's one way to say it. Change anything that doesn't sound like you.</p>
+    <h3 class="msg__label">Example with a bulleted agenda</h3>
+    <p class="msg__why">This one is easier to skim. Change anything that doesn't sound like you.</p>
+    <div class="msg">{data.speakerList.map((t) => <p>{t}</p>)}</div>
+    <CopyButton text={data.speakerList.join("\n\n")} label="Copy this example" />
+    <h3 class="msg__label">Example in paragraphs</h3>
     <div class="msg">{data.speaker.map((t) => <p>{t}</p>)}</div>
-    <CopyButton text={data.speaker.join("\n\n")} label="Copy the example" />
+    <CopyButton text={data.speaker.join("\n\n")} label="Copy this example" />
   </section>
 
   <section class="hsec" id="form">
