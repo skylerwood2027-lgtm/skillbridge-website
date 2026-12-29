@@ -1,5 +1,5 @@
 {
-  "_note": "The page the club Reel's DM opens (/club). It has to match the Reel: talking stops at 20 to 25 minutes, then an activity, candy for answers, Google Form at the end. Meetings of 45 minutes or more get a 2 to 3 minute break where people just talk (Skyler, 2026-12-28). Only the first three activities are ones Skyler's club ran, so the page says so. Wording rules: ADD-A-RESOURCE.md, 'How it should sound'.",
+  "_note": "The page the club Reel's DM opens (/club). It has to match the Reel: talking stops at 20 to 25 minutes, then an activity, candy for answers, Google Form at the end. Meetings of 45 minutes or more get a 2 to 3 minute break where people just talk (Skyler, 2026-12-28). 'activities' are the ones Skyler's club ran; 'otherActivities' are ideas it hasn't run, so keep them apart. The speaker message is an example, not a script; 'speakerTips' is the part that matters (Skyler, 2026-12-29). Wording rules: ADD-A-RESOURCE.md, 'How it should sound'.",
   "agendas": [
     {
       "id": "30",
@@ -112,6 +112,7 @@
       "note": "If you have 70 or 90 minutes, make the activity longer and leave the talk at 25. Our first meeting was a 70-minute talk, and we lost the room after 20."
     }
   ],
+  "activitiesNote": "We run a professional career skills club for high schoolers, and these are activities we did at our own meetings. If your club is about something else, swap in whatever your members came to do.",
   "activities": [
     {
       "club": "Fix a resume",
@@ -119,12 +120,15 @@
     },
     {
       "club": "Sell something",
-      "what": "Teams get 20 minutes to come up with a pitch for a random object, or 15 if your meeting's an hour. Then they pitch it to the room. Our speaker picked the winner, and that team got a gift card."
+      "what": "Teams get 20 minutes to come up with a pitch for a product, real or made up, or 15 if your meeting's an hour. Then they pitch it to the room. Our speaker picked the winner, and that team got a gift card."
     },
     {
       "club": "Negotiate",
       "what": "Put people in pairs. One person asks for something normal, like a later curfew, and the other one says no. After a few minutes they switch."
-    },
+    }
+  ],
+  "otherActivitiesNote": "We haven't run these two. They're ideas for other kinds of clubs.",
+  "otherActivities": [
     {
       "club": "Debate",
       "what": "Give each pair a topic and two minutes to get ready. They each argue for two minutes, then switch sides and do it again."
@@ -134,13 +138,40 @@
       "what": "Give each team 20 sticks of spaghetti, a yard of tape, a yard of string and a marshmallow. They have about 15 minutes to build the tallest tower that holds the marshmallow on top."
     }
   ],
-  "activitiesNote": "We've done the first three at our club. The last two are for other kinds of clubs.",
+  "speakerTips": [
+    {
+      "tip": "Thank them first.",
+      "why": "They're taking time out of their day to come talk to you."
+    },
+    {
+      "tip": "Tell them why you asked them.",
+      "why": "One line about their job, or what your members want to learn from them."
+    },
+    {
+      "tip": "Give them the details.",
+      "why": "The day, the start and end time, the room, where to check in, and whether there's a projector."
+    },
+    {
+      "tip": "Tell them how long they have.",
+      "why": "Keep it to 20 to 25 minutes, and say so early so they can plan for it."
+    },
+    {
+      "tip": "Ask them to leave room for questions.",
+      "why": "Examples and stories from their job help too. Ask nicely, because they're doing you a favor."
+    },
+    {
+      "tip": "Invite them to stay for the activity.",
+      "why": "Tell them what it is so they know what they'd be joining."
+    }
+  ],
   "speaker": [
-    "Hi [name],",
-    "Thanks again for coming in on [day]. The meeting starts at [time], and you'd talk from about [time] to [time].",
-    "People zone out if it's slides the whole time, so could you stop once or twice to ask them something or show them an example? When you're done, everyone's going to [activity]. You're welcome to stay and walk around.",
-    "We have a projector if you want it. Text me at [number] if anything comes up.",
-    "[your name]"
+    "Hi [Mr. or Ms. last name],",
+    "Thank you so much for agreeing to speak to our club on [day]. A lot of our members are interested in [their field], and we're excited to hear about your work.",
+    "The meeting is in [room] from [time] to [time], and you'll have about 20 minutes to speak. Our members usually have a lot of questions, so it would be great if you could leave some time for them. Any stories or examples from your job would be helpful too.",
+    "Afterward, everyone will be doing [activity]. We'd love for you to stay for it if you have time.",
+    "When you arrive, please check in at the front office and I'll meet you there. We have a projector if you'd like to use slides. If you have any questions before then, you can reach me at [number].",
+    "Thank you again. We're looking forward to meeting you!",
+    "[your name]\n[club name], [school]"
   ],
   "form": {
     "why": "Put the link or a QR code on your last slide so people do it before they leave. All 21 people who answered our first one said the meeting was useful, but 16 said it was long. That's why we cut the talk.",

@@ -18,6 +18,7 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
   jump={[
     ...data.agendas.map((a) => ({ id: `min-${a.id}`, label: a.name })),
     { id: 'activities', label: 'Activities' },
+    { id: 'speaker', label: 'Guest speaker' },
     { id: 'form', label: 'Google Form' },
   ]}
   follow={`Follow ${siteConfig.handle} for part 2: getting people to show up.`}
@@ -53,20 +54,29 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
   }
 
   <section class="hsec" id="activities">
-    <h2 class="hsec__name">Activities</h2>
+    <h2 class="hsec__name">Hands-on activities</h2>
     <p class="hsec__why">{data.activitiesNote}</p>
     <dl class="acts">
       {data.activities.map((x) => (
         <div><dt>{x.club}</dt><dd>{x.what}</dd></div>
       ))}
     </dl>
+    <p class="hsec__why acts__other">{data.otherActivitiesNote}</p>
+    <dl class="acts">
+      {data.otherActivities.map((x) => (
+        <div><dt>{x.club}</dt><dd>{x.what}</dd></div>
+      ))}
+    </dl>
   </section>
 
   <section class="hsec" id="speaker">
-    <h2 class="hsec__name">Message for your speaker</h2>
-    <p class="hsec__why">Send this a few days before, and give them 20 to 25 minutes at most.</p>
+    <h2 class="hsec__name">Messaging your guest speaker</h2>
+    <p class="hsec__why">Write it in your own words and send it a few days before. These are the important things to keep in mind:</p>
+    <ul class="tips">{data.speakerTips.map((t) => <li><strong>{t.tip}</strong> {t.why}</li>)}</ul>
+    <h3 class="msg__label">Example message</h3>
+    <p class="msg__why">Here's one way to say it. Change anything that doesn't sound like you.</p>
     <div class="msg">{data.speaker.map((t) => <p>{t}</p>)}</div>
-    <CopyButton text={data.speaker.join("\n\n")} label="Copy the message" />
+    <CopyButton text={data.speaker.join("\n\n")} label="Copy the example" />
   </section>
 
   <section class="hsec" id="form">
@@ -133,6 +143,24 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
   }
   .acts dd { margin: 0.25rem 0 0; }
 
+  .acts__other { margin-top: 2rem; }
+
+  .tips {
+    display: grid;
+    gap: 0.7rem;
+    margin-top: 1.2rem;
+    padding-left: 1.2rem;
+    max-width: 36rem;
+  }
+  .msg__label {
+    margin-top: 1.8rem;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.015em;
+  }
+  .msg__why { margin-top: 0.25rem; }
+  .msg p { white-space: pre-line; }
   .msg {
     display: grid;
     gap: 0.85rem;
