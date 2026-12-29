@@ -42,7 +42,7 @@ const reel = reelData.reels.find((r) => r.keyword === keyword);
 // to the same group.
 const at = catalog.resources.indexOf(resource);
 const others = [...catalog.resources.slice(at + 1), ...catalog.resources.slice(0, at)].filter(
-  (r) => r.status === 'published' && r.action?.url?.startsWith('/'),
+  (r) => r.status === 'published' && r.action?.url?.startsWith('/') && r.format !== 'page',
 );
 const next = others.find((r) => r.category === resource.category) ?? others.find((r) => r.group === resource.group);
 ---

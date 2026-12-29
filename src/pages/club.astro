@@ -1,0 +1,154 @@
+---
+// Meeting agendas from the "How to grow your high school club" Reel. The DM for
+// CLUB opens this. The bar on each agenda is drawn to scale: one flex unit per
+// minute, so you can see how little of the meeting is someone talking.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/club-agenda.json';
+
+const plain = (a: (typeof data.agendas)[number]) =>
+  [`Meeting agenda (${a.name})`, ...a.rows.map((r) => `${r.from}-${r.to}: ${r.what}`)].join('\n');
+const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
+---
+
+<HandoutPage
+  title="Meeting agendas for your high school club — SkillBridge"
+  description="Agendas for 30, 50 and 60 minute high school club meetings, with activities to run and a Google Form to send at the end."
+  jump={[
+    ...data.agendas.map((a) => ({ id: `min-${a.id}`, label: a.name })),
+    { id: 'activities', label: 'Activities' },
+    { id: 'form', label: 'Google Form' },
+  ]}
+  follow={`Follow ${siteConfig.handle} for part 2: getting people to show up.`}
+>
+  <Fragment slot="title">Meeting agendas for your <i class="serif">high school club</i>.</Fragment>
+  <Fragment slot="lede">
+    Pick how long your meeting is. The talking stops at 25 minutes at most, and then everyone does something with it.
+  </Fragment>
+
+  {
+    data.agendas.map((a) => (
+      <section class="hsec" id={`min-${a.id}`}>
+        <h2 class="hsec__name">{a.name}</h2>
+        <div class="bar" aria-hidden="true">
+          {a.rows.map((r) => (
+            <span class={`bar__seg bar__seg--${r.kind}`} style={`flex-grow:${r.to - r.from}`}>
+              {r.kind === 'talk' ? 'Talk' : r.kind === 'do' && r.to - r.from > 10 ? 'Activity' : ''}
+            </span>
+          ))}
+        </div>
+        <ol class="rows">
+          {a.rows.map((r) => (
+            <li class="rows__row">
+              <span class="rows__time">{r.from}–{r.to}</span>
+              <span>{r.what}</span>
+            </li>
+          ))}
+        </ol>
+        {a.note && <p class="hsec__note">{a.note}</p>}
+        <CopyButton text={plain(a)} label="Copy this agenda" />
+      </section>
+    ))
+  }
+
+  <section class="hsec" id="activities">
+    <h2 class="hsec__name">Activities</h2>
+    <dl class="acts">
+      {data.activities.map((x) => (
+        <div><dt>{x.club}</dt><dd>{x.what}</dd></div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="hsec" id="speaker">
+    <h2 class="hsec__name">Message for your speaker</h2>
+    <p class="hsec__why">Send this before the meeting so they plan for 20 to 25 minutes.</p>
+    <p class="msg">{data.speaker}</p>
+    <CopyButton text={data.speaker} label="Copy the message" />
+  </section>
+
+  <section class="hsec" id="form">
+    <h2 class="hsec__name">Google Form</h2>
+    <p class="hsec__why">{data.form.why}</p>
+    <ol class="qs">{data.form.questions.map((q) => <li>{q}</li>)}</ol>
+    <CopyButton text={form} label="Copy the questions" />
+  </section>
+</HandoutPage>
+
+<style>
+  .bar {
+    display: flex;
+    gap: 2px;
+    margin-top: 1.1rem;
+    max-width: 40rem;
+  }
+  .bar__seg {
+    flex-basis: 0;
+    min-width: 0;
+    height: 2.4rem;
+    display: grid;
+    place-items: center;
+    font-weight: 600;
+    font-size: 0.94em;
+    background: var(--ink-16);
+    overflow: hidden;
+  }
+  .bar__seg:first-child { border-radius: 4px 0 0 4px; }
+  .bar__seg:last-child { border-radius: 0 4px 4px 0; }
+  .bar__seg--talk { background: var(--blue); color: var(--ink); }
+  .bar__seg--do { background: var(--navy); color: var(--white); }
+
+  .rows {
+    list-style: none;
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1.2rem;
+    padding: 0;
+    max-width: 40rem;
+  }
+  .rows__row {
+    display: grid;
+    grid-template-columns: 4.2rem minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+  .rows__time {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .acts {
+    display: grid;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+    max-width: 36rem;
+  }
+  .acts dt {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.015em;
+  }
+  .acts dd { margin: 0.25rem 0 0; }
+
+  .msg {
+    margin-top: 1.2rem;
+    max-width: 40rem;
+    padding: 1.15rem;
+    background: var(--white);
+    border: 1px solid var(--ink-16);
+    border-radius: 6px;
+  }
+  .qs {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+    padding-left: 1.4rem;
+    max-width: 36rem;
+  }
+  .qs li::marker {
+    font-family: var(--font-head);
+    font-weight: 700;
+  }
+</style>

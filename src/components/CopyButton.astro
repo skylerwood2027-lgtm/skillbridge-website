@@ -1,0 +1,33 @@
+---
+// Copies `text` to the clipboard. Falls back to a prompt with the text selected,
+// because Instagram's in-app browser can refuse clipboard access.
+interface Props { text: string; label: string }
+const { text, label } = Astro.props;
+---
+
+<button type="button" class="sb-btn sb-btn--primary copybtn" data-copy={text} data-label={label}>
+  <span aria-live="polite">{label}</span>
+</button>
+
+<style>
+  .copybtn { width: 100%; }
+  @media (min-width: 30rem) {
+    .copybtn { width: auto; min-width: 14rem; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => {
+    const out = b.querySelector('span')!;
+    b.addEventListener('click', async () => {
+      const text = b.dataset.copy!;
+      try {
+        await navigator.clipboard.writeText(text);
+        out.textContent = 'Copied';
+        setTimeout(() => (out.textContent = b.dataset.label!), 1800);
+      } catch {
+        window.prompt('Copy this:', text);
+      }
+    });
+  });
+</script>

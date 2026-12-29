@@ -2,6 +2,10 @@
   "_readme": "CANONICAL SkillBridge resource catalog — the single source of truth. The website renders it, `npm run resources:check` validates it, and `npm run resources:sync` writes a verified snapshot into the content repo for Creator Flow CTA validation. Never hand-edit the snapshot. Only `status: published` items render in production.",
   "updated": "2026-11-22",
   "formats": {
+    "page": {
+      "label": "Web page",
+      "action": "Open the page"
+    },
     "pdf": {
       "label": "PDF",
       "action": "Download PDF"
@@ -58,6 +62,75 @@
     }
   ],
   "resources": [
+    {
+      "id": "club-meeting-agendas",
+      "slug": "club-meeting-agendas",
+      "status": "published",
+      "title": "High School Club Meeting Agendas",
+      "description": "Agendas for 30, 50 and 60 minute meetings, activities to run, a message for your speaker and the Google Form questions to send after.",
+      "outcome": "You can run your next meeting from the agenda that fits your time.",
+      "category": "experience",
+      "format": "page",
+      "action": {
+        "label": "Open the agendas",
+        "url": "/club"
+      },
+      "friction": [
+        "no-account"
+      ],
+      "source": {
+        "kind": "verified-site-content",
+        "content": "src/data/club-agenda.json"
+      },
+      "lastVerified": "2026-12-28",
+      "cta": null,
+      "featured": false,
+      "latest": true,
+      "group": "experience",
+      "bestFor": "You run a high school club",
+      "searchTerms": [
+        "club",
+        "meeting agenda",
+        "club president",
+        "guest speaker",
+        "activities"
+      ]
+    },
+    {
+      "id": "sat-coach-prompts",
+      "slug": "sat-coach-prompts",
+      "status": "published",
+      "title": "SAT Coach Prompts for Claude and ChatGPT",
+      "description": "Two prompts that time you on hard SAT questions, find the mistake you keep making and drill it, with the setup steps.",
+      "outcome": "You can set up an AI SAT coach with official questions.",
+      "category": "ai",
+      "format": "page",
+      "action": {
+        "label": "Open the prompts",
+        "url": "/sat"
+      },
+      "friction": [
+        "account-required"
+      ],
+      "source": {
+        "kind": "verified-site-content",
+        "content": "src/data/sat-prompts.json"
+      },
+      "lastVerified": "2026-12-28",
+      "cta": null,
+      "featured": false,
+      "latest": true,
+      "group": "skills",
+      "bestFor": "You're studying for the SAT",
+      "searchTerms": [
+        "sat",
+        "digital sat",
+        "claude",
+        "chatgpt",
+        "test prep",
+        "question bank"
+      ]
+    },
     {
       "id": "free-pro-tools-for-high-schoolers",
       "slug": "free-pro-tools-for-high-schoolers",

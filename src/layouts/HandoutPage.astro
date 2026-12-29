@@ -1,0 +1,106 @@
+---
+// A page a Reel's DM opens when the thing we give out is text to copy, not a
+// file. Same shape as /certs: big title, jump links, hairline sections, and the
+// dark band back to Instagram. Used by /sat and /club.
+import BaseLayout from './BaseLayout.astro';
+import siteConfig from '../config.json';
+
+interface Props {
+  title: string;
+  description: string;
+  jump: { id: string; label: string }[];
+  follow: string;
+}
+const { title, description, jump, follow } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} header="minimal" footer={false} newsletter={false}>
+  <div class="hand">
+    <div class="container hand__top">
+      <h1 class="hand__title"><slot name="title" /></h1>
+      <p class="hand__lede"><slot name="lede" /></p>
+      <nav class="hand__jump" aria-label="On this page">
+        {jump.map((j) => <a class="hand__chip" href={`#${j.id}`}>{j.label}</a>)}
+      </nav>
+    </div>
+    <div class="container hand__list"><slot /></div>
+    <div class="hand__close">
+      <div class="container">
+        <a class="sb-btn sb-btn--ondark hand__follow" href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer">
+          {follow}
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style is:global>
+  .hand {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 60px);
+    overflow-x: clip;
+  }
+  .hand__top { padding-block: 0.75rem 2rem; }
+  .hand__title {
+    font-size: clamp(2.4rem, 10vw, 4.5rem);
+    max-width: 11em;
+  }
+  .hand__lede {
+    margin-top: 1rem;
+    max-width: 32rem;
+    color: var(--ink-70);
+  }
+  .hand__jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.1rem;
+  }
+  .hand__chip {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--ink-16);
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .hand__chip:hover { border-color: currentColor; }
+
+  .hand__list {
+    display: grid;
+    gap: 3rem;
+    padding-bottom: clamp(2.75rem, 2rem + 3vw, 4.5rem);
+  }
+  .hsec {
+    scroll-margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--ink-16);
+    min-width: 0;
+  }
+  .hsec__name {
+    font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.4rem);
+    letter-spacing: -0.025em;
+  }
+  .hsec__why {
+    margin-top: 0.5rem;
+    max-width: 34rem;
+    color: var(--ink-70);
+  }
+  .hsec__note {
+    margin-top: 1.1rem;
+    max-width: 34rem;
+    color: var(--ink-70);
+  }
+  .hsec .copybtn { margin-top: 1.3rem; }
+
+  .hand__close {
+    --focus-ring: var(--blue);
+    margin-top: auto;
+    background: var(--dark);
+    padding-block: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+  }
+  .hand__follow { width: 100%; }
+  @media (min-width: 40rem) {
+    .hand__follow { width: auto; }
+  }
+</style>

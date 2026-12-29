@@ -1,0 +1,81 @@
+---
+// Both SAT coach prompts from the "1460 to 1520" Reel. The DM for SAT opens this.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/sat-prompts.json';
+
+const bank = 'https://satsuitequestionbank.collegeboard.org/';
+---
+
+<HandoutPage
+  title="SAT coach prompts for Claude and ChatGPT — SkillBridge"
+  description="Two prompts that turn Claude or ChatGPT into an SAT coach, with the setup steps. Copy one and paste it into a Project."
+  jump={[{ id: 'setup', label: 'Setup' }, ...data.prompts.map((p) => ({ id: p.id, label: p.name }))]}
+  follow={`Follow ${siteConfig.handle} for part 2 on math.`}
+>
+  <Fragment slot="title">SAT coach prompts for <i class="serif">Claude and ChatGPT</i>.</Fragment>
+  <Fragment slot="lede">
+    These are shorter versions of the setup Skyler used the summer he went from 1460 to 1520. He used it for reading and writing.
+  </Fragment>
+
+  <section class="hsec" id="setup">
+    <h2 class="hsec__name">Setup</h2>
+    <ol class="steps">
+      {
+        data.steps.map((s) => {
+          const [a, b] = s.split('{bank}');
+          return (
+            <li>
+              {a}{b !== undefined && <a class="steps__link" href={bank} target="_blank" rel="noopener noreferrer">College Board's question bank</a>}{b}
+            </li>
+          );
+        })
+      }
+    </ol>
+  </section>
+
+  {
+    data.prompts.map((p) => (
+      <section class="hsec" id={p.id}>
+        <h2 class="hsec__name">{p.name}</h2>
+        <p class="hsec__why">{p.why}</p>
+        <CopyButton text={p.text.join('\n\n')} label={`Copy the ${p.name} prompt`} />
+        <div class="prompt">{p.text.map((t) => <p>{t}</p>)}</div>
+      </section>
+    ))
+  }
+
+  <section class="hsec" id="before">
+    <h2 class="hsec__name">Before you trust it</h2>
+    {data.notes.map((n) => <p class="hsec__note">{n}</p>)}
+  </section>
+</HandoutPage>
+
+<style>
+  .steps {
+    display: grid;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+    padding-left: 1.4rem;
+    max-width: 36rem;
+  }
+  .steps li::marker {
+    font-family: var(--font-head);
+    font-weight: 700;
+  }
+  .steps__link {
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+  }
+  .prompt {
+    display: grid;
+    gap: 0.85rem;
+    margin-top: 1.2rem;
+    max-width: 40rem;
+    padding: 1.15rem 1.15rem 1.25rem;
+    background: var(--white);
+    border: 1px solid var(--ink-16);
+    border-radius: 6px;
+  }
+</style>

@@ -109,14 +109,14 @@ const searchIndex = [
   <div class="rrow__actions">
     <span class="rrow__go" aria-hidden="true">
       {actionLabel}
-      <svg
+      {r.format !== 'page' && <svg
         class:list={['rrow__glyph', isExternal ? 'rrow__glyph--out' : 'rrow__glyph--down']}
         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"
       >
         {isExternal
           ? <><path d="M14 5h5v5" /><path d="M19 5 10 14" /><path d="M18 14v5H5V6h5" /></>
           : <><path d="M12 4v11" /><path d="m7 11 5 5 5-5" /><path d="M5 20h14" /></>}
-      </svg>
+      </svg>}
     </span>
     {
       r.readOnline && (
