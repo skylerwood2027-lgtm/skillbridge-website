@@ -24,7 +24,7 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
 >
   <Fragment slot="title">Meeting agendas for your <i class="serif">high school club</i>.</Fragment>
   <Fragment slot="lede">
-    Pick how long your meeting is. The talking stops at 25 minutes at most, and then everyone does something with it.
+    Pick how long your meeting is. Nobody talks for more than 25 minutes, and then everyone gets to do something.
   </Fragment>
 
   {
@@ -54,6 +54,7 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
 
   <section class="hsec" id="activities">
     <h2 class="hsec__name">Activities</h2>
+    <p class="hsec__why">{data.activitiesNote}</p>
     <dl class="acts">
       {data.activities.map((x) => (
         <div><dt>{x.club}</dt><dd>{x.what}</dd></div>
@@ -63,9 +64,9 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
 
   <section class="hsec" id="speaker">
     <h2 class="hsec__name">Message for your speaker</h2>
-    <p class="hsec__why">Send this before the meeting so they plan for 20 to 25 minutes.</p>
-    <p class="msg">{data.speaker}</p>
-    <CopyButton text={data.speaker} label="Copy the message" />
+    <p class="hsec__why">Send this a few days before, and give them 20 to 25 minutes at most.</p>
+    <div class="msg">{data.speaker.map((t) => <p>{t}</p>)}</div>
+    <CopyButton text={data.speaker.join("\n\n")} label="Copy the message" />
   </section>
 
   <section class="hsec" id="form">
@@ -133,6 +134,8 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
   .acts dd { margin: 0.25rem 0 0; }
 
   .msg {
+    display: grid;
+    gap: 0.85rem;
     margin-top: 1.2rem;
     max-width: 40rem;
     padding: 1.15rem;

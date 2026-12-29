@@ -16,7 +16,7 @@ const bank = 'https://satsuitequestionbank.collegeboard.org/';
 >
   <Fragment slot="title">SAT coach prompts for <i class="serif">Claude and ChatGPT</i>.</Fragment>
   <Fragment slot="lede">
-    These are shorter versions of the setup Skyler used the summer he went from 1460 to 1520. He used it for reading and writing.
+    I'm Skyler, the one in the video. This is a cleaned-up version of what I used the summer I went from a 1460 to a 1520. I used it for reading and writing.
   </Fragment>
 
   <section class="hsec" id="setup">
@@ -40,15 +40,15 @@ const bank = 'https://satsuitequestionbank.collegeboard.org/';
       <section class="hsec" id={p.id}>
         <h2 class="hsec__name">{p.name}</h2>
         <p class="hsec__why">{p.why}</p>
-        <CopyButton text={p.text.join('\n\n')} label={`Copy the ${p.name} prompt`} />
-        <div class="prompt">{p.text.map((t) => <p>{t}</p>)}</div>
+        <CopyButton text={p.text} label={`Copy the ${p.name} prompt`} />
+        <details class="prompt"><summary>Read the whole prompt</summary><p>{p.text}</p></details>
       </section>
     ))
   }
 
-  <section class="hsec" id="before">
-    <h2 class="hsec__name">Before you trust it</h2>
-    {data.notes.map((n) => <p class="hsec__note">{n}</p>)}
+  <section class="hsec" id="learned">
+    <h2 class="hsec__name">What I learned doing this</h2>
+    <ul class="steps steps--dots">{data.learned.map((n) => <li>{n}</li>)}</ul>
   </section>
 </HandoutPage>
 
@@ -68,14 +68,22 @@ const bank = 'https://satsuitequestionbank.collegeboard.org/';
     font-weight: 600;
     text-underline-offset: 0.2em;
   }
+  .steps--dots { list-style: disc; }
   .prompt {
-    display: grid;
-    gap: 0.85rem;
     margin-top: 1.2rem;
     max-width: 40rem;
-    padding: 1.15rem 1.15rem 1.25rem;
     background: var(--white);
     border: 1px solid var(--ink-16);
     border-radius: 6px;
+  }
+  .prompt summary {
+    padding: 0.9rem 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .prompt p {
+    margin: 0;
+    padding: 0 1.15rem 1.25rem;
+    white-space: pre-line;
   }
 </style>

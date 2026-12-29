@@ -15,6 +15,9 @@ branding for the site live here.
   it looks good — only the screenshots are.
 - **Localhost only. Never push to GitHub until Skyler explicitly says so.** No
   deploys, no account creation, no domain purchase, no Vercel auth.
+- **Every resource has to sound like a student wrote it** (Skyler, 2026-12-28). That covers
+  pages, files, prompts, templates and messages. Follow "How it should sound" in
+  `ADD-A-RESOURCE.md`, and test the thing once the way a student would use it.
 - **Teammates adding a resource** (David): use the `add-resource` skill
   (`.claude/skills/add-resource/SKILL.md`). Skyler approved resource-only pushes
   straight to `main` (the repo is public, so Vercel deploys teammates' commits)

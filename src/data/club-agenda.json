@@ -1,55 +1,154 @@
 {
-  "_note": "The page the club Reel's DM opens (/club). It has to match the Reel: talking stops at 20 to 25 minutes, then an activity, candy for answers, Google Form at the end. 'We did this one' only goes on activities Skyler's club ran.",
+  "_note": "The page the club Reel's DM opens (/club). It has to match the Reel: talking stops at 20 to 25 minutes, then an activity, candy for answers, Google Form at the end. Meetings of 45 minutes or more get a 2 to 3 minute break where people just talk (Skyler, 2026-12-28). Only the first three activities are ones Skyler's club ran, so the page says so. Wording rules: ADD-A-RESOURCE.md, 'How it should sound'.",
   "agendas": [
     {
       "id": "30",
       "name": "30 minutes",
       "rows": [
-        { "from": 0, "to": 3, "kind": "other", "what": "Say hi and tell people what they'll do today." },
-        { "from": 3, "to": 13, "kind": "talk", "what": "Teach one thing. Ask the room a question and throw a Jolly Rancher at whoever answers." },
-        { "from": 13, "to": 27, "kind": "do", "what": "Everyone does the activity." },
-        { "from": 27, "to": 30, "kind": "other", "what": "Say what's next and send the Google Form." }
+        {
+          "from": 0,
+          "to": 3,
+          "kind": "other",
+          "what": "Say hi and tell everyone what they'll be doing today."
+        },
+        {
+          "from": 3,
+          "to": 13,
+          "kind": "talk",
+          "what": "Teach one thing. Ask a question partway through and throw a Jolly Rancher at whoever answers."
+        },
+        {
+          "from": 13,
+          "to": 27,
+          "kind": "do",
+          "what": "Everyone does the activity."
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "kind": "other",
+          "what": "Tell them when the next meeting is, and have them fill out the Google Form before they leave."
+        }
       ]
     },
     {
       "id": "50",
       "name": "45 to 50 minutes",
       "rows": [
-        { "from": 0, "to": 5, "kind": "other", "what": "Quick intro. Say who's speaking and what the activity is." },
-        { "from": 5, "to": 30, "kind": "talk", "what": "You or a guest speaker, with at least one question or demo for the room. Throw candy at whoever answers." },
-        { "from": 30, "to": 45, "kind": "do", "what": "Everyone does an activity that uses what they just learned." },
-        { "from": 45, "to": 50, "kind": "other", "what": "Say what's next and send the Google Form." }
+        {
+          "from": 0,
+          "to": 5,
+          "kind": "other",
+          "what": "Say who's talking today and what everyone's doing after."
+        },
+        {
+          "from": 5,
+          "to": 25,
+          "kind": "talk",
+          "what": "You or a guest speaker. About 10 minutes in, stop and ask the room something. Throw candy at whoever answers."
+        },
+        {
+          "from": 25,
+          "to": 27,
+          "kind": "break",
+          "what": "Break. Let people talk to each other while you pass out what they need."
+        },
+        {
+          "from": 27,
+          "to": 45,
+          "kind": "do",
+          "what": "Everyone does the activity."
+        },
+        {
+          "from": 45,
+          "to": 50,
+          "kind": "other",
+          "what": "Tell them when the next meeting is, and have them fill out the Google Form before they leave."
+        }
       ],
-      "note": "If you only have 45, end the talk at 25, the activity at 40, and send the form in the last five minutes."
+      "note": "If you only have 45 minutes, end the activity at 40."
     },
     {
       "id": "60",
       "name": "60 minutes or more",
       "rows": [
-        { "from": 0, "to": 5, "kind": "other", "what": "Quick intro. Say who's speaking and what the activity is." },
-        { "from": 5, "to": 30, "kind": "talk", "what": "You or a guest speaker, with a few questions or a demo for the room. Throw candy at whoever answers." },
-        { "from": 30, "to": 50, "kind": "do", "what": "Everyone does the activity in teams." },
-        { "from": 50, "to": 57, "kind": "do", "what": "A few teams show the room what they came up with." },
-        { "from": 57, "to": 60, "kind": "other", "what": "Say what's next and send the Google Form." }
+        {
+          "from": 0,
+          "to": 5,
+          "kind": "other",
+          "what": "Say who's talking today and what everyone's doing after."
+        },
+        {
+          "from": 5,
+          "to": 30,
+          "kind": "talk",
+          "what": "You or a guest speaker. Every 10 minutes or so, ask a question or show them something. Throw candy at whoever answers."
+        },
+        {
+          "from": 30,
+          "to": 33,
+          "kind": "break",
+          "what": "Break. Let people talk to their friends, then put everyone in teams."
+        },
+        {
+          "from": 33,
+          "to": 50,
+          "kind": "do",
+          "what": "Teams do the activity."
+        },
+        {
+          "from": 50,
+          "to": 57,
+          "kind": "do",
+          "what": "A few teams show everyone what they made."
+        },
+        {
+          "from": 57,
+          "to": 60,
+          "kind": "other",
+          "what": "Tell them when the next meeting is, and have them fill out the Google Form before they leave."
+        }
       ],
-      "note": "If you have 70 or 90 minutes, give the extra time to the activity. Our first meeting ran 70 minutes, and we lost the room after 20."
+      "note": "If you have 70 or 90 minutes, make the activity longer and leave the talk at 25. Our first meeting was a 70-minute talk, and we lost the room after 20."
     }
   ],
   "activities": [
-    { "club": "Business or career club", "what": "Everyone rewrites two lines of their resume, then swaps with the person next to them for feedback. We did this one." },
-    { "club": "Sales", "what": "Teams pick a random object and get 20 minutes to come up with a pitch, then sell it to the room. We did this one too. In a shorter meeting, give them 10 minutes for the pitch." },
-    { "club": "Debate", "what": "Pair people up and give them a topic. Each person argues for two minutes, then they switch sides." },
-    { "club": "Robotics", "what": "Give every team the same parts and have them build something that can pick up a cup. Test them all at the end." },
-    { "club": "No guest speaker", "what": "Have an officer teach one thing for 10 minutes, then everyone tries it before they leave." }
+    {
+      "club": "Fix a resume",
+      "what": "Put a resume on the screen and have people call out what they'd change. Then everyone rewrites two lines of their own and swaps with the person next to them."
+    },
+    {
+      "club": "Sell something",
+      "what": "Teams get 20 minutes to come up with a pitch for a random object, or 15 if your meeting's an hour. Then they pitch it to the room. Our speaker picked the winner, and that team got a gift card."
+    },
+    {
+      "club": "Negotiate",
+      "what": "Put people in pairs. One person asks for something normal, like a later curfew, and the other one says no. After a few minutes they switch."
+    },
+    {
+      "club": "Debate",
+      "what": "Give each pair a topic and two minutes to get ready. They each argue for two minutes, then switch sides and do it again."
+    },
+    {
+      "club": "Robotics or engineering",
+      "what": "Give each team 20 sticks of spaghetti, a yard of tape, a yard of string and a marshmallow. They have about 15 minutes to build the tallest tower that holds the marshmallow on top."
+    }
   ],
-  "speaker": "Hi [name], thanks for speaking at our club on [day]. The meeting is [50] minutes. Could you keep your part to 20 to 25 minutes, and ask the room a question or two or show a quick demo? After that, everyone will do an activity using what you taught them. Does that work for you?",
+  "activitiesNote": "We've done the first three at our club. The last two are for other kinds of clubs.",
+  "speaker": [
+    "Hi [name],",
+    "Thanks again for coming in on [day]. The meeting starts at [time], and you'd talk from about [time] to [time].",
+    "People zone out if it's slides the whole time, so could you stop once or twice to ask them something or show them an example? When you're done, everyone's going to [activity]. You're welcome to stay and walk around.",
+    "We have a projector if you want it. Text me at [number] if anything comes up.",
+    "[your name]"
+  ],
   "form": {
-    "why": "Send it in the last few minutes, while people are still in the room. All 21 people who answered our first one said the meeting was useful, but 16 said it ran long. That's why we cut the talk.",
+    "why": "Put the link or a QR code on your last slide so people do it before they leave. All 21 people who answered our first one said the meeting was useful, but 16 said it was long. That's why we cut the talk.",
     "questions": [
       "How useful was this meeting? (1 to 5)",
-      "How was the length? (too short, just right, a little long, too long)",
-      "What did you like most?",
-      "What should we do at the next meeting?"
+      "How was the length? (too short, about right, a little long, too long)",
+      "What was the best part?",
+      "What should we change next time?"
     ]
   }
 }

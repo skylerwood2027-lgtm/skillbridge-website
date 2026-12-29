@@ -71,6 +71,22 @@ Its link will be `joinskillbridge.com/resources/<your-file-name>`.
 A keyword automatically gets its own DM page at `joinskillbridge.com/get/<keyword>`, for example
 `/get/cold`. That's the link to put in the CreatorFlow DM button.
 
+## How it should sound
+
+Everything we give students has to sound like one of us wrote it. That covers the page, the file,
+the messages and prompts inside it, and the description. Check these before it goes live:
+
+- Read it out loud. If you wouldn't say it to a friend, change it.
+- Use details that happened to us, with the number or the thing we used ("16 of 21 people said it
+  was long," "Jolly Ranchers"). If we haven't tried something, say so or leave it out.
+- If students will send a message we wrote, it has to read like a student typed it. No "I hope this
+  finds you well," no question stacked on a question, no "Does that work for you?" ending.
+- Cut lines that would fit any website, like "make the most of your meeting."
+- No "real," "actually," "elevate," "unlock," "seamless," "not just X, but Y," or lists of three
+  that are only there for rhythm.
+- Give the exact step: which button, how many minutes, what to type.
+- Try it once the way a student would before you publish. For a prompt, run it through a whole session.
+
 ## 3. Check it's live
 
 About 30 seconds after you save, open `joinskillbridge.com/resources/<your-file-name>` and

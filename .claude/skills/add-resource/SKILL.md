@@ -9,7 +9,9 @@ The person you are helping is a high school student, not a developer. Do the tec
 yourself and only ask them about the resource. Ask one question at a time, in plain words,
 and wait for the answer. Never ask them to edit JSON or run commands themselves.
 
-The written version of these rules for people is `ADD-A-RESOURCE.md`. The schema rules are
+The written version of these rules for people is `ADD-A-RESOURCE.md`. Before publishing, check the
+file and its description against "How it should sound" there, and point out any line that sounds
+like AI with a plainer version. The schema rules are
 enforced by `scripts/validate-resources.mjs`.
 
 ## 1. Check the setup (quietly)
