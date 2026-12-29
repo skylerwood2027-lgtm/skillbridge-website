@@ -3,10 +3,12 @@
 // per career at /certs#<career>. Pinned comments point here when the DM bot
 // has a long line, and the homepage's certs Reel cards link to their section.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Feedback from '../components/Feedback.astro';
 import siteConfig from '../config.json';
 import data from '../data/certs.json';
 
 const careers = [...data.careers].sort((a, b) => b.part - a.part);
+const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 ---
 
 <BaseLayout
@@ -35,7 +37,7 @@ const careers = [...data.careers].sort((a, b) => b.part - a.part);
             <ol class="career__courses">
               {c.courses.map((k) => (
                 <li class="course">
-                  <a class="course__title" href={k.url} target="_blank" rel="noopener noreferrer">
+                  <a class="course__title" href={k.url} target="_blank" rel="noopener noreferrer" data-count={`certs:${c.id}.${slug(k.title)}`}>
                     {k.title}
                   </a>
                   <p class="course__by">{k.by}</p>
@@ -53,6 +55,7 @@ const careers = [...data.careers].sort((a, b) => b.part - a.part);
           </section>
         ))
       }
+      <Feedback page="certs" ask="Which career should we do next? (optional)" underHash />
     </div>
 
     <div class="certs__close">

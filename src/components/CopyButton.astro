@@ -1,12 +1,12 @@
 ---
 // Copies `text` to the clipboard. Falls back to a prompt with the text selected,
 // because Instagram's in-app browser can refuse clipboard access.
-// `item` names it in the count of copy taps (Feedback.astro).
-interface Props { text: string; label: string; item: string }
-const { text, label, item } = Astro.props;
+// `count` names it in the tap counts, like "sat:claude" (src/lib/feedback.ts).
+interface Props { text: string; label: string; count: string }
+const { text, label, count } = Astro.props;
 ---
 
-<button type="button" class="sb-btn sb-btn--primary copybtn" data-copy={text} data-label={label} data-item={item}>
+<button type="button" class="sb-btn sb-btn--primary copybtn" data-copy={text} data-label={label} data-count={count}>
   <span aria-live="polite">{label}</span>
 </button>
 
@@ -22,7 +22,6 @@ const { text, label, item } = Astro.props;
     const out = b.querySelector('span')!;
     b.addEventListener('click', async () => {
       const text = b.dataset.copy!;
-      document.dispatchEvent(new CustomEvent('sb:copy', { detail: b.dataset.item }));
       try {
         await navigator.clipboard.writeText(text);
         out.textContent = 'Copied';

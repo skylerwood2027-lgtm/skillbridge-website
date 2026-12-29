@@ -49,7 +49,7 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
           ))}
         </ol>
         {a.note && <p class="hsec__note">{a.note}</p>}
-        <CopyButton text={plain(a)} label="Copy this agenda" item={`agenda-${a.id}`} />
+        <CopyButton text={plain(a)} label="Copy this agenda" count={`club:agenda-${a.id}`} />
       </section>
     ))
   }
@@ -77,17 +77,17 @@ const form = data.form.questions.map((q, i) => `${i + 1}. ${q}`).join('\n');
     <h3 class="msg__label">Example with a bulleted agenda</h3>
     <p class="msg__why">This one is easier to skim. Change anything that doesn't sound like you.</p>
     <div class="msg">{data.speakerList.map((t) => <p>{t}</p>)}</div>
-    <CopyButton text={data.speakerList.join("\n\n")} label="Copy this example" item="speaker-list" />
+    <CopyButton text={data.speakerList.join("\n\n")} label="Copy this example" count="club:speaker-list" />
     <h3 class="msg__label">Example in paragraphs</h3>
     <div class="msg">{data.speaker.map((t) => <p>{t}</p>)}</div>
-    <CopyButton text={data.speaker.join("\n\n")} label="Copy this example" item="speaker" />
+    <CopyButton text={data.speaker.join("\n\n")} label="Copy this example" count="club:speaker" />
   </section>
 
   <section class="hsec" id="form">
     <h2 class="hsec__name">Google Form</h2>
     <p class="hsec__why">{data.form.why}</p>
     <ol class="qs">{data.form.questions.map((q) => <li>{q}</li>)}</ol>
-    <CopyButton text={form} label="Copy the questions" item="form" />
+    <CopyButton text={form} label="Copy the questions" count="club:form" />
   </section>
 </HandoutPage>
 

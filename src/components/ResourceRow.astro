@@ -77,6 +77,7 @@ const searchIndex = [
         href={r.action.url}
         aria-describedby={descId}
         download={r.action.download ? '' : undefined}
+        data-count={r.format.startsWith('google') ? `files:${r.id}` : undefined}
         target={isExternal ? '_blank' : undefined}
         rel={isExternal ? 'noopener noreferrer' : undefined}
       >

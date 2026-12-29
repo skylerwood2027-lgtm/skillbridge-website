@@ -1,30 +1,45 @@
 ---
-// "Was this useful?" at the end of a handout page, plus the count of copy taps.
-// Saved by the page-feedback Worker, which has to know the page's name (PAGES in
-// C:\skillbridge\creator-flow\page-feedback\src\index.js).
-import siteConfig from '../config.json';
-interface Props { page: string }
-const { page } = Astro.props;
+// "Was this page useful?" and one question. Saved by src/lib/feedback.ts, which
+// also counts the taps.
+interface Props {
+  /** The page's name in the counts. */
+  page: string;
+  /** One question to show from the start. Without it, the question follows the answer. */
+  ask?: string;
+  /** On a long page: sit under the section the link opened (/certs#animals) instead of at the end. */
+  underHash?: boolean;
+}
+const { page, ask, underHash = false } = Astro.props;
 const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
 ---
 
-<section class="hsec fb" id="feedback" data-page={page} data-url={siteConfig.feedbackUrl} hidden>
-  <h2 class="hsec__name" id="fb-q">Was this page useful?</h2>
+<section class="fb" id="feedback" data-page={page} data-ask={ask} data-under-hash={underHash ? '' : undefined} hidden>
+  <h2 class="fb__q" id="fb-q">Was this page useful?</h2>
   <div class="fb__votes" role="group" aria-labelledby="fb-q">
     {votes.map(([value, label]) => (
       <button type="button" class="sb-btn sb-btn--secondary fb__vote" data-vote={value} aria-pressed="false">{label}</button>
     ))}
   </div>
-  <form class="fb__form" hidden>
-    <label for="fb-note"></label>
-    <textarea id="fb-note" rows="3" maxlength="500" required></textarea>
+  <form class="fb__form" hidden={!ask}>
+    <label for="fb-note">{ask}</label>
+    <textarea id="fb-note" rows={ask ? 2 : 3} maxlength="500" required></textarea>
     <button class="sb-btn sb-btn--primary">Send</button>
   </form>
   <p class="fb__status" role="status"></p>
-  <p class="fb__fine">This is fully anonymous. We count answers and copy taps, and we might quote what you write.</p>
+  <p class="fb__fine">This is fully anonymous. We count answers and taps, and we might quote what you write.</p>
 </section>
 
 <style>
+  .fb {
+    scroll-margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--ink-16);
+    min-width: 0;
+  }
+  .fb__q {
+    font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.4rem);
+    letter-spacing: -0.025em;
+  }
   .fb__votes {
     display: flex;
     gap: 0.6rem;
@@ -64,48 +79,25 @@ const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
 </style>
 
 <script>
+  import { feedback } from '../lib/feedback';
+
   const box = document.querySelector<HTMLElement>('.fb')!;
   const form = box.querySelector('form')!;
   const note = box.querySelector('textarea')!;
+  const button = form.querySelector('button')!;
   const status = box.querySelector('.fb__status')!;
   const buttons = box.querySelectorAll<HTMLButtonElement>('[data-vote]');
-  const { page, url } = box.dataset;
+  const { ask } = box.dataset;
+  const { saved, keep, send } = feedback(box.dataset.page!);
 
-  // A random id for this browser on this page only, so a second tap changes the
-  // first answer instead of adding one.
-  const key = `sb-feedback-${page}`;
-  let saved: { id: string; vote?: string; copied?: string[] } = { id: crypto.randomUUID() };
-  try {
-    saved = JSON.parse(localStorage.getItem(key) ?? 'null') ?? saved;
-  } catch {}
-  const keep = () => {
-    try {
-      localStorage.setItem(key, JSON.stringify(saved));
-    } catch {}
-  };
-  keep();
+  // Only when the page opens: moving it later would shift what they're reading.
+  if ('underHash' in box.dataset && location.hash) {
+    const section = document.getElementById(location.hash.slice(1));
+    if (section?.parentElement === box.parentElement) section!.after(box);
+  }
 
-  type Data = { copied?: string; vote?: string; note?: string };
-  const post = async (data: Data) => {
-    try {
-      return (await fetch(url!, { method: 'POST', keepalive: true, body: JSON.stringify({ id: saved.id, page, ...data }) })).ok;
-    } catch {
-      return false;
-    }
-  };
-  // One at a time, so a quick change of answer can't arrive before the first one.
-  let last = Promise.resolve(true);
-  const send = (data: Data) => (last = last.then(() => post(data)));
   const show = (vote?: string) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vote === vote)));
-
   let picked = saved.vote;
-
-  document.addEventListener('sb:copy', async (e) => {
-    const copied = (e as CustomEvent<string>).detail;
-    if (saved.copied?.includes(copied) || !(await send({ copied }))) return;
-    saved.copied = [...(saved.copied ?? []), copied];
-    keep();
-  });
 
   buttons.forEach((b) =>
     b.addEventListener('click', async () => {
@@ -113,11 +105,14 @@ const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
       picked = vote;
       show(vote);
       status.textContent = '';
-      form.querySelector('label')!.textContent = vote === 'yes' ? 'What helped the most? (optional)' : 'What was missing? (optional)';
-      form.hidden = false;
+      if (!ask) {
+        form.querySelector('label')!.textContent = vote === 'yes' ? 'What helped the most? (optional)' : 'What was missing? (optional)';
+        form.hidden = false;
+      }
       if (await send({ vote })) {
         saved.vote = vote;
         keep();
+        if (ask && picked === vote) status.textContent = 'Got it, thanks!';
       } else if (picked === vote) {
         show(saved.vote);
         status.textContent = "Your answer didn't go through. Tap it again.";
@@ -128,11 +123,11 @@ const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!note.value.trim()) return;
-    const button = form.querySelector('button')!;
     button.disabled = note.readOnly = true;
     // With the answer again, in case that one didn't go through.
-    if (await send({ vote: picked, note: note.value })) {
-      saved.vote = picked;
+    const vote = picked;
+    if (await send({ vote, note: note.value })) {
+      saved.vote = vote ?? saved.vote;
       keep();
       show(picked);
       form.hidden = true;
