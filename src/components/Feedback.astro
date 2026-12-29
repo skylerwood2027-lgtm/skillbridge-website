@@ -1,0 +1,149 @@
+---
+// "Was this useful?" at the end of a handout page, plus the count of copy taps.
+// Saved by the page-feedback Worker, which has to know the page's name (PAGES in
+// C:\skillbridge\creator-flow\page-feedback\src\index.js).
+import siteConfig from '../config.json';
+interface Props { page: string }
+const { page } = Astro.props;
+const votes = [['yes', 'Yes'], ['kind-of', 'Kind of'], ['no', 'No']];
+---
+
+<section class="hsec fb" id="feedback" data-page={page} data-url={siteConfig.feedbackUrl} hidden>
+  <h2 class="hsec__name" id="fb-q">Was this useful?</h2>
+  <div class="fb__votes" role="group" aria-labelledby="fb-q">
+    {votes.map(([value, label]) => (
+      <button type="button" class="sb-btn sb-btn--secondary fb__vote" data-vote={value} aria-pressed="false">{label}</button>
+    ))}
+  </div>
+  <form class="fb__form" hidden>
+    <label for="fb-note"></label>
+    <textarea id="fb-note" rows="3" maxlength="500" required></textarea>
+    <button class="sb-btn sb-btn--primary">Send</button>
+  </form>
+  <p class="fb__status" role="status"></p>
+  <p class="fb__fine">You don't need to give a name. We count answers and copy taps, and we might quote what you write.</p>
+</section>
+
+<style>
+  .fb__votes {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+    max-width: 26rem;
+  }
+  .fb__vote { flex: 1; padding-inline: 0.5rem; }
+  .fb__vote:not(:hover) { background: transparent; }
+  .fb__vote[aria-pressed='true'] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .fb__form {
+    display: grid;
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+    max-width: 34rem;
+  }
+  .fb__form[hidden] { display: none; }
+  .fb__form label { font-weight: 600; }
+  .fb__form textarea {
+    width: 100%;
+    padding: 0.8rem 0.95rem;
+    background: #fff;
+    border: 1px solid var(--ink-70);
+    border-radius: 6px;
+    color: inherit;
+    font: inherit; /* 16px or more, so an iPhone doesn't zoom in */
+    resize: vertical;
+  }
+  .fb__form button { justify-self: start; }
+  .fb__status { font-weight: 600; }
+  .fb__status:not(:empty) { margin-top: 1rem; }
+  .fb__fine {
+    margin-top: 1.1rem;
+    max-width: 34rem;
+    color: var(--ink-70);
+    font-size: 0.95rem;
+  }
+</style>
+
+<script>
+  const box = document.querySelector<HTMLElement>('.fb')!;
+  const form = box.querySelector('form')!;
+  const note = box.querySelector('textarea')!;
+  const status = box.querySelector('.fb__status')!;
+  const buttons = box.querySelectorAll<HTMLButtonElement>('[data-vote]');
+  const { page, url } = box.dataset;
+
+  // A random id for this browser on this page only, so a second tap changes the
+  // first answer instead of adding one.
+  const key = `sb-feedback-${page}`;
+  let saved: { id: string; vote?: string; copied?: string[] } = { id: crypto.randomUUID() };
+  try {
+    saved = JSON.parse(localStorage.getItem(key) ?? 'null') ?? saved;
+  } catch {}
+  const keep = () => {
+    try {
+      localStorage.setItem(key, JSON.stringify(saved));
+    } catch {}
+  };
+  keep();
+
+  type Data = { copied?: string; vote?: string; note?: string };
+  const post = async (data: Data) => {
+    try {
+      return (await fetch(url!, { method: 'POST', keepalive: true, body: JSON.stringify({ id: saved.id, page, ...data }) })).ok;
+    } catch {
+      return false;
+    }
+  };
+  // One at a time, so a quick change of answer can't arrive before the first one.
+  let last = Promise.resolve(true);
+  const send = (data: Data) => (last = last.then(() => post(data)));
+  const show = (vote?: string) => buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vote === vote)));
+
+  let picked = saved.vote;
+
+  document.addEventListener('sb:copy', async (e) => {
+    const copied = (e as CustomEvent<string>).detail;
+    if (saved.copied?.includes(copied) || !(await send({ copied }))) return;
+    saved.copied = [...(saved.copied ?? []), copied];
+    keep();
+  });
+
+  buttons.forEach((b) =>
+    b.addEventListener('click', async () => {
+      const vote = b.dataset.vote!;
+      picked = vote;
+      show(vote);
+      status.textContent = '';
+      form.querySelector('label')!.textContent = vote === 'yes' ? 'What helped the most? (optional)' : 'What was missing? (optional)';
+      form.hidden = false;
+      if (await send({ vote })) {
+        saved.vote = vote;
+        keep();
+      } else if (picked === vote) {
+        show(saved.vote);
+        status.textContent = "Your answer didn't go through. Tap it again.";
+      }
+    }),
+  );
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!note.value.trim()) return;
+    const button = form.querySelector('button')!;
+    button.disabled = note.readOnly = true;
+    // With the answer again, in case that one didn't go through.
+    if (await send({ vote: picked, note: note.value })) {
+      saved.vote = picked;
+      keep();
+      show(picked);
+      form.hidden = true;
+      note.value = '';
+      status.textContent = 'Got it, thanks!';
+    } else {
+      status.textContent = "That didn't send. Try again.";
+    }
+    button.disabled = note.readOnly = false;
+  });
+
+  show(saved.vote);
+  box.hidden = false;
+</script>

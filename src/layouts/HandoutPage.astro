@@ -3,6 +3,7 @@
 // file. Same shape as /certs: big title, jump links, hairline sections, and the
 // dark band back to Instagram. Used by /sat and /club.
 import BaseLayout from './BaseLayout.astro';
+import Feedback from '../components/Feedback.astro';
 import siteConfig from '../config.json';
 
 interface Props {
@@ -10,8 +11,10 @@ interface Props {
   description: string;
   jump: { id: string; label: string }[];
   follow: string;
+  /** Its name in the feedback counts. */
+  page: string;
 }
-const { title, description, jump, follow } = Astro.props;
+const { title, description, jump, follow, page } = Astro.props;
 ---
 
 <BaseLayout title={title} description={description} header="minimal" footer={false} newsletter={false}>
@@ -23,7 +26,7 @@ const { title, description, jump, follow } = Astro.props;
         {jump.map((j) => <a class="hand__chip" href={`#${j.id}`}>{j.label}</a>)}
       </nav>
     </div>
-    <div class="container hand__list"><slot /></div>
+    <div class="container hand__list"><slot /><Feedback page={page} /></div>
     <div class="hand__close">
       <div class="container">
         <a class="sb-btn sb-btn--ondark hand__follow" href={siteConfig.instagramUrl} target="_blank" rel="noopener noreferrer">
