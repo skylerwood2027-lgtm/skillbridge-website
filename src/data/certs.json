@@ -2,6 +2,36 @@
   "_note": "The 'Free certificates for every career' Reel series. Each career's three links are the ones its DM sends, checked when that Reel was made. Add a career before its Reel posts (the DM button opens its section) and add \"reel\" once it's up; /certs and the homepage Reel cards read this file.",
   "careers": [
     {
+      "id": "science",
+      "part": 10,
+      "name": "Science",
+      "for": "Want to be a biologist, a chemist or work in a lab?",
+      "courses": [
+        {
+          "title": "Understanding Lab Safety",
+          "by": "Purdue University",
+          "facts": "10 short videos with quizzes · certificate at the end · no account",
+          "what": "How to use the safety gear, the glassware and the microscope before your first chem class.",
+          "url": "https://purdue.edu/science/K12/stem_degree/labsafety/lab-safety.html"
+        },
+        {
+          "title": "What Do Genes Do?",
+          "by": "The Open University",
+          "facts": "2 hours · free statement of participation · 13+",
+          "what": "How your cells use the information in your DNA to make proteins.",
+          "url": "https://www.open.edu/openlearn/science-maths-technology/biology/what-do-genes-do/content-section-0"
+        },
+        {
+          "title": "Discovering Chemistry",
+          "by": "The Open University",
+          "facts": "24 hours · free digital badge and statement · 13+",
+          "what": "How atoms form molecules, and how to write equations for reactions.",
+          "url": "https://www.open.edu/openlearn/science-maths-technology/chemistry/discovering-chemistry/content-section-overview"
+        }
+      ],
+      "note": "For Purdue, save the code from each quiz; the certificate form asks for them and for a teacher's name. For the Open University courses, make a free account and enroll before you start, and pass the quizzes to get the chemistry badge."
+    },
+    {
       "id": "animals",
       "part": 9,
       "name": "Animals",
