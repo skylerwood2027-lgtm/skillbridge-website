@@ -239,6 +239,34 @@
           "facts": "15 hours · free digital badge · free OpenLearn account (13+)",
           "what": "What caregivers and nursing aides do every day, like talking with patients and respecting their choices.",
           "url": "https://www.open.edu/openlearn/health-sports-psychology/social-care-social-work/caring-adults/"
+        },
+        {
+          "title": "Sudden Cardiac Arrest",
+          "by": "NFHS Learn, with Simon's Heart",
+          "facts": "1 hour · certificate at the end · free account",
+          "what": "The warning signs, and what to do when someone's heart stops. It doesn't replace a CPR class.",
+          "url": "https://nfhslearn.com/courses/sudden-cardiac-arrest"
+        },
+        {
+          "title": "Concussion for Students",
+          "by": "NFHS Learn, with the CDC",
+          "facts": "1 hour · certificate at the end · free account",
+          "what": "How to spot a concussion and what recovery looks like.",
+          "url": "https://nfhslearn.com/courses/concussion-for-students"
+        },
+        {
+          "title": "Sports Nutrition",
+          "by": "NFHS Learn",
+          "facts": "3 hours · certificate at the end · free account",
+          "what": "What athletes should eat before a game, and how to refuel after it.",
+          "url": "https://nfhslearn.com/courses/sports-nutrition"
+        },
+        {
+          "title": "Understanding Antibiotic Resistance",
+          "by": "The Open University",
+          "facts": "24 hours · free digital badge · free OpenLearn account (13+)",
+          "what": "Why some infections stop responding to antibiotics.",
+          "url": "https://www.open.edu/openlearn/science-maths-technology/understanding-antibiotic-resistance/content-section-overview"
         }
       ]
     },

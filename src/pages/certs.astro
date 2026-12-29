@@ -11,7 +11,7 @@ const careers = [...data.careers].sort((a, b) => b.part - a.part);
 
 <BaseLayout
   title="Free certificates for every career — SkillBridge"
-  description="Every free certificate from the SkillBridge Reels, by career: three for each, with how long they take and the age rules."
+  description="Every free certificate from the SkillBridge Reels, by career: at least three for each, with how long they take and the age rules."
   header="minimal"
   footer={false}
   newsletter={false}
@@ -19,7 +19,7 @@ const careers = [...data.careers].sort((a, b) => b.part - a.part);
   <div class="certs">
     <div class="container certs__top">
       <h1 class="certs__title">Free certificates for <i class="serif">every career</i>.</h1>
-      <p class="certs__lede">Three for each career from our Reels. All of them are free. Pick your career:</p>
+      <p class="certs__lede">At least three for each career. All of them are free. Pick your career:</p>
       <nav class="certs__jump" aria-label="Careers">
         {careers.map((c) => <a class="certs__chip" href={`#${c.id}`}>{c.name}</a>)}
       </nav>
