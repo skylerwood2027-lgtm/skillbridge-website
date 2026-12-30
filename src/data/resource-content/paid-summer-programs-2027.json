@@ -18,6 +18,7 @@
   "glance": {
     "title": "Next deadlines",
     "items": [
+      "Jan 8: Kaiser KP LAUNCH (Northern California)",
       "Jan 11: Air Force Research Lab",
       "Mid-January: Smithsonian opens",
       "Jan 24: Hutton Fisheries",
@@ -235,7 +236,7 @@
       "n": "19",
       "provider": "Seattle",
       "title": "Seattle Youth Employment Program",
-      "pay": "$22.14 an hour for up to 150 hours, the highest hourly rate on this list",
+      "pay": "$22.14 an hour for up to 150 hours, the highest rate of the city programs here",
       "deadline": "March 15 to April 30, 2027",
       "who": "Ages 16 to 24 who live in Seattle or attend Seattle public schools, with household income at or below 80% of the area median.",
       "odds": "Lottery for 275 spots.",
@@ -260,6 +261,17 @@
     {
       "section": "Part 3: Only if you live nearby",
       "n": "21",
+      "provider": "Northern California",
+      "title": "Kaiser Permanente KP LAUNCH",
+      "pay": "$25 an hour, full time for 7 weeks (June 14 to July 30, 2027), the highest hourly rate on this list",
+      "deadline": "January 8, 2027, 5 PM Pacific. Open now.",
+      "who": "Current high schoolers, including 2027 graduates, who are 16 to 19 by June 1, 2027. Juniors and seniors get priority. Your permanent home has to be in Kaiser's Northern California service area, and you need to be allowed to work in the US. You can't apply if you're a dependent of a Kaiser employee or doctor. You get yourself there.",
+      "odds": "No numbers.",
+      "oddsNote": "You send a resume and a personal statement of up to 750 words, so start now. It's mostly office work, with little or no time with patients.",
+      "url": "https://kplaunch.kaiserpermanente.org/high-school-program/"
+    },
+    {
+      "n": "22",
       "provider": "New York City area",
       "title": "Memorial Sloan Kettering Summer Student Program",
       "pay": "$1,200 stipend, June 29 to August 20, 2027",
@@ -270,7 +282,7 @@
       "url": "https://www.mskcc.org/education-training/summer-student"
     },
     {
-      "n": "22",
+      "n": "23",
       "provider": "San Francisco",
       "title": "UCSF High School Intern Program",
       "pay": "$4,500 for completing 8 weeks at 35 hours a week",
@@ -281,7 +293,7 @@
       "url": "https://sep.ucsf.edu/programs/high-school-students/intern-program/"
     },
     {
-      "n": "23",
+      "n": "24",
       "provider": "San Diego County",
       "title": "Salk Institute High School Summer Scholars",
       "pay": "$18.35 an hour, 30 to 40 hours a week for 8 weeks (June 14 to August 6, 2027)",
@@ -292,7 +304,7 @@
       "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars"
     },
     {
-      "n": "24",
+      "n": "25",
       "provider": "Illinois",
       "title": "Fermilab PRISM",
       "pay": "$500 a week for 4 weeks, July 12 to August 6, 2027",
@@ -303,7 +315,7 @@
       "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/"
     },
     {
-      "n": "25",
+      "n": "26",
       "provider": "Washington, DC area",
       "title": "Smithsonian Natural History Summer Internship",
       "pay": "$3,500 stipend for 7 weeks, plus lunch",
@@ -314,7 +326,7 @@
       "url": "https://naturalhistory.si.edu/education/youth-programs/high-school-internship-program"
     },
     {
-      "n": "26",
+      "n": "27",
       "provider": "New York City",
       "title": "The Met Summer High School Internship",
       "pay": "2026: $1,100 stipend for 40 hours",
@@ -325,7 +337,7 @@
       "url": "https://www.metmuseum.org/en/opportunities/internships/summer-internships-for-high-school-students"
     },
     {
-      "n": "27",
+      "n": "28",
       "provider": "Seattle area",
       "title": "Fred Hutch Summer High School Internship",
       "pay": "A financial award for finishing. Details go to applicants who interview.",
@@ -336,7 +348,7 @@
       "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html"
     },
     {
-      "n": "28",
+      "n": "29",
       "provider": "Los Angeles",
       "title": "Teen Gallery Guides at the Getty",
       "pay": "A stipend for finishing the program. Amount not listed.",
@@ -347,7 +359,7 @@
       "url": "https://www.getty.edu/education/teen-programs/teen-gallery-guides/"
     },
     {
-      "n": "29",
+      "n": "30",
       "provider": "Multiple cities",
       "title": "DPR Construction Build Up High School Internship",
       "pay": "Paid hourly with transportation stipends. Rate not listed.",
@@ -359,7 +371,7 @@
     },
     {
       "section": "Before you apply",
-      "n": "30",
+      "n": "31",
       "title": "Get these ready this week",
       "lead": "Most of these programs ask for the same few things.",
       "items": [
@@ -376,7 +388,7 @@
     },
     {
       "section": "Programs we cut, and why",
-      "n": "31",
+      "n": "32",
       "title": "These show up on a lot of lists",
       "lead": "We checked these in November. Here is why they are not above.",
       "items": [
