@@ -210,7 +210,7 @@ def build():
         "[Month Year–Present]",
         [
             "[Start with an action verb. Say what you did, who or what it helped, and the result you can prove.]",
-            "[Add a real number only if you know it: people served, items made, hours, dollars, views, time saved, or deadline met.]",
+            "[Add a number only if you know it: people served, items made, hours, dollars or views.]",
         ],
     )
     add_entry(
@@ -241,13 +241,13 @@ def build():
     p.paragraph_format.space_after = Pt(1)
     r = p.add_run("Tools: ")
     set_run(r, size=9.2, bold=True)
-    r = p.add_run("[Only tools you can actually use, such as Google Sheets, Canva, Python, CapCut, or a point-of-sale system]")
+    r = p.add_run("[Only tools you can use, like Google Sheets, Canva, Python, CapCut, or a point-of-sale system]")
     set_run(r, size=9.2, color=GRAY)
     p = doc.add_paragraph()
     p.paragraph_format.space_after = Pt(1)
     r = p.add_run("Languages or certifications: ")
     set_run(r, size=9.2, bold=True)
-    r = p.add_run("[Optional. Name your level honestly and include the issuer/date for a real certification]")
+    r = p.add_run("[Optional. Name your level honestly and add who gave you the certification and when]")
     set_run(r, size=9.2, color=GRAY)
 
     note_table = doc.add_table(rows=1, cols=1)
@@ -261,7 +261,7 @@ def build():
     r = p.add_run("BEFORE YOU SEND IT: ")
     set_run(r, size=8.2, bold=True, color=RGBColor.from_string(NAVY))
     r = p.add_run(
-        "Replace every bracketed prompt. Keep it to one page. Remove your street address, age, photo, references, and anything you cannot explain. Proofread it, then export a PDF named First_Last_Resume.pdf."
+        "Replace every bracketed line, and delete the ones you don’t need. Keep it to one page. Remove your street address, age, photo, references, and anything you cannot explain. Proofread it, then export a PDF named First_Last_Resume.pdf."
     )
     set_run(r, size=8.2, color=RGBColor.from_string(NAVY))
 

@@ -11,7 +11,7 @@ const { name, body, url, urlText, urlPlaceholder } = Astro.props;
 
 <li class="r-item">
   <p class="r-item__text">
-    {name && <strong class="r-item__name">{name}</strong>}{name && <span class="r-item__dash"> — </span>}<span>{body}</span>
+    {name && <strong class="r-item__name">{name}.</strong>}{name && " "}<span>{body}</span>
   </p>
   {
     url && urlText && (
@@ -42,7 +42,6 @@ const { name, body, url, urlText, urlPlaceholder } = Astro.props;
     font-weight: 700;
     color: var(--navy);
   }
-  .r-item__dash { color: var(--ink-soft); }
   .r-item__link {
     display: inline-flex;
     align-items: center;

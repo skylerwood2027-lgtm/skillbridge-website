@@ -101,21 +101,21 @@
         {
           "title": "Introduction to Litigation",
           "by": "Mayer Brown, on Forage",
-          "facts": "1-2 hours · certificate at the end · 16+",
+          "facts": "1-2 hours · certificate after 3 tasks · 16+",
           "what": "You take a pretend client's court case all the way to the closing argument.",
           "url": "https://www.theforage.com/simulations/mayer-brown/intro-litigation-wtmm"
         },
         {
-          "title": "CS50 for Lawyers",
+          "title": "CS50's Computer Science for Lawyers",
           "by": "Harvard",
-          "facts": "About 10 weeks · free certificate once you pass all the assignments · 13+",
+          "facts": "About 10 weeks · free certificate if you get 70% on every assignment · free edX and GitHub accounts (13+)",
           "what": "The tech that shows up in legal cases now, like privacy and cybersecurity.",
           "url": "https://cs50.harvard.edu/law/"
         },
         {
           "title": "Community Policing Defined",
           "by": "U.S. Department of Justice",
-          "facts": "4 hours · certificate when you pass the final test · US accounts only",
+          "facts": "4 hours · certificate if you get 80% on the final test · US accounts only · finish it by December 31 of the year you start",
           "what": "How police team up with a neighborhood to solve problems before they turn into crimes.",
           "url": "https://copstrainingportal.org/offering/community-policing-defined/"
         }
@@ -150,7 +150,7 @@
           "url": "https://www.open.edu/openlearn/health-sports-psychology/forensic-psychology/content-section-overview"
         }
       ],
-      "note": "For each Open University badge, pass 2 short quizzes (you can retake them). In the US, call or text 988 if you or a friend is struggling right now."
+      "note": "For each Open University badge, open every week of the course and get 50% on 2 short quizzes (you can retake them). In the US, call or text 988 if you or a friend is struggling right now."
     },
     {
       "id": "finance",
@@ -206,7 +206,7 @@
         {
           "title": "CS50",
           "by": "Harvard",
-          "facts": "About 12 weeks · the certificate is free once you pass all the assignments · free edX and GitHub accounts (13+)",
+          "facts": "About 12 weeks · free certificate if you get 70% on every problem set and the final project · free edX and GitHub accounts (13+)",
           "what": "Harvard's intro coding class: you learn Python and make your own website.",
           "url": "https://cs50.harvard.edu/x/"
         }
@@ -222,7 +222,7 @@
         {
           "title": "ICS 100",
           "by": "FEMA",
-          "facts": "2 hours · certificate when you pass the final test · free Login.gov account (13+)",
+          "facts": "2 hours · certificate when you pass the final test · free FEMA student ID and Login.gov account (13+)",
           "what": "In a disaster, hospitals and EMTs use this system so everyone knows who's in charge.",
           "url": "https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en"
         },
@@ -280,7 +280,7 @@
         {
           "title": "Graphic Design Essentials",
           "by": "Canva",
-          "facts": "Under an hour · certificate after a short test · 13+",
+          "facts": "Under an hour · certificate if you get every question right on a short test (you can retake it) · 13+",
           "what": "Making posts and graphics that don't look homemade.",
           "url": "https://www.canva.com/design-school/courses/graphic-design-essentials/"
         },
@@ -310,7 +310,7 @@
         {
           "title": "MATLAB Onramp",
           "by": "MathWorks",
-          "facts": "A couple of hours · a parent's OK to sign up if you're under 18",
+          "facts": "About 3.5 hours · a parent's OK to sign up if you're under 18",
           "what": "Engineers use MATLAB to do the math behind a design and check test results.",
           "url": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted"
         },

@@ -58,7 +58,7 @@ function renderEntry(e) {
           ? `<div class="act">
               <a class="btn" href="${esc(e.action.url)}">${esc(e.action.label)}${EXT_ICON}</a>
               <span class="act__url"><b>${showUrl(e.action.url)}</b>${
-                e.action.note ? ` — ${esc(e.action.note)}` : ''
+                e.action.note ? ` &nbsp;${esc(e.action.note)}` : ''
               }</span>
             </div>`
           : ''
@@ -79,11 +79,14 @@ function renderRow(e) {
       <a class="row__link" href="${esc(e.url)}">Official page${EXT_ICON}</a>
     </div>
     <div class="row__grid">
-      <p><b>Pay</b> ${esc(e.pay)}</p>
+      <p><b>${esc(e.payLabel ?? 'Pay')}</b> ${esc(e.pay)}</p>
       <p><b>Deadline</b> ${esc(e.deadline)}</p>
     </div>
+    ${e.lead ? `<p>${esc(e.lead)}</p>` : ''}
+    ${e.gpa ? `<p><b>GPA</b> ${esc(e.gpa)}</p>` : ''}
     <p><b>Who</b> ${esc(e.who)}</p>
-    <p><b>How hard</b> <strong>${esc(e.odds)}</strong>${e.oddsNote ? ` ${esc(e.oddsNote)}` : ''}</p>
+    ${e.send ? `<p><b>You send</b> ${esc(e.send)}</p>` : ''}
+    ${e.odds ? `<p><b>How hard</b> <strong>${esc(e.odds)}</strong>${e.oddsNote ? ` ${esc(e.oddsNote)}` : ''}</p>` : ''}
   </section>`;
 }
 
@@ -141,7 +144,9 @@ ${SYSTEM_CSS}
 </body></html>`;
 }
 
-const files = (await readdir(SRC)).filter((f) => f.endsWith('.json')).sort();
+// Pass part of a slug to build only the matching guides.
+const only = process.argv[2] ?? '';
+const files = (await readdir(SRC)).filter((f) => f.endsWith('.json') && f.includes(only)).sort();
 if (!files.length) {
   console.error('[resource-pdf] no JSON sources in', SRC);
   process.exit(1);
@@ -159,12 +164,20 @@ try {
     await page.evaluate(() => document.fonts.ready);
     // body's own box, not documentElement.scrollHeight — the latter is clamped to
     // the viewport and would report a half-empty sheet as full.
-    const flow = await page.evaluate(() => document.body.getBoundingClientRect().height);
+    const { full, tail } = await page.evaluate(() => {
+      const body = document.body.getBoundingClientRect();
+      const last = [...document.querySelectorAll('.item--page-break')].pop();
+      return { full: body.height, tail: last ? body.bottom - last.getBoundingClientRect().top : null };
+    });
     await page.pdf({ path: outPath, ...PDF_OPTIONS(doc.title) });
     await page.close();
 
     const buf = await readFile(outPath);
     const { size } = await stat(outPath);
+    // A forced break leaves white space the flow height can't see, so measure from
+    // the last one when there is one.
+    const pageCount = balanceReport(buf, full).pages;
+    const flow = tail === null ? full : tail + (pageCount - Math.ceil(tail / PRINT_H)) * PRINT_H;
     const { pages, lastFill } = balanceReport(buf, flow);
     const thin = lastFill < 18;
     if (thin) warnings++;

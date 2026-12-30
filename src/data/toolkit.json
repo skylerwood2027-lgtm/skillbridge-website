@@ -1,74 +1,74 @@
 {
   "title": "SkillBridge Starter Toolkit",
-  "tagline": "These are the free tools two high schoolers used to land internships and build a network, with no paywalls and no trials that start charging you two weeks later.",
-  "intro": "Every tool here was free when we checked in June 2026. When \"free\" comes with a catch, like needing a library card, we say so. The \"free\" tools that turn out to be traps are listed at the bottom.",
+  "tagline": "Free websites for getting experience, making a resume and finding your first job or internship.",
+  "intro": "We checked these on December 30, 2026. If \"free\" has a catch, like needing a library card or being 16, we say so.",
   "sections": [
     {
       "n": 1,
-      "title": "Get experience (when you have none yet)",
-      "shortLabel": "Real experience",
+      "title": "Get experience when you have none",
+      "shortLabel": "Get experience",
       "items": [
         {
           "name": "Forage",
-          "body": "free virtual job simulations from real companies; do intern-style tasks in a few hours and earn a certificate for your resume/LinkedIn; no application, 16+.",
+          "body": "Free practice projects written by companies. You do the kind of work an intern would, it takes a few hours, and most give you a certificate. You have to be 16. On your resume it goes under Certifications, not work experience.",
           "url": "https://www.theforage.com",
           "urlText": "theforage.com"
         },
         {
-          "name": "Start your own thing",
-          "body": "a club, project, or event at your school; \"founder\" beats \"member\" on every application; free, ungatekeepable."
+          "name": "A small project of your own",
+          "body": "Make a flyer for a club, run one event, or build something for a class you like. Our project guide walks you through picking one.",
+          "url": "https://joinskillbridge.com/resources/no-experience-project-starter.pdf",
+          "urlText": "Resume project guide"
         },
         {
-          "name": "Your city's Summer Youth Employment Program",
-          "body": "many cities run paid teen summer jobs; search \"[your city] summer youth employment\"; free to apply, usually paid."
+          "name": "Your city's summer jobs program",
+          "body": "A lot of cities pay teens to work in the summer. Search your city's name and \"summer youth employment.\" Look in January, because some close by March."
         }
       ]
     },
     {
       "n": 2,
-      "title": "Get certified (free certs you can list)",
-      "shortLabel": "Free certs",
+      "title": "Get a free certificate",
+      "shortLabel": "Free certificates",
       "items": [
         {
-          "name": "HubSpot Academy",
-          "body": "employer-recognized marketing/sales/content certs, a few hours each; certs + exams 100% free.",
-          "url": "https://academy.hubspot.com",
-          "urlText": "academy.hubspot.com"
-        },
-        {
           "name": "freeCodeCamp",
-          "body": "free coding certs (web design, JavaScript, Python), built around projects and shareable; nonprofit, no paywall or card.",
+          "body": "Free coding certificates for web design, JavaScript and Python. You build projects to earn them, so you have something to show after.",
           "url": "https://www.freecodecamp.org",
           "urlText": "freecodecamp.org"
         },
         {
           "name": "Google Skillshop",
-          "body": "free Google Ads & Analytics certs from Google.",
+          "body": "Free classes from Google. Fundamentals of Digital Marketing gives you a badge and takes about 40 hours.",
           "url": "https://skillshop.withgoogle.com",
           "urlText": "skillshop.withgoogle.com"
+        },
+        {
+          "name": "Our certificate list",
+          "body": "Free ones we checked, sorted by what you want to do, like healthcare, law or engineering.",
+          "url": "https://joinskillbridge.com/certs",
+          "urlText": "joinskillbridge.com/certs"
         }
       ]
     },
     {
       "n": 3,
-      "title": "Learn new skills (free course libraries)",
-      "shortLabel": "Learn new skills",
+      "title": "Learn something new",
+      "shortLabel": "Learn something new",
       "items": [
         {
-          "name": "LinkedIn Learning",
-          "body": "16,000+ courses, free with a public library card (free digital card available online in minutes), completion certs.",
-          "url": "https://www.linkedin.com/learning",
-          "urlText": "linkedin.com/learning"
-        },
-        {
           "name": "Khan Academy",
-          "body": "free academic lessons + a careers section; nonprofit.",
+          "body": "Free lessons for school and the SAT, plus videos where people explain their jobs and what they get paid.",
           "url": "https://www.khanacademy.org",
           "urlText": "khanacademy.org"
         },
         {
+          "name": "LinkedIn Learning",
+          "body": "Video courses for things like Excel and Photoshop. It's paid, but a lot of public libraries give it to you free. Search your library's website for \"LinkedIn Learning\" and sign in from there with your card."
+        },
+        {
           "name": "Coursera",
-          "body": "audit almost any university course free (you get the lessons without a certificate); cert costs money unless you apply for financial aid.",
+          "body": "Classes from universities. Only the first part of most courses is free now. You can apply for financial aid on the rest.",
           "url": "https://www.coursera.org",
           "urlText": "coursera.org"
         }
@@ -76,24 +76,24 @@
     },
     {
       "n": 4,
-      "title": "Build your resume and portfolio",
-      "shortLabel": "Resume & portfolio",
+      "title": "Make your resume",
+      "shortLabel": "Make your resume",
       "items": [
         {
+          "name": "Google Docs",
+          "body": "Start here. It's free and you can download your resume as a PDF. Open our template in it and fill in your own details.",
+          "url": "https://joinskillbridge.com/resources/skillbridge-high-school-resume-template.docx",
+          "urlText": "Resume template"
+        },
+        {
           "name": "FlowCV",
-          "body": "clean ATS-friendly resumes (they work with automated application screening), unlimited watermark-free PDF downloads, no trial/card/paywall; first resume free forever.",
+          "body": "Pick a design and type in your details. One resume is free with no watermark.",
           "url": "https://flowcv.com",
           "urlText": "flowcv.com"
         },
         {
-          "name": "Google Docs",
-          "body": "simplest free option; free resume templates → PDF.",
-          "url": "https://docs.google.com",
-          "urlText": "docs.google.com"
-        },
-        {
           "name": "Canva",
-          "body": "free for visual portfolios/mockups/graphics; use FlowCV or Docs for your resume (Canva's fancy templates can confuse application scanners).",
+          "body": "Good for flyers, slides and portfolios. For a resume, use Docs or FlowCV, because some job sites have trouble reading Canva's fancier designs.",
           "url": "https://www.canva.com",
           "urlText": "canva.com"
         }
@@ -106,48 +106,49 @@
       "items": [
         {
           "name": "Indeed",
-          "body": "biggest job board; filter for part-time/entry-level jobs to find teen-friendly roles.",
+          "body": "Good for part-time jobs near you. Search your zip code, filter by part-time, and check the age in the posting. You have to be 16 to use it.",
           "url": "https://www.indeed.com",
           "urlText": "indeed.com"
         },
         {
-          "name": "Named programs worth knowing",
-          "body": "NASA High School Internships (16+), Microsoft High School Discovery Program (paid), and similar programs run every summer; competitive, but open to high schoolers; search the program name + \"high school.\""
-        },
-        {
-          "name": "Forage (again)",
-          "body": "when you can't land a formal internship yet, a finished simulation is the next best resume line."
+          "name": "Our paid summer list",
+          "body": "Paid summer programs that take high schoolers, with the pay and the deadline for each.",
+          "url": "https://joinskillbridge.com/resources/paid-summer-programs-2027.pdf",
+          "urlText": "Paid summer list"
         }
       ]
     },
     {
       "n": 6,
-      "title": "Network and LinkedIn (our whole thing)",
-      "shortLabel": "Network & LinkedIn",
+      "title": "Find people to ask",
+      "shortLabel": "Find people to ask",
       "items": [
         {
           "name": "LinkedIn",
-          "body": "free, and the most useful account a high schooler can make; opportunities come through people, and this is where they are.",
+          "body": "Look up people who went to your school and ask how they got started. You have to be 16.",
           "url": "https://www.linkedin.com",
           "urlText": "linkedin.com"
         },
         {
-          "body": "Pair it with LinkedIn Learning above, and follow us for posts on setting up a profile that isn't empty, messaging strangers without being awkward, and getting replies."
+          "name": "Bridge Finder",
+          "body": "Type in a company and your school. It opens the right LinkedIn search and gives you a message to edit.",
+          "url": "https://joinskillbridge.com/bridge-finder",
+          "urlText": "joinskillbridge.com/bridge-finder"
         }
       ]
     }
   ],
   "traps": {
-    "title": "⚠️ \"Free\" tools that turn out to be traps",
+    "title": "Sites that look free but charge you",
     "items": [
       {
-        "body": "Zety, Resume Genius, Resume.io — cheap trials that auto-renew to ~$24–26 every four weeks; use FlowCV instead."
+        "body": "Resume.io and Resume Genius let you build a resume, then ask for a card to download the PDF. The trial is about $3, and then it's $24 to $30 every four weeks until you cancel. Use Google Docs."
       },
       {
-        "body": "If a \"free\" tool wants a credit card before you've made anything, close the tab."
+        "body": "If a site calls itself free and asks for a card first, close the tab."
       }
     ]
   },
-  "outroLead": "This is the shortlist we recommend.",
+  "outroLead": "Pick one and use it this week.",
   "outroDiscord": ""
 }

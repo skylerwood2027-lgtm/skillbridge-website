@@ -1,0 +1,106 @@
+{
+  "slug": "ai-tools-for-school-and-jobs",
+  "title": "AI Tools for School and Job Search",
+  "subtitle": "Which AI to use, how old you have to be, and prompts you can copy.",
+  "intro": "You don't need five AI apps. Pick one from the first section, find what you're doing tonight, and copy the prompt. Put your own details where the [brackets] are.",
+  "entries": [
+    {
+      "n": "1",
+      "title": "Pick one",
+      "lead": "All of these have a free version. The age rules are different, so check yours.",
+      "items": [
+        "ChatGPT: good for studying, practicing interviews out loud and most other things. 13 and up, with a parent's OK if you're under 18.",
+        "Gemini: good if your notes are already in Google Drive. 13 and up. On a school account, your school has to turn it on.",
+        "Claude: what we use for most of our writing and studying. You have to be 18, so if you're younger, use these prompts in ChatGPT or Gemini.",
+        "Perplexity: it searches the web and links to sources. Starting January 1, 2027, you have to be 18."
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Studying",
+      "lead": "Have it quiz you. You'll remember more than if you read a summary.",
+      "items": [
+        "\"Here are my notes: [paste them]. Quiz me one question at a time. Wait for my answer, then tell me what I got wrong and why.\"",
+        "\"I don't get this part: [paste it]. Explain it with an example, then give me one to try myself.\"",
+        "Ask your teacher what's allowed before you use it on an assignment."
+      ],
+      "action": {
+        "label": "Studying for the SAT?",
+        "url": "https://joinskillbridge.com/sat",
+        "note": "Our two SAT coach prompts, with the setup steps."
+      }
+    },
+    {
+      "n": "3",
+      "title": "Resume lines",
+      "lead": "If you ask for a number, it'll make one up. Tell it not to.",
+      "items": [
+        "\"I'm in high school and this is for my resume. Here's what I did: [say it like you'd tell a friend]. Turn it into one line that starts with a verb. Only use what I told you. If a number would help, ask me for it.\"",
+        "Read the line out loud. If you couldn't explain it in an interview, change it."
+      ],
+      "pageBreakBefore": true
+    },
+    {
+      "n": "4",
+      "title": "Interview practice",
+      "lead": "In the ChatGPT app you can do this with voice, so you're practicing out loud.",
+      "items": [
+        "\"You're the manager at [place] and I'm interviewing for [job]. I'm in high school. Ask me one question at a time. After each answer, tell me the one thing that was unclear and let me try again.\"",
+        "Don't let it write your answers. You'll sound like you're reading."
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Messages to adults",
+      "lead": "Write it yourself first. People get a lot of AI messages now, and they can tell.",
+      "items": [
+        "Write three sentences: who you are, why you picked them, and one question.",
+        "Then paste it in: \"I'm in high school and I'm sending this to [who]. Don't rewrite it. Tell me what's confusing, what I can cut, and if I spelled anything wrong.\"",
+        "If it gives you a new version anyway, take the fixes you like and keep your own words."
+      ],
+      "action": {
+        "label": "See examples of short messages",
+        "url": "https://joinskillbridge.com/resources/find-a-high-school-internship.pdf",
+        "note": "Section 2 has three you can change."
+      }
+    },
+    {
+      "n": "6",
+      "title": "Picking between two things",
+      "lead": "Good for clubs, classes and summer plans.",
+      "items": [
+        "\"I'm choosing between [A] and [B]. I have about [hours] a week and I care most about [what]. Ask me five questions first, then tell me which one you'd pick and what would change your mind.\""
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Check anything that matters",
+      "lead": "AI can sound sure and be wrong, especially about dates.",
+      "items": [
+        "For a deadline, an age rule or a scholarship, open the official website yourself.",
+        "If it gives you a source, click it and make sure the page says that."
+      ],
+      "warn": "Don't paste in passwords, your address, your student ID, your family's money information, or somebody else's private messages."
+    },
+    {
+      "n": "8",
+      "title": "Who we learned from",
+      "lead": "A lot of the prompts and systems we use started with Maverick (@mavgpt). He goes much deeper on AI than we do, and his guides are free.",
+      "action": {
+        "label": "Open mavgpt.ai",
+        "url": "https://mavgpt.ai",
+        "note": "Free prompts and guides."
+      }
+    }
+  ],
+  "rule": {
+    "title": "Before you send or turn in anything",
+    "items": [
+      "You read the whole thing.",
+      "It sounds like you.",
+      "Everything in it is true."
+    ]
+  },
+  "verified": "2026-12-30",
+  "verifyNote": "We checked the age rules on each company's own website on this date. They change, so look again before you sign up."
+}

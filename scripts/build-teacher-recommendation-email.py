@@ -48,14 +48,14 @@ SAMPLE = [
 ]
 
 BEFORE = [
-    ("Ask in person first if you can. ", "Then send this email the same day, so they have every detail in one place."),
+    ("Ask in person first if you can. ", "You could say, “I'm applying to [program]. Could you write me a recommendation by [date]?” If they say yes, send this email the same day so they have every detail in one place."),
     ("Give them time. ", "A few weeks is the minimum, and more is better. Some schools set their own rules, so ask how far ahead your teacher wants requests."),
     ("Pick a teacher who knows you. ", "A class where they watched you work beats a famous teacher who barely knows your name."),
 ]
 
 AFTER = [
     ("No résumé? ", "Attach a short list of what you do outside class instead: a job, a sport, a club, or helping at home."),
-    ("Send one reminder, not five. ", "A week before the deadline is enough."),
+    ("Send one reminder a week before. ", "“Hi Ms. Chen, just a reminder that my letter is due next Friday. Did the upload link come through?”"),
     ("Say thank you again ", "once the letter is in, and tell them how it turned out."),
 ]
 

@@ -43,8 +43,8 @@
       "lead": "Featured sits above your Activity section and stays hidden until you add something.",
       "items": [
         "Jordan pinned a photo of the food drive flyer.",
-        "A class project, a slideshow, a video or a link to a post all work.",
-        "One good item beats five weak ones."
+        "A class project, a slideshow, a video or a link to a post all work. Crop out other people's names and phone numbers first.",
+        "One good thing is enough."
       ]
     },
     {
@@ -64,35 +64,34 @@
       "title": "Keep Education and Skills short",
       "lead": "List your high school and the year you expect to graduate. Add summer programs you finished.",
       "items": [
-        "Add coursework only if it explains your interest.",
         "For skills, pick a few you could explain if someone asked. Jordan added Canva, Google Slides and Spanish.",
         "Skip broad traits like “hardworking.” Your examples show those."
-      ]
+      ],
+      "pageBreakBefore": true
     },
     {
       "n": "7",
       "title": "Send one specific question when you connect",
-      "lead": "Find someone whose work looks interesting, like an alum from your school, and add a note to your connection request.",
+      "lead": "Find someone whose work looks interesting, like an alum from your school. Hit Connect, then Add a note.",
       "items": [
         "Jordan's note says “Hi [Name], I'm a [junior] at [your school] too. I saw you went into [design]. What was the first [project you put in your portfolio]?”",
-        "Change every bracket. Ask about something they did, so the answer takes a minute, not an hour.",
+        "Change every bracket, and ask about something they did so it's quick to answer.",
         "Ask about their path, not for a job.",
-        "On a free account you can add a note to three connection requests a month, up to 200 characters each. You can only message people you're connected with."
-      ],
-      "note": "Filled in, Jordan's note is well under 200 characters."
+        "On a free account you can add a note to three connection requests a month, up to 200 characters each. You usually can't message someone until they accept."
+      ]
     },
     {
       "n": "8",
       "title": "If you're under 18, check your message settings",
-      "lead": "LinkedIn lets you choose to receive messages only from your connections.",
+      "lead": "You can set it so only your connections can message you, which keeps out recruiters and strangers.",
       "items": [
-        "LinkedIn says this keeps recruiters and other members from contacting you.",
-        "Only connect with people you've met or can tell are real professionals, like alumni and teachers."
+        "Only connect with people you've met or can check, like teachers and people who went to your school. Someone with a nice profile can still be fake.",
+        "Leave your phone number and address off your profile."
       ],
       "action": {
         "label": "Browse the free library",
         "url": "https://joinskillbridge.com/resources",
-        "note": "Every free SkillBridge guide and template, including 3 Better Networking Questions for when someone replies."
+        "note": "All our free guides."
       }
     }
   ],
@@ -106,6 +105,6 @@
       "One specific question in your first note"
     ]
   },
-  "verified": "2026-11-22",
-  "verifyNote": "LinkedIn rules checked live on LinkedIn Help (answers a563153, a6239760, 62940, a552452, a554351, a593695, a554472), students.linkedin.com and the User Agreement on 2026-11-22. Jordan is a made-up example."
+  "verified": "2026-12-30",
+  "verifyNote": "We checked these rules on LinkedIn's help pages. Jordan is made up."
 }

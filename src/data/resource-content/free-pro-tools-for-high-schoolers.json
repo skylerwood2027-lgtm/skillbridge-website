@@ -3,7 +3,7 @@
   "title": "3 Pro Tools High Schoolers Get Free",
   "subtitle": "How to get each one, who can apply, and what you need ready.",
   "fromVideo": "From the video: pro software you can get free in high school",
-  "intro": "Professionals pay for this software. Each company has a free version for students, and high school counts for all three.",
+  "intro": "Professionals pay for this software. Each company gives it to students free, and high school counts for all three.",
   "rulePosition": "top",
   "rule": {
     "title": "Start with the one that fits you",
@@ -21,9 +21,10 @@
       "title": "AutoCAD and Fusion",
       "lead": "AutoCAD is for 2D and 3D drawings, and it normally costs $2,095 a year. Fusion is a separate app for designing 3D products.",
       "items": [
-        "Free for one year. You can renew while you’re still eligible.",
-        "Accredited middle schools and high schools count.",
-        "You confirm that you’re enrolled at your school."
+        "Free for a year, and you can renew while you're in school.",
+        "You have to be 13 and go to an accredited school.",
+        "Have a school document ready with your full name, your school and a date from this term. If they ask for it, you get 14 days to upload it.",
+        "It's for learning, so you can't use it for paid work."
       ],
       "note": "One tool in the program, Flow Studio, is only for college students who are 18 or older.",
       "action": {
@@ -38,10 +39,10 @@
       "lead": "A bundle of coding tools. It includes Copilot Student, an AI coding helper that’s free for verified students.",
       "items": [
         "You have to be at least 13.",
-        "Upload your class schedule, your transcript, or a school ID with a current date on it.",
-        "You need a GitHub account before you apply."
+        "Make a GitHub account first. If it asks for your school email, add it to your account before you apply.",
+        "Upload your class schedule, your transcript, or a school ID with a current date on it."
       ],
-      "note": "Copilot Student has limited chat and agent use. The paid version, Copilot Pro, is $10 a month.",
+      "note": "Copilot can take a few days to turn on after you're approved. If it only shows you paid plans, don't pay. Wait and check again.",
       "action": {
         "label": "Open the Student Developer Pack",
         "url": "https://education.github.com/pack"
@@ -52,13 +53,14 @@
       "n": "3",
       "provider": "Figma for Education",
       "title": "Figma Professional",
-      "lead": "The design app for websites and apps. A full Professional seat is normally $16 a month.",
+      "lead": "The design app for websites and apps. The paid plan is normally $16 a month if you pay for a year.",
       "items": [
-        "Free for one year. You can reapply if you’re still a student.",
-        "For students over 13.",
-        "Apply with your school email and choose “High school” as your school type."
+        "Free for a year. You can apply again if you're still a student.",
+        "For students over 13. In California you have to be 16 to apply on your own.",
+        "Make a Figma account with your school email, then apply and pick \"High school\" as your school type.",
+        "Once you're approved, upgrade your team to the free education plan."
       ],
-      "note": "Figma’s AI tools aren’t included for high school accounts.",
+      "note": "High school accounts don't get Figma's AI tools, Figma Make or Figma Sites.",
       "action": {
         "label": "Open Figma for Education",
         "url": "https://www.figma.com/education/apply",
@@ -66,6 +68,6 @@
       }
     }
   ],
-  "verified": "2026-12-19",
+  "verified": "2026-12-30",
   "verifyNote": "We read each company’s official page on that date. Prices and student rules change, so check the page before you apply."
 }

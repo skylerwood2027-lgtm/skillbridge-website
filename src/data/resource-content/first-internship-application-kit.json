@@ -1,72 +1,73 @@
 {
   "slug": "first-internship-application-kit",
-  "title": "First Internship Application Kit",
-  "subtitle": "The three things to check before you submit, plus the message to send after — none of which require pretending you have experience you do not have.",
+  "title": "First Internship Application Checklist",
+  "subtitle": "What to check before you submit, and the messages to send after.",
   "fromVideo": "From the video: before your first internship application",
-  "intro": "The application puts your name in the pile. A project and a good conversation give them something to remember. Work through the checklist, then send the message. Nothing here asks you to invent a title or a job you did not have.",
+  "intro": "You don't need an internship to apply for one. You do need one thing on your resume you can talk about, a LinkedIn headline that says who you are, and one person at the company who's heard from you.",
   "entries": [
     {
       "n": "1",
-      "title": "Your resume names a project, not just classes",
-      "lead": "Open your resume. Find one line that is a thing you finished, not a course you took.",
+      "title": "Put one project on your resume",
+      "lead": "Look for one line about something you made, ran or fixed. A class doesn't count.",
       "items": [
-        "If it is there, make sure it has a verb, a result, and a link or a number.",
-        "If it is not there, you are not ready to submit yet. Pick one project and finish it first.",
-        "Do not write \"intern\" for something that was not an internship. Write \"project\" and say what you did."
+        "Start it with a verb and end with what came out of it. \"Made 6 flyers for the school food drive\" works. \"Helped with the food drive\" doesn't say what you did.",
+        "No line like that yet? The project guide below takes about two weeks.",
+        "If the deadline is sooner than that, apply anyway. Use the best thing you've done for a club, a class or your family.",
+        "Don't write \"intern\" if it wasn't an internship. Write \"project\" and say what you did."
       ],
-      "note": "Classes show you attended. A project shows you finished something without being graded on it.",
       "action": {
-        "label": "Get the project starter",
+        "label": "Get the project guide",
         "url": "https://joinskillbridge.com/resources/no-experience-project-starter.pdf",
-        "note": "If this step stopped you, start there — it walks you through picking and finishing one project."
+        "note": "Pick a small project, finish it and write it up."
       }
     },
     {
       "n": "2",
-      "title": "Your LinkedIn headline says what you are building toward",
-      "lead": "Go beyond your school name. Someone reading it should know what you are into in under three seconds.",
+      "title": "Fix your LinkedIn headline",
+      "lead": "Start with your grade and school, then add what you're working on. You have to be 16 to have a LinkedIn, so skip this if you're younger.",
       "items": [
-        "Weak: \"Student at [High School]\" — true, but it says nothing.",
-        "Better: what you are building toward plus where you are. Example: \"High school student building skills in marketing and analytics.\"",
-        "Keep it honest. Do not claim a role, a company, or a title you do not hold."
+        "Weak: \"Student at Lincoln High School.\"",
+        "Better: \"Junior at Lincoln High School | Interested in marketing | I run the yearbook Instagram.\"",
+        "Only list titles you have."
       ],
       "action": {
-        "label": "Get the resume starter",
-        "url": "https://joinskillbridge.com/resources/skillbridge-high-school-resume-starter.docx",
-        "note": "An editable one-page template with the project section already laid out."
+        "label": "Get the LinkedIn guide",
+        "url": "https://joinskillbridge.com/resources/linkedin-for-high-schoolers.pdf",
+        "note": "A full example profile, section by section."
       }
     },
     {
       "n": "3",
-      "title": "After you apply, find one person and ask a specific question",
-      "lead": "Pick one person and ask one question, without asking for a referral.",
+      "title": "Message one person who works there",
+      "lead": "Open the company's LinkedIn page and click People. Look for someone who went to your school or does the job you applied for.",
       "items": [
-        "Do not open by asking for a referral, a job, or an internship. That ends the conversation before it starts.",
-        "Ask about their work. Example: \"What skill mattered most when you started in this role?\"",
-        "Keep it to three or four lines. Say who you are, say you applied, ask the one question, stop."
+        "Example: \"Hi Ms. Patel, I'm a junior at Lincoln High and I just applied for your summer marketing internship. I saw you run the Instagram. How do you pick what to post?\"",
+        "Swap in something you saw about their work, so they can tell you looked.",
+        "Keep it under 200 characters. That's the limit for a note on LinkedIn's free plan, and you get about three a month.",
+        "Don't ask for a referral in the first message. They haven't met you yet."
       ],
-      "note": "You are starting a conversation, not submitting a second application."
+      "pageBreakBefore": true
     },
     {
       "n": "4",
-      "title": "The follow-up",
-      "lead": "What to do with the answer, and when to let it go.",
+      "title": "What to send next",
+      "lead": "Most people won't answer the first time, so don't take it personally.",
       "items": [
-        "If they reply, thank them and say what you did with the answer. \"I looked into the tool you mentioned and built X with it\" is the strongest second message you can send.",
-        "If they do not reply within a week, leave it. One message, no chasing. People are busy and it is not about you.",
-        "Either way, write down the tool, skill, or problem they mentioned and go learn it."
+        "If they answer, try what they said before you write back. \"Hi Ms. Patel, I planned a week of posts for our yearbook account like you said. The behind-the-scenes one got the most likes. Thank you!\"",
+        "If you don't hear back in a week, follow up once. \"Hi Ms. Patel, just checking if you saw this. No worries if you're busy.\" After that, move on to someone else.",
+        "If it's been two weeks since applications closed, email the contact on the posting. \"Hi, I applied for the summer marketing internship on March 3. Have you made a decision yet? Thank you, Maya Torres.\""
       ]
     }
   ],
   "rule": {
     "title": "Before you hit submit",
     "items": [
-      "One project line on the resume, with a verb, a result, and a link or number.",
-      "A LinkedIn headline that says what you are building toward.",
-      "One person found, one specific question written and sent.",
-      "Nothing on the application you could not explain out loud."
+      "One project line with a verb and a result.",
+      "A headline with your grade, your school and what you're working on.",
+      "One person picked and one question written for them.",
+      "You could explain everything on the application out loud."
     ]
   },
-  "verified": "2026-07-28",
-  "verifyNote": "The example wording here is an example, not a script to paste. Put it in your own words before you send it."
+  "verified": "2026-12-30",
+  "verifyNote": "Maya, Ms. Patel and Lincoln High are made up. Use the examples for the length and the order, and put your own details in."
 }

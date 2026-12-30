@@ -1,70 +1,77 @@
 {
   "slug": "three-better-networking-questions",
   "title": "3 Better Networking Questions",
-  "subtitle": "Three questions to ask after someone replies to your LinkedIn message or agrees to a quick call.",
+  "subtitle": "What to ask once someone replies to your message or gets on a call with you.",
   "fromVideo": "From the video: what to ask when they say yes",
-  "intro": "Do not send all three in your first DM. Start with a specific opener, wait for a reply, then ask one question that fits their experience. Listen to the answer before you choose a follow-up.",
+  "intro": "Don't send all three at once. In messages, ask the one that fits them and wait for the answer. On a call, you'll have time for all three.",
   "entries": [
     {
       "n": "1",
-      "title": "What helped you get your first opportunity when you did not have much experience yet?",
-      "lead": "Use this with an intern, recent graduate, or anyone only a few steps ahead of you.",
+      "title": "What helped you get your first opportunity when you didn't have much experience yet?",
+      "lead": "Good for college students, interns and anyone a few years ahead of you.",
       "items": [
-        "Listen for a person, program, project, class, or habit you can investigate.",
-        "A useful follow-up is: What do you think made the biggest difference?",
-        "Keep it about their path. Do not turn it into: Can you get me an internship?"
+        "Listen for a name you can look up later, like a program, a class or a person.",
+        "Follow up with: \"Which part of that helped the most?\"",
+        "Don't turn it into \"Can you get me an internship?\" You just met them."
       ],
-      "note": "Why it works: their first step is recent enough to remember and realistic enough for you to use."
+      "note": "Shorter way to say it: \"How'd you get your first internship if you had no experience?\""
     },
     {
       "n": "2",
       "title": "What do beginners in your field usually misunderstand?",
-      "lead": "This gets the correction that rarely appears on a company website.",
+      "lead": "They'll tell you what they got wrong, which you won't find on a company's website.",
       "items": [
-        "You learn which skills, classes, or job titles people overvalue or overlook.",
-        "A useful follow-up is: What does a beginner usually find out too late?",
-        "Write down the part that changes what you were planning to do."
+        "You might hear that a class you were going to take doesn't matter much, or that one you skipped does.",
+        "Follow up with: \"When did you figure that out?\"",
+        "Write down anything that changes your plan."
       ],
-      "note": "Why it works: you are asking for judgment from experience, not a fact you could search."
+      "note": "Shorter way to say it: \"What do people get wrong when they're starting out?\""
     },
     {
       "n": "3",
-      "pageBreakBefore": true,
       "title": "If you were in my position, what would you do in the next 30 days?",
-      "lead": "Use this near the end of the conversation to turn advice into one next move.",
+      "lead": "Save this for the end. Tell them your grade, what you're into and what you've tried so far, or they'll have to guess.",
       "items": [
-        "Give them enough context first: your grade, your interest, and what you have already tried.",
-        "A useful follow-up is: If I did one thing this week, which would you pick?",
-        "Write down the exact action, not just the general topic."
+        "Example: \"I'm a sophomore, I want to do design, and so far I've made a few flyers for my club. What would you do in the next 30 days if you were me?\"",
+        "Follow up with: \"If I only have time for one of those, which one?\""
       ],
-      "note": "Why it works: a short time frame makes the answer specific and easier to act on."
+      "pageBreakBefore": true
     },
     {
       "n": "4",
-      "title": "Follow up with proof that you listened",
-      "lead": "The best thank-you message shows that their answer changed what you did.",
+      "title": "How to start and end the call",
+      "lead": "The first 20 seconds are the awkward part, so know what you're going to say.",
       "items": [
-        "Write down one recommendation before you close the conversation.",
-        "Try it, research it, or make a first attempt within a week.",
-        "Then send: Hey Maria, thanks again. You mentioned X, so I tried Y. I appreciated the advice."
+        "Start: \"Hi Maria, thanks for calling. I'm a sophomore at Lincoln and I'm into design. I've got three questions, so this should only take about 10 minutes.\"",
+        "At the end: \"Is there anyone else you think I should talk to?\"",
+        "Then stop on time, even if it's going well. They can always offer to keep talking."
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Try one thing, then tell them",
+      "lead": "Say thank you the same day. Then do one thing they told you and send them a second message about it.",
+      "items": [
+        "Same day: \"Thank you for talking to me today! I'm going to try Figma this weekend like you said.\"",
+        "After you try it: \"Hi Maria, I redid our club flyer in Figma. It took me four hours, but it looks way better than the old one. Thank you for telling me about it!\""
       ],
-      "note": "Do not ask for another favor in the thank-you. Give the relationship room to grow.",
+      "note": "Don't ask for another favor in the thank-you.",
       "action": {
-        "label": "Browse the free library",
+        "label": "See the other free guides",
         "url": "https://joinskillbridge.com/resources",
-        "note": "Every free SkillBridge guide and template, including the Starter Toolkit."
+        "note": "Resume templates and internship guides."
       }
     }
   ],
   "rule": {
-    "title": "The pocket version",
+    "title": "Have this open during the call",
     "items": [
       "What helped you get your first opportunity?",
-      "What do beginners misunderstand?",
-      "What would you do in my position over the next 30 days?",
-      "Ask one question, listen, act on the answer, and follow up with what you did."
+      "What do beginners usually misunderstand?",
+      "What would you do in the next 30 days if you were me?",
+      "Is there anyone else I should talk to?"
     ]
   },
-  "verified": "2026-09-20",
-  "verifyNote": "Written for LinkedIn conversations with interns, recent graduates, and early-career professionals. Adapt the details to the person you contacted."
+  "verified": "2026-12-30",
+  "verifyNote": "Maria and the student are made up. If you're under 18, tell a parent before you call someone you don't know."
 }

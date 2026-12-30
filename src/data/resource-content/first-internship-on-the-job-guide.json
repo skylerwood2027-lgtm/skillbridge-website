@@ -1,107 +1,99 @@
 {
   "slug": "first-internship-on-the-job-guide",
   "title": "How to Do Well at Your First Internship",
-  "subtitle": "What people judge you on, what to ask in your first two weeks, and how to leave with proof of your work.",
-  "intro": "Getting the internship is the start, and what you do next is where you can pull ahead. This guide shows you how to leave with new skills and with people who remember your work.",
+  "subtitle": "What to do in your first weeks, what to say when you're stuck, and how to leave with a reference.",
+  "intro": "Skyler interned at a startup that had 10 interns. Eight were let go, and he was one of the two who stayed. Here's what he did there, plus what we'd tell a friend the night before they start.",
   "entries": [
     {
       "n": "1",
-      "title": "Know what you are being judged on",
-      "lead": "Most interns are not judged on brilliance. The people around you are quietly asking simpler questions.",
+      "title": "Answer messages fast",
+      "lead": "Skyler wrote back as quickly as he could. If your manager has to wonder whether you saw something, they'll stop sending it to you.",
       "items": [
-        "Can I trust this person?",
-        "Do they communicate clearly?",
-        "Do they learn from feedback?",
-        "Do they make my job easier or harder?"
+        "Turn on notifications for whatever app your team uses.",
+        "If you can't do it yet, say when you can: \"Saw this. I'm in class until 3, so I'll send it by 5.\"",
+        "When you finish something, say so. Don't wait for them to ask."
       ]
     },
     {
       "n": "2",
-      "title": "Set expectations in your first two weeks",
-      "lead": "Many internships start without clear goals. If nobody explains them, ask your supervisor. That shows maturity, not neediness.",
+      "title": "Find out what a good job looks like",
+      "lead": "A lot of small companies won't have a plan for you, so ask in your first week.",
       "items": [
-        "What am I responsible for?",
-        "What does doing well look like?",
-        "How will my work be reviewed?"
+        "\"What should I finish first?\"",
+        "\"Do you have an old one I could look at, so I know what you want?\"",
+        "\"Who should I ask if you're busy?\""
       ]
     },
     {
       "n": "3",
-      "title": "Define success in measurable terms",
-      "lead": "Vague work is hard to explain later, but measurable work adds up. Track the details as they happen.",
+      "title": "Offer to do the next thing",
+      "lead": "After meetings, Skyler offered to write the summary and list what each intern should do next. Nobody had assigned it.",
       "items": [
-        "What you built or improved.",
-        "How often you did something.",
-        "What changed because of your work.",
-        "What problem you helped reduce."
-      ],
-      "note": "These details become your resume bullets later."
+        "You could say: \"Want me to send everyone a summary of the meeting and who's doing what? I can have it out tonight.\"",
+        "Pick something small that your manager would have to do otherwise.",
+        "Ask before you send anything to a customer or change something other people use."
+      ]
     },
     {
       "n": "4",
-      "title": "Keep a running work log",
-      "lead": "Keep one simple document and add to it as you go, so you do not have to reconstruct your work at the end.",
+      "title": "When you're stuck, say what you tried",
+      "lead": "Try it yourself for about 20 minutes first. Then ask.",
       "items": [
-        "Tasks you worked on.",
-        "Tools you used.",
-        "Problems you ran into.",
-        "What you learned."
+        "\"I'm stuck on the spreadsheet. I tried sorting it and I tried a filter, but the dates are still wrong. Can you look at it with me?\"",
+        "Save up small questions and ask them together, so you're not stopping someone every few minutes.",
+        "If something's going to be late, tell them before it's late."
       ],
-      "note": "These notes help with resumes, interviews, and feedback conversations. Do not rely on memory."
+      "pageBreakBefore": true
     },
     {
       "n": "5",
-      "title": "Speak up before something becomes a problem",
-      "lead": "Staying quiet is the risky choice. Clear updates build trust quickly, and trust leads to more responsibility.",
+      "title": "If it isn't working, change it",
+      "lead": "Skyler's job was cold-calling, and most calls ended in a no. His first pitch pushed people to decide fast, before he knew what they cared about.",
       "items": [
-        "If you are stuck, ask early.",
-        "If you are unsure, clarify.",
-        "If you finish something, say so."
+        "He rewrote it to start with a question about how they were handling the problem now.",
+        "After that, a receptionist passed him to the facilities manager, who liked the idea but said no because of budget and timing.",
+        "It was still a no, but he got to the right person. If you keep getting the same bad result, change one thing and see what happens."
       ]
     },
     {
       "n": "6",
-      "title": "Ask for feedback before anyone offers it",
-      "lead": "Do not wait for a formal review. Feedback is easier to act on when it is small and frequent, and simple questions work.",
+      "title": "Ask how you did",
+      "lead": "Do it right after your first finished task, while they still remember it.",
       "items": [
-        "Is there anything I could do differently?",
-        "What would make this more useful?",
-        "What should I focus on improving next?"
+        "\"Was this what you wanted? Is there anything you'd change?\"",
+        "Then change it on the next one. That's how they know you listened."
       ]
     },
     {
       "n": "7",
-      "title": "Be curious without interrupting",
-      "lead": "Asking questions is good, but stopping someone every few minutes is not. Curiosity reads as competence when people can see the effort behind it.",
+      "title": "Write down what you did every Friday",
+      "lead": "Open one doc and spend five minutes on it. You won't remember the numbers in August.",
       "items": [
-        "Try to solve it yourself before you ask.",
-        "Save your questions and ask several at once when you can.",
-        "Show what you already tried so they can see your thinking."
-      ]
+        "Write what you did, how many, and anything that changed because of it.",
+        "Example: \"Called 14 places. 2 asked for an email. Learned to ask for the facilities manager.\"",
+        "That turns into a resume line. Skyler's would be \"Built a list of 100+ leads and cold-called senior-care facilities and daycares.\""
+      ],
+      "note": "Keep it to your own work. Don't copy customer info or company files to your own account, and ask before you show anyone something you made there."
     },
     {
       "n": "8",
-      "title": "Build normal working relationships",
-      "lead": "You do not need to network at your internship. You need to be polite, be present, and follow through.",
+      "title": "Ask for a reference before you leave",
+      "lead": "Do it in your last week, in person if you can. If not, send this and change the details.",
       "items": [
-        "Thank people who help you.",
-        "If you learn something from someone, tell them.",
-        "Treat each interaction as part of a longer timeline, not a one-time job."
+        "\"Hi Mr. Ortiz, Friday's my last day. Thank you for teaching me how to run the inventory sheet. Could I put you down as a reference when I apply for other jobs? I'd text you first so you know who's calling.\""
       ],
-      "note": "People remember how you worked, not just what you did. A good relationship now makes it easier to ask for advice, get a reference, or hear about the next opportunity.",
-      "pageBreakBefore": true
+      "note": "If they say yes, ask which phone number or email to list."
     }
   ],
   "rule": {
     "title": "Before your last day",
-    "body": "One good internship beats three forgettable ones. Finish this one well.",
     "items": [
-      "Turn your work log into two or three resume bullets.",
+      "Turn your Friday notes into two or three resume lines.",
       "Thank the people who helped you, by name.",
-      "Ask your supervisor if you can use them as a reference.",
-      "Connect with them on LinkedIn if you are 16 or older."
+      "Ask your manager to be a reference.",
+      "If you're 16 or older, connect with them on LinkedIn."
     ]
   },
-  "verified": "November 4, 2026",
-  "verifyNote": "This guide comes from what we learned in our own internships and from students we worked with. Every workplace is different, so follow your supervisor's rules first."
+  "verified": "2026-12-30",
+  "verifyNote": "Skyler's parts happened at his internship. Mr. Ortiz and the example messages are made up. If your manager's rules are different from this, follow theirs."
 }

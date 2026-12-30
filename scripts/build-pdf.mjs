@@ -39,7 +39,7 @@ const sectionsHtml = toolkit.sections
         <ul>${sec.items
           .map(
             (it) =>
-              `<li>${it.name ? `<b>${esc(it.name)}</b> — ` : ''}${esc(it.body)}${
+              `<li>${it.name ? `<b>${esc(it.name)}.</b> ` : ''}${esc(it.body)}${
                 it.urlText ? ` <span class="u">${esc(it.urlText)}</span>` : ''
               }${it.urlPlaceholder ? ` <span class="ph">${esc(it.urlPlaceholder)}</span>` : ''}</li>`
           )
@@ -75,7 +75,7 @@ ${SYSTEM_CSS}
   <p class="lede">${esc(toolkit.intro)}</p>
   <div class="list">${sectionsHtml}</div>
   ${trapsHtml}
-  <p class="verify"><b>${esc(toolkit.outroLead)}</b> ${esc(toolkit.outroDiscord)} Free from SkillBridge — ${LIBRARY_URL}</p>
+  <p class="verify"><b>${esc(toolkit.outroLead)}</b> ${esc(toolkit.outroDiscord)} Free from SkillBridge: ${LIBRARY_URL}</p>
 </body></html>`;
 
 const outDir = join(root, 'public');

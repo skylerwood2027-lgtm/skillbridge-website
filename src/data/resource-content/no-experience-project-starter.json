@@ -1,68 +1,72 @@
 {
   "slug": "no-experience-project-starter",
-  "title": "The No-Experience Project Starter",
-  "subtitle": "One project you can choose this week, finish, prove, and put on your resume without calling yourself an intern.",
+  "title": "Build a Resume Project Without Job Experience",
+  "subtitle": "Pick a project you can finish in two weeks, save proof of it, and write it on your resume.",
   "fromVideo": "From the video: three ways to create experience",
-  "intro": "Nobody will hire you for experience you do not have yet. So make the experience instead. Pick ONE of the three routes below, finish it, and write it down honestly. One finished project beats four half-started ones.",
+  "intro": "Jobs want experience, and you need a job to get it. A project gets you around that. Pick one of the three below, finish it, and write down what you did.",
   "entries": [
     {
       "n": "1",
-      "title": "Choose one route",
-      "lead": "Pick the one you can finish in the next two weeks, not all three.",
+      "title": "Pick one",
+      "lead": "Choose the one you could finish in the next two weeks.",
       "items": [
-        "A job simulation. Forage runs free simulations where you do tasks modeled on real company work and earn a certificate at the end. Their terms require you to be 16 or older.",
-        "A project inside a club or volunteer group you are already in. Run an event, build a sign-up system, or manage a campaign — something with a start, an end, and a result.",
-        "One portfolio piece for the field you want: a website, a design set, a data analysis, or a research brief."
+        "Something for a club or volunteer group you're already in. Run an event, make the sign-up form, or take over the Instagram for a month.",
+        "A sample of the work you want to do. That could be a website, three posters, or a chart about something at your school.",
+        "A Forage job simulation. They're free, companies like KPMG and Mayer Brown made them, and most give you a certificate. You have to be 16 or older. Forage says to put it under Certifications on your resume, not under work experience."
       ],
-      "note": "Not sure which? Take the club route. You already have the group, so the only thing you have to supply is the finishing.",
+      "note": "Can't decide? Do the club one. You already know the people, and somebody will use what you make.",
       "action": {
         "label": "Open Forage job simulations",
         "url": "https://www.theforage.com/simulations",
-        "note": "Free simulations built with real companies. Their terms require you to be 16 or older — Section 2, Eligibility, at theforage.com/terms"
+        "note": "Free, 16 and up."
       }
     },
     {
       "n": "2",
       "title": "Make it small enough to finish",
-      "lead": "Before you start, write one sentence describing what will exist at the end that does not exist now.",
+      "lead": "Write one sentence about what will exist when you're done.",
       "items": [
-        "Name the finished thing: a signup form, a five-page site, a two-page brief, a chart with a conclusion, a certificate.",
-        "Give it a deadline you would be embarrassed to miss. Two weeks is usually right.",
-        "Cut the scope until you believe the deadline. A finished small thing is worth more than an unfinished big one."
+        "Too big: \"Start a tutoring business.\" Small enough: \"Tutor two freshmen in algebra every Tuesday for a month.\"",
+        "Too big: \"Redo our club's marketing.\" Small enough: \"Make four flyers for the spring meetings.\"",
+        "Put the due date in your phone, and tell someone in the club so they'll ask you about it."
       ]
     },
     {
       "n": "3",
-      "title": "Prove it",
-      "lead": "Proof is anything someone else can open. Save it the day you finish, not later.",
+      "title": "Save proof the day you finish",
+      "lead": "You want something you can show if an interviewer asks about it.",
       "items": [
-        "A link — the live page, the public doc, the form, the folder, the repo.",
-        "A file — the certificate PDF, the exported design, the brief.",
-        "A number you know for sure — people signed up, items sold, hours run, dollars raised, weeks it ran. If you do not know the number, leave it out."
+        "A link to the page, form or doc.",
+        "A screenshot, because links break and club accounts get deleted.",
+        "A number, if you know it. Count sign-ups, people who came, dollars raised or hours. If you don't know it, leave it out."
       ],
-      "note": "Screenshot it too. Links break, clubs graduate, and pages get taken down."
+      "pageBreakBefore": true
     },
     {
       "n": "4",
-      "title": "Describe it without lying",
-      "lead": "Do not call yourself an intern. Call it a project and explain exactly what you did.",
+      "title": "Write it on your resume",
+      "lead": "Call it a project. Don't call yourself an intern or a founder if you weren't one.",
       "items": [
-        "Line 1 — what it was: \"Sign-up system for the club's spring fundraiser.\"",
-        "Line 2 — what you did: start with a verb. Built, ran, organized, analyzed, wrote, repaired, taught, sold.",
-        "Line 3 — what happened: the number or the result, then the link.",
-        "Put it under Experience and projects on your resume, with the month and year."
+        "Start with a verb, then what you made, then what happened.",
+        "Here's one from our club: \"Ran a cold-calling contest that sold $800+ in coffee to alumni.\"",
+        "Here's a made-up one: \"Built a sign-up form for the spring fundraiser. 46 people used it.\"",
+        "Put it under Projects with the month and year."
       ],
-      "note": "\"Project\" is not a downgrade. A specific project you can explain beats a vague title you cannot."
+      "action": {
+        "label": "Get the resume template",
+        "url": "https://joinskillbridge.com/resources/skillbridge-high-school-resume-template.docx",
+        "note": "It has a Projects section."
+      }
     }
   ],
   "rule": {
     "title": "Do this today",
     "items": [
-      "Write the one-sentence version of your project.",
-      "Put the deadline in your phone.",
-      "Decide now what the proof will be — the link, the file, or the number."
+      "Write your one sentence.",
+      "Put the due date in your phone.",
+      "Decide what your proof will be."
     ]
   },
-  "verified": "2026-07-28",
-  "verifyNote": "Programs and age rules change — open the official page before you sign up for anything. On how universities define project experience: career.berkeley.edu/find-opportunities/experiential-learning and careerservices.fas.harvard.edu/resources/portfolio-tools"
+  "verified": "2026-12-30",
+  "verifyNote": "We checked Forage's age rule in its terms. Rules change, so look again before you sign up."
 }

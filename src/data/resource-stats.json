@@ -1,22 +1,22 @@
 {
   "free-pro-tools-for-high-schoolers": {
-    "bytes": 213052,
-    "sizeLabel": "208 KB",
-    "pages": 2
-  },
-  "jobs-that-hire-at-16": {
-    "bytes": 215447,
+    "bytes": 214691,
     "sizeLabel": "210 KB",
     "pages": 2
   },
+  "jobs-that-hire-at-16": {
+    "bytes": 217892,
+    "sizeLabel": "213 KB",
+    "pages": 2
+  },
   "scholarships-if-your-gpa-isnt-a-4": {
-    "bytes": 265247,
-    "sizeLabel": "259 KB",
-    "pages": 8
+    "bytes": 228537,
+    "sizeLabel": "223 KB",
+    "pages": 4
   },
   "skillbridge-starter-toolkit": {
-    "bytes": 234455,
-    "sizeLabel": "229 KB",
+    "bytes": 212239,
+    "sizeLabel": "207 KB",
     "pages": 2
   },
   "high-school-resume-template": {
@@ -25,62 +25,72 @@
     "pages": 1
   },
   "teacher-recommendation-email": {
-    "bytes": 37405,
-    "sizeLabel": "37 KB",
+    "bytes": 38867,
+    "sizeLabel": "38 KB",
     "pages": 2
   },
   "no-experience-project-starter": {
-    "bytes": 213096,
-    "sizeLabel": "208 KB",
+    "bytes": 215583,
+    "sizeLabel": "211 KB",
     "pages": 2
   },
   "first-internship-application-kit": {
-    "bytes": 213336,
-    "sizeLabel": "208 KB",
+    "bytes": 214195,
+    "sizeLabel": "209 KB",
     "pages": 2
   },
   "three-better-networking-questions": {
-    "bytes": 211554,
+    "bytes": 211868,
     "sizeLabel": "207 KB",
     "pages": 2
   },
   "paid-summer-programs-2027": {
-    "bytes": 270246,
+    "bytes": 270408,
     "sizeLabel": "264 KB",
     "pages": 7
   },
   "find-a-high-school-internship": {
-    "bytes": 226768,
+    "bytes": 225895,
     "sizeLabel": "221 KB",
     "pages": 3
   },
   "first-interview-guide": {
-    "bytes": 227245,
-    "sizeLabel": "222 KB",
+    "bytes": 223815,
+    "sizeLabel": "219 KB",
     "pages": 4
   },
   "first-internship-on-the-job-guide": {
-    "bytes": 208741,
+    "bytes": 209332,
     "sizeLabel": "204 KB",
     "pages": 3
   },
   "experience-to-college-applications": {
-    "bytes": 204374,
-    "sizeLabel": "200 KB",
+    "bytes": 203324,
+    "sizeLabel": "199 KB",
     "pages": 2
   },
   "five-free-credentials-before-graduation": {
-    "bytes": 213551,
-    "sizeLabel": "209 KB",
-    "pages": 2
+    "bytes": 222402,
+    "sizeLabel": "217 KB",
+    "pages": 3
   },
   "high-school-resume-starter": {
-    "bytes": 39046,
+    "bytes": 39039,
     "sizeLabel": "38 KB"
   },
-  "linkedin-for-high-schoolers": {
-    "bytes": 223016,
-    "sizeLabel": "218 KB",
+  "ai-tools-guide": {
+    "bytes": 221440,
+    "sizeLabel": "216 KB",
     "pages": 3
+  },
+  "linkedin-for-high-schoolers": {
+    "bytes": 221048,
+    "sizeLabel": "216 KB",
+    "pages": 3
+  },
+  "high-school-resume-example": {
+    "bytes": 38999,
+    "sizeLabel": "38 KB",
+    "pages": 2
   }
 }

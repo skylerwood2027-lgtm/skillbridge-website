@@ -1,68 +1,39 @@
 {
   "slug": "find-a-high-school-internship",
   "title": "How to Find a High School Internship",
-  "subtitle": "Where high school internships come from, which sites are worth your time, and what to do when nobody answers.",
-  "intro": "Many high school internships are never posted. They get filled through referrals, direct outreach, and local relationships, so applying online means competing with a pile of applications you cannot outnumber. You will do better by staying close to home, being specific, and showing effort.",
+  "subtitle": "Where to look, what to send, and what to do when nobody answers.",
+  "intro": "A lot of small places have never posted a high school internship, but they might say yes if you ask. So ask people you know first, then places near you, then check the job sites.",
   "rulePosition": "top",
   "entries": [
     {
       "n": "1",
-      "title": "Know where high school internships come from",
-      "lead": "Start at the top of this list and work down. Job postings come last for a reason.",
+      "title": "Where to look, in order",
+      "lead": "The first three are where you're most likely to know someone.",
       "items": [
-        "School and alumni networks. Teachers, counselors, coaches, and alumni often know people willing to take on a student.",
-        "Local businesses and small teams. Small companies, startups, clinics, studios, and shops tend to be more flexible than large corporations.",
-        "Nonprofits and community organizations. They often need help and are open to motivated students.",
-        "Direct outreach. Messaging someone whose work interests you is normal, even when it feels uncomfortable.",
-        "Posted roles. Some are worth applying to if you filter carefully."
-      ]
-    },
-    {
-      "n": "2",
-      "title": "Use job sites as tools, not a plan",
-      "lead": "Set a time limit. Hours of scrolling feel productive, but they rarely lead anywhere.",
-      "items": [
-        "LinkedIn is best for researching roles, finding people, and sending messages. Talking to people matters more than applying to its job posts. You must be at least 16 to use it.",
-        "Indeed is useful for local and part-time jobs, but many postings repeat, so skim quickly. You must be at least 16 in the US, and minors have to use it with a parent, guardian, or responsible adult supervising.",
-        "Company websites matter because some small companies only post openings there.",
-        "City, county, and nonprofit job boards often list internships that do not appear anywhere else."
+        "People who already know you. Tell your teachers, coaches, counselor and parents' friends what kind of work you want to try, because they can't help if they don't know.",
+        "People who went to your school. Search your school on LinkedIn and click Alumni.",
+        "Small places near you. Search Google Maps for the kind of work you want, like \"architect near me\" or \"vet near me.\" Look for ones with a person's name and email on the website.",
+        "Nonprofits. Food banks, animal shelters and museums often take students, though a lot of it is volunteer work.",
+        "Paid programs with deadlines. Our summer list has the pay and the dates."
       ],
       "action": {
         "label": "See the paid summer list",
         "url": "https://joinskillbridge.com/resources/paid-summer-programs-2027.pdf",
-        "note": "Paid programs for high schoolers, with pay, deadlines, and how hard each one is to get."
-      },
-      "pageBreakBefore": true
-    },
-    {
-      "n": "3",
-      "title": "Send fewer, better applications",
-      "lead": "Mass applying is usually a losing strategy. Ten thoughtful applications beat fifty generic ones.",
-      "items": [
-        "Look for roles that mention learning or training.",
-        "Look for smaller teams and responsibilities that sound concrete.",
-        "Skip postings that ask for years of experience.",
-        "Skip postings full of buzzwords that never describe the work."
-      ],
-      "warn": "Never pay to apply. Skip any posting that asks for money, bank details, or your Social Security number before you have a written offer.",
-      "action": {
-        "label": "Get the application checklist",
-        "url": "https://joinskillbridge.com/resources/first-internship-application-kit.pdf",
-        "note": "Run it before you submit anything."
+        "note": "Pay, deadlines and how hard each one is to get."
       }
     },
     {
-      "n": "4",
-      "title": "Reach out directly",
+      "n": "2",
+      "title": "Message them",
       "lead": "Say how you're connected and ask for 10 minutes, not an internship.",
       "items": [
         "If your parents know them: \"Hi [Name], I'm [your name]. My [mom/dad], [their name], said you'd be a good person to ask about [their field]. I'm curious how you got into it. Would you have 10 minutes for a quick call?\"",
         "If they went to your school: \"Hi [Name], I'm a [grade] at [school] and saw you went here too. I'm curious how you got into [their job]. Would you have 10 minutes for a quick call?\"",
-        "No connection? Name one thing about their work instead.",
-        "Add your own words to make it personal. Just keep about this length and order."
+        "If you don't know anyone there, email them and ask for something small: \"Hi Dr. Nguyen, I'm a junior at Lincoln High and I want to be a vet. I saw you take care of reptiles too, which most places near me don't. Do you ever let high school students help out or shadow for a day? I'm free after 3:30 and on Saturdays.\"",
+        "Change the details so they're yours, and keep it about this long."
       ],
       "note": "On the call, ask: \"If you were in my position, how would you spend this summer?\"",
-      "warn": "If you plan to meet someone you do not know, tell a parent or guardian first and keep it to a video call or a public place.",
+      "warn": "Do the first call by phone or video. If you ever meet someone from online in person, ask your parents first, bring one of them, and pick a public place.",
       "action": {
         "label": "Get the networking questions",
         "url": "https://joinskillbridge.com/resources/three-better-networking-questions.pdf",
@@ -71,36 +42,64 @@
       "pageBreakBefore": true
     },
     {
-      "n": "5",
-      "title": "Expect silence and keep moving",
-      "lead": "No response is normal, and it is not personal.",
+      "n": "3",
+      "title": "Using LinkedIn and Indeed",
+      "lead": "Give yourself 20 minutes at a time. It's easy to scroll for hours and not apply to anything.",
       "items": [
-        "After direct outreach, wait about a week and follow up once. If there is still no reply, move on.",
-        "A rejection often means the timing was wrong, they did not have capacity, or they went with someone they already knew.",
-        "Keep a simple list of who you contacted and when, so you can notice patterns."
+        "LinkedIn is best for finding people. You have to be at least 16. You can only message people you're connected with for free, so put your message in the note when you hit Connect.",
+        "Indeed is good for part-time jobs near you. You have to be at least 16 in the US, and if you're a minor you need a parent or guardian supervising.",
+        "Search \"high school intern\" with your city. A plain \"intern\" search mostly shows college ones.",
+        "Check your city and county websites too. Some of their jobs aren't on Indeed."
+      ],
+      "warn": "Never pay to apply. Offer letters can be fake too, so before you give anyone your bank details or Social Security number, call the company at the number on its own website."
+    },
+    {
+      "n": "4",
+      "title": "Pick which ones to apply to",
+      "lead": "A few applications you spent time on are better than 50 copies of the same one.",
+      "items": [
+        "Check the age and the deadline first.",
+        "Read what you'd be doing. If the posting never says, skip it.",
+        "If it says experience is \"preferred,\" you can still apply. If it says \"required,\" it means it.",
+        "Mention one thing from the posting you want to learn."
+      ],
+      "action": {
+        "label": "Get the application checklist",
+        "url": "https://joinskillbridge.com/resources/first-internship-application-kit.pdf",
+        "note": "Go through it before you submit."
+      },
+      "pageBreakBefore": true
+    },
+    {
+      "n": "5",
+      "title": "When they don't answer",
+      "lead": "Most people won't, and it usually has nothing to do with you.",
+      "items": [
+        "Wait a week and send one follow-up: \"Hi Dr. Nguyen, just checking if you saw my email about shadowing. I'm still free on Saturdays.\"",
+        "If they don't answer that one, move on to the next person.",
+        "Keep a list with who you messaged, the date, and what they said."
       ]
     },
     {
       "n": "6",
-      "title": "Change your approach when nothing is working",
-      "lead": "If you have sent many applications and heard nothing, sending more of the same will not fix it.",
+      "title": "When nothing's working",
+      "lead": "If you've sent 10 and heard nothing, change something before you send 10 more.",
       "items": [
-        "Revisit your resume and tighten your outreach message.",
-        "Narrow your focus to one kind of role.",
-        "Ask someone you trust to review your materials."
-      ],
-      "note": "The high schoolers who land internships are not always the most qualified. They show effort, follow through, and learn quickly."
+        "Read your message out loud. If it could go to anyone, add something about that person.",
+        "Ask for less. A day of shadowing is easier to say yes to than a whole summer.",
+        "Have a teacher or an older friend read your resume and tell you what's confusing."
+      ]
     }
   ],
   "rule": {
     "title": "Start this week",
     "items": [
-      "Write down five adults who might know someone, like teachers, coaches, family friends, or alumni.",
-      "Find three local businesses or nonprofits doing work you care about.",
-      "Send one short, specific message.",
-      "Start your list of who you contacted and when."
+      "Write down five adults who might know someone.",
+      "Find three places near you doing work you like.",
+      "Send one message.",
+      "Start your list of who you messaged and when."
     ]
   },
-  "verified": "November 4, 2026",
-  "verifyNote": "This is advice from our own search, not a study. We checked the LinkedIn and Indeed age rules on their terms pages on this date, so confirm them before you sign up."
+  "verified": "2026-12-30",
+  "verifyNote": "This is what we learned from our own search. Dr. Nguyen and Lincoln High are made up. We checked the LinkedIn and Indeed age rules on their own websites."
 }

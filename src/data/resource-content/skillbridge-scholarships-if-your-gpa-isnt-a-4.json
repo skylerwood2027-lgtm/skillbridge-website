@@ -1,0 +1,219 @@
+{
+  "slug": "skillbridge-scholarships-if-your-gpa-isnt-a-4",
+  "title": "Scholarships If Your GPA Isn't a 4.0",
+  "subtitle": "15 scholarships and contests, with the GPA rule, the award and the deadline for each.",
+  "fromVideo": "From the video series: scholarships if your GPA isn't a 4.0",
+  "intro": "Nine of these don't have a GPA requirement. The rest need between a 2.0 and a 3.0. They're all free to apply to, and if a scholarship ever asks you to pay, it's a scam.",
+  "rulePosition": "top",
+  "rule": {
+    "title": "Before you start",
+    "items": [
+      "Read the Who line first. A lot of these are only for one group of students.",
+      "Ask for paperwork this week. Amazon needs your family's tax return and a teacher recommendation, and the Princeton Prize needs an adult to send in part of it.",
+      "Apply to more than one if you can."
+    ]
+  },
+  "glance": {
+    "title": "Next deadlines",
+    "items": [
+      "Jan 5: Taco Bell Live Más, Amazon",
+      "Jan 7: GE-Reagan, Diller Teen Awards",
+      "Jan 11: JFK Profile in Courage",
+      "Jan 12: Princeton Prize",
+      "Jan 15: APIA, Washington Crossing (postmark)",
+      "Feb 28: TheDream.US",
+      "Mar 7: Poetry Out Loud state finals",
+      "Mar 15: Barron Prize (opens Jan 7)",
+      "May 31: American Indian College Fund (opens Feb 1)",
+      "Varies: American Legion (ask your local post)"
+    ]
+  },
+  "entries": [
+    {
+      "section": "No GPA requirement",
+      "n": "1",
+      "title": "Live Más Scholarship",
+      "lead": "You send a short video or an essay about something you're passionate about. They don't look at grades or test scores.",
+      "payLabel": "Award",
+      "pay": "$5,000, $10,000 or $25,000",
+      "deadline": "January 5, 2027, 5 PM Pacific",
+      "who": "Ages 16 to 26 in the 50 states or D.C., or dependents of active-duty U.S. military",
+      "url": "https://www.tacobellfoundation.org/live-mas-scholarship",
+      "provider": "Taco Bell Foundation",
+      "send": "A video (30 seconds to 2 minutes) or an essay (250 to 500 words)"
+    },
+    {
+      "n": "2",
+      "title": "Diller Teen Tikkun Olam Awards",
+      "lead": "For Jewish teens leading a volunteer project. You have to be leading it right now, and you can't be paid for it.",
+      "payLabel": "Award",
+      "pay": "$36,000 for each winner, for your education or your project",
+      "deadline": "January 7, 2027",
+      "who": "Jewish teens ages 15 to 19 in the continental U.S., Alaska or Hawaii",
+      "url": "https://www.dillerteenawards.org/apply",
+      "provider": "Helen Diller Family Foundation"
+    },
+    {
+      "n": "3",
+      "title": "Profile in Courage Essay Contest",
+      "lead": "You write about a U.S. elected official who did something politically risky because it was right. They have to have served in or after 1917.",
+      "payLabel": "Award",
+      "pay": "$10,000 for first, $3,000 for second, $1,000 each for three finalists",
+      "deadline": "January 11, 2027, 11:59 PM Eastern",
+      "who": "U.S. high school students in grades 9 to 12",
+      "url": "https://www.jfklibrary.org/learn/education/profile-in-courage-essay-contest",
+      "provider": "JFK Library",
+      "send": "A 700 to 1,000 word essay with at least five sources, and the name of a teacher who read it. You can't write about JFK or his brothers."
+    },
+    {
+      "n": "4",
+      "title": "Princeton Prize in Race Relations",
+      "lead": "For students who've worked on racial equity at school or in their community. The page says the work matters much more than how well you write about it.",
+      "payLabel": "Award",
+      "pay": "$2,500 for each region's winner, plus a trip to a symposium",
+      "deadline": "January 12, 2027, 11:59 PM Eastern",
+      "who": "Grades 9 to 12 in the U.S.",
+      "url": "https://pprize.princeton.edu/apply",
+      "provider": "Princeton University",
+      "send": "Your part, plus a part from an adult who isn't related to you and saw your project"
+    },
+    {
+      "n": "5",
+      "title": "APIA Scholarship",
+      "lead": "Students from all backgrounds can apply. Students with the most financial need go first.",
+      "gpa": "No minimum listed",
+      "payLabel": "Award",
+      "pay": "$2,500 for one year, up to $20,000 over several years",
+      "deadline": "January 15, 2027, 11:59 PM Eastern",
+      "who": "U.S. citizens, nationals or permanent residents (or citizens of the Marshall Islands, Micronesia or Palau) with high financial need, going to a 2-year or 4-year college",
+      "url": "https://apiascholars.org/scholarship/apia-scholarship",
+      "provider": "APIA Scholars"
+    },
+    {
+      "n": "6",
+      "title": "Washington Crossing Foundation Scholarship",
+      "lead": "For seniors who want a career in local, state or federal government. You apply by mail.",
+      "payLabel": "Award",
+      "pay": "$1,000 to $10,000. 24 students won in 2026.",
+      "deadline": "Postmarked by January 15, 2027",
+      "who": "U.S. citizens finishing senior year in 2027",
+      "url": "https://www.gwcf.org/scholarship",
+      "provider": "Washington Crossing Foundation",
+      "send": "Three copies of everything: a one-page essay of 300 words or less, a recommendation from your principal or counselor, your transcript and your test scores"
+    },
+    {
+      "n": "7",
+      "title": "Prize for Young Heroes",
+      "lead": "For young people who started a service project that helps people or the planet and are still leading it.",
+      "payLabel": "Award",
+      "pay": "$10,000 for each of the 15 top winners",
+      "deadline": "Pre-application opens January 7 and is due March 15, 5 PM Mountain. If you move on, the full one is due April 15.",
+      "who": "Ages 8 to 18 on April 15, and a permanent, legal resident of the U.S. or Canada",
+      "url": "https://barronprize.org/apply",
+      "provider": "Gloria Barron Prize"
+    },
+    {
+      "n": "8",
+      "title": "Poetry Out Loud",
+      "lead": "You memorize poems and perform them, starting with a contest at your school. Ask your English teacher if your school is signed up. If it isn't, ask your state's coordinator how you can enter.",
+      "payLabel": "Award",
+      "pay": "State winners get $200 and a trip to Washington, D.C. First place nationally gets $20,000.",
+      "deadline": "States finish by March 7, 2027, and school contests come first",
+      "who": "Grades 9 to 12 at a school or group signed up with their state's program. New York isn't doing it this year.",
+      "url": "https://www.poetryoutloud.org",
+      "provider": "National Endowment for the Arts"
+    },
+    {
+      "n": "9",
+      "title": "National High School Oratorical Contest",
+      "lead": "You give an 8 to 10 minute speech on the Constitution, then a 3 to 5 minute one on a topic they pick.",
+      "payLabel": "Award",
+      "pay": "$25,000, $22,500 and $20,000 for the top three nationally. State winners who compete at nationals get $2,000.",
+      "deadline": "Set by your local post, so contact it now. State winners have to be certified by April 5, 2027.",
+      "who": "Grades 9 to 12, under 20 on the date of the national contest, and a U.S. citizen or someone with legal residency or visitor status",
+      "url": "https://www.legion.org/get-involved/scholarships/national-high-school-oratorical-contest-scholarship",
+      "provider": "The American Legion"
+    },
+    {
+      "section": "A 2.0 to 2.5 GPA minimum",
+      "n": "10",
+      "title": "Amazon Future Engineer Scholarship",
+      "lead": "For seniors who plan to major in computer science, engineering or something close to it.",
+      "gpa": "2.3 minimum",
+      "payLabel": "Award",
+      "pay": "Up to $10,000 a year for four years, plus paid internship opportunities at Amazon",
+      "deadline": "January 5, 2027, 3 PM Central. The teacher recommendation is due January 8.",
+      "who": "U.S. seniors who can work in the U.S., have financial need, and took a computer science or engineering class (or take Amazon's assessment instead)",
+      "url": "https://www.amazonfutureengineer.com/scholarships",
+      "provider": "Amazon",
+      "send": "Your transcript, a teacher recommendation, and the first two pages of your family's tax return"
+    },
+    {
+      "n": "11",
+      "title": "National Scholarship",
+      "lead": "For Dreamers: students who are undocumented, have or had DACA or TPS, or have a pending immigration application, and can't get federal aid. It only pays at Partner Colleges, so check your state's list first.",
+      "gpa": "2.5 minimum",
+      "payLabel": "Award",
+      "pay": "Up to $18,000 for an associate degree or $36,000 for a bachelor's, plus up to $6,000 for books",
+      "deadline": "February 28, 2027, 11:59 PM Pacific. Apply to the college before then too.",
+      "who": "First-generation Dreamers who came to the U.S. before age 16 and before November 1, 2021, with a lot of unmet need",
+      "url": "https://www.thedream.us/scholarships/national-scholarship",
+      "provider": "TheDream.US"
+    },
+    {
+      "n": "12",
+      "title": "College Fund Scholarships",
+      "lead": "One application puts you in for their whole list of scholarships.",
+      "gpa": "2.0 minimum",
+      "payLabel": "Award",
+      "pay": "Amounts vary. The average is $2,000 to $3,000.",
+      "deadline": "Opens February 1, 2027. Apply by May 31 for the best chance.",
+      "who": "Enrolled members of a federally or state-recognized tribe, or descendants of one, in their last semester of senior year",
+      "url": "https://www.collegefund.org/students/scholarships",
+      "provider": "American Indian College Fund",
+      "send": "Tribal enrollment documents. Descendants need a parent's or grandparent's, plus birth certificates."
+    },
+    {
+      "section": "A 3.0 GPA minimum",
+      "n": "13",
+      "title": "GE-Reagan Foundation Scholarship",
+      "lead": "They look for leadership, drive, integrity and citizenship.",
+      "gpa": "3.0 minimum",
+      "payLabel": "Award",
+      "pay": "$10,000 a year for up to four years",
+      "deadline": "January 7, 2027, 3 PM Eastern",
+      "who": "U.S. citizens graduating high school in winter 2026 or spring 2027 and going to an accredited 4-year U.S. college full-time",
+      "url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+      "provider": "Reagan Foundation"
+    },
+    {
+      "section": "Closed for this year, so save them if you're a junior",
+      "n": "14",
+      "title": "Burger King Scholars",
+      "lead": "You don't have to work there. They only read the first 30,000 general applications, so apply the week it opens.",
+      "gpa": "2.0 minimum",
+      "payLabel": "Award",
+      "pay": "$1,000 or $5,000 for most winners. There's a separate $60,000 one that needs a 3.5.",
+      "deadline": "Closed December 15, 2026. Opens again October 2027.",
+      "who": "High school seniors in the U.S., Puerto Rico, Guam or Canada",
+      "url": "https://scholarshipamerica.org/scholarship/burgerking",
+      "provider": "Burger King Foundation",
+      "send": "Your transcript and the first two pages of your family's tax return"
+    },
+    {
+      "n": "15",
+      "title": "Equitable Excellence Scholarship",
+      "lead": "Only for public school seniors. To keep it after the first year you need good grades in college.",
+      "gpa": "2.5 minimum",
+      "payLabel": "Award",
+      "pay": "$5,000 for up to 100 students, renewable for up to three more years",
+      "deadline": "December 30, 2026, 3 PM Central. They pushed it back from December 22.",
+      "who": "Seniors at a public high school in the 50 states, D.C. or Puerto Rico who have financial need",
+      "url": "https://scholarshipamerica.org/scholarship/equitableexcellence",
+      "provider": "Equitable Foundation",
+      "send": "Your transcript and the first two pages of your family's tax return"
+    }
+  ],
+  "verified": "2026-12-30",
+  "verifyNote": "We opened the official pages and checked the deadlines. Scholarships change their dates, so open the page before you apply."
+}

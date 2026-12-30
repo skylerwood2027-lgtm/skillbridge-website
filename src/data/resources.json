@@ -1,6 +1,6 @@
 {
   "_readme": "CANONICAL SkillBridge resource catalog — the single source of truth. The website renders it, `npm run resources:check` validates it, and `npm run resources:sync` writes a verified snapshot into the content repo for Creator Flow CTA validation. Never hand-edit the snapshot. Only `status: published` items render in production.",
-  "updated": "2026-11-22",
+  "updated": "2026-12-30",
   "formats": {
     "page": {
       "label": "Web page",
@@ -136,8 +136,8 @@
       "slug": "free-pro-tools-for-high-schoolers",
       "status": "published",
       "title": "3 Pro Tools High Schoolers Get Free",
-      "description": "AutoCAD, the GitHub Student Developer Pack and Figma Professional: how to get each one free and what you need to apply.",
-      "outcome": "You leave knowing which tool to start with and what to have ready.",
+      "description": "How to get AutoCAD, Figma Professional and GitHub's student coding tools free, and what you need to apply.",
+      "outcome": "You know which one to start with and what to have ready.",
       "category": "toolkit",
       "format": "pdf",
       "action": {
@@ -154,7 +154,7 @@
         "content": "src/data/resource-content/free-pro-tools-for-high-schoolers.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "TOOLS",
         "videoJobId": "2026-12-19-free-for-students"
@@ -177,8 +177,8 @@
       "slug": "jobs-that-hire-at-16",
       "status": "published",
       "title": "3 Jobs That Hire at 16",
-      "description": "Lifeguard, ski resort and golf caddie jobs: the pay, the age rules and where to apply.",
-      "outcome": "You leave with three jobs to look up near you.",
+      "description": "Lifeguard, ski resort and golf caddie jobs: what they pay, how old you have to be, and how to find one near you.",
+      "outcome": "You have three jobs to look up near you.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -195,7 +195,7 @@
         "content": "src/data/resource-content/jobs-that-hire-at-16.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "JOBS",
         "videoJobId": "2026-12-19-jobs-at-16"
@@ -218,8 +218,8 @@
       "slug": "scholarships-if-your-gpa-isnt-a-4",
       "status": "published",
       "title": "Scholarships If Your GPA Isn't a 4.0",
-      "description": "15 scholarships and contests for the 2026-27 school year, with the GPA rule, the award, and the deadline for each. Nine of them have no GPA requirement.",
-      "outcome": "You leave knowing which ones you qualify for and which deadline comes first.",
+      "description": "15 scholarships and contests with the GPA rule, the award and the deadline for each. Nine of them have no GPA requirement.",
+      "outcome": "You know which ones you can apply to and which deadline is first.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -232,9 +232,11 @@
       ],
       "source": {
         "kind": "video-template",
-        "note": "Made by David for the \"Scholarships if your GPA isn't a 4.0\" Reel series (parts 1 to 5), Nov 2026. Every fact checked on the sponsor's official page on 2026-11-26."
+        "note": "Made by David for the \"Scholarships if your GPA isn't a 4.0\" Reel series (parts 1 to 5), Nov 2026. Rebuilt from JSON 2026-12-30 with the same 15, updated dates and a closed section.",
+        "content": "src/data/resource-content/skillbridge-scholarships-if-your-gpa-isnt-a-4.json",
+        "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "APPLY",
         "videoJobId": "scholarships-gpa-reel"
@@ -257,8 +259,8 @@
       "slug": "skillbridge-starter-toolkit",
       "status": "published",
       "title": "Free Career Tools We Recommend",
-      "description": "A short list of free websites and tools for getting experience, building skills, finding internships, and fixing your resume — plus the ones that look free and are not.",
-      "outcome": "You get the shortlist we use, all in one file.",
+      "description": "Free websites for getting experience, making a resume and finding a job, plus a few that look free and then charge you.",
+      "outcome": "You have a short list of sites that are free.",
       "category": "toolkit",
       "format": "pdf",
       "action": {
@@ -277,9 +279,9 @@
         "kind": "verified-site-content",
         "content": "src/data/toolkit.json",
         "generator": "scripts/build-pdf.mjs",
-        "note": "Verified copy, rendered verbatim. Renamed from \"Everything We Use\" on 2026-07-28 — that title overclaimed. Do not paraphrase the body: edit toolkit.json, then run npm run pdf."
+        "note": "Rewritten 2026-12-30: removed NASA (18+), HubSpot (18+) and the old Coursera audit claim. Rendered verbatim on the page and in the PDF. Edit toolkit.json, then run npm run pdf."
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": true,
       "latest": false,
@@ -301,7 +303,7 @@
       "status": "published",
       "title": "10/10 High School Resume Template",
       "description": "The one-page template from our video. Every section tells you what to write, and the Projects section is for students who don't have a job yet.",
-      "outcome": "You leave with a one-page resume laid out section by section.",
+      "outcome": "A one-page resume with every section in the right order.",
       "category": "resume",
       "format": "docx",
       "action": {
@@ -347,8 +349,8 @@
       "slug": "teacher-recommendation-email",
       "status": "published",
       "title": "10/10 Email to Ask a Teacher for a Recommendation",
-      "description": "The email from our video, as a fill-in template. It covers the subject line, the story that makes your teacher's letter specific, the deadline and what to attach.",
-      "outcome": "You send your teacher one email with everything they need to write a strong letter.",
+      "description": "The email from our video, as a fill-in template: the subject line, the story that helps your teacher write a specific letter, the deadline and what to attach.",
+      "outcome": "Your teacher has everything they need in one email.",
       "category": "applying",
       "format": "docx",
       "action": {
@@ -369,7 +371,7 @@
         "generator": "scripts/build-teacher-recommendation-email.py",
         "note": "Template and the made-up sample email from the Nov 2026 recommendation-email Reel. Advice checked against College Board BigFuture, Coursera and Harvard Summer School on 2026-11-22."
       },
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "EMAIL",
         "videoJobId": "20261122-recommendation-email"
@@ -393,8 +395,8 @@
       "slug": "no-experience-project-starter",
       "status": "published",
       "title": "Build a Resume Project Without Job Experience",
-      "description": "Pick a small project you can finish in two weeks, prove what you did, and turn it into a resume bullet.",
-      "outcome": "You leave with one small project picked and written down.",
+      "description": "Pick a small project you can finish in two weeks, save proof you did it, and write it on your resume.",
+      "outcome": "You have one small project picked.",
       "category": "experience",
       "format": "pdf",
       "action": {
@@ -412,7 +414,7 @@
         "content": "src/data/resource-content/no-experience-project-starter.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "PROJECT",
         "videoJobId": "20260724-create-experience"
@@ -435,8 +437,8 @@
       "slug": "first-internship-application-kit",
       "status": "published",
       "title": "First Internship Application Checklist",
-      "description": "Check your application before you submit it, use the follow-up message, and know when to move on.",
-      "outcome": "You leave with a checked application and one message ready to send.",
+      "description": "What to check before you submit, a follow-up message to send, and when to move on.",
+      "outcome": "Your application is checked and you have a follow-up ready.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -453,7 +455,7 @@
         "content": "src/data/resource-content/first-internship-application-kit.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "INTERNSHIP",
         "videoJobId": "20260724-internship-application"
@@ -475,8 +477,8 @@
       "slug": "three-better-networking-questions",
       "status": "published",
       "title": "3 Better Networking Questions",
-      "description": "Use these after someone replies to your LinkedIn message or agrees to a quick call. Each one gets you an answer you cannot Google.",
-      "outcome": "You leave with one useful answer, one next move, and a reason to follow up.",
+      "description": "What to ask when someone on LinkedIn replies or agrees to a call, plus a thank-you to send after.",
+      "outcome": "You know what to ask on the call.",
       "category": "networking",
       "format": "pdf",
       "action": {
@@ -493,7 +495,7 @@
         "content": "src/data/resource-content/three-better-networking-questions.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-09-20",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "NETWORK",
         "videoJobId": "20260919-linkedin-dms-noob-vs-pro"
@@ -517,7 +519,7 @@
       "status": "published",
       "title": "Paid Summer Internships and Jobs for High Schoolers",
       "description": "28 paid summer 2027 programs with the pay, the deadline, and how hard each one is to get.",
-      "outcome": "You leave knowing which programs you can apply to and which deadline comes first.",
+      "outcome": "You know which ones you can apply to and which deadline is first.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -534,7 +536,7 @@
         "content": "src/data/resource-content/paid-summer-programs-2027.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "SUMMER",
         "videoJobId": "20261103-paid-summer-internships"
@@ -558,8 +560,8 @@
       "slug": "find-a-high-school-internship",
       "status": "published",
       "title": "How to Find a High School Internship",
-      "description": "Where high school internships come from, which sites are worth checking, and what to do when nobody replies.",
-      "outcome": "You leave with people to contact and a short message ready to send.",
+      "description": "Where to look, messages you can edit and send, and what to do when nobody replies.",
+      "outcome": "You have people to contact and a message to send them.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -578,7 +580,7 @@
         "generator": "scripts/build-resource-pdfs.mjs",
         "note": "Adapted from Skyler's Discord guide. Handshake was cut because no source showed high school access. LinkedIn and Indeed age rules checked on their terms pages 2026-11-04."
       },
-      "lastVerified": "2026-11-04",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": true,
@@ -600,8 +602,8 @@
       "slug": "first-interview-guide",
       "status": "published",
       "title": "How to Prepare for Your First Interview",
-      "description": "What interviewers listen for, how to answer the questions that keep coming up, and how to practice out loud.",
-      "outcome": "You leave with your stories picked, your answers planned, and questions to ask them.",
+      "description": "The questions they'll probably ask, how to answer them, and what to ask back.",
+      "outcome": "You have answers ready for the common questions.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -619,7 +621,7 @@
         "generator": "scripts/build-resource-pdfs.mjs",
         "note": "Adapted from Skyler's Discord guide plus format tips from the interviewing slides. Arrival time reconciled to five to ten minutes, because the two sources disagreed."
       },
-      "lastVerified": "2026-11-04",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": true,
@@ -641,8 +643,8 @@
       "slug": "first-internship-on-the-job-guide",
       "status": "published",
       "title": "How to Do Well at Your First Internship",
-      "description": "What people judge you on, what to ask in your first two weeks, and how to leave with proof of your work.",
-      "outcome": "You leave with a plan for your first two weeks and a log that turns into resume bullets.",
+      "description": "What to do in your first two weeks, how to ask for help, and what to write down for your resume.",
+      "outcome": "You have a plan for your first two weeks.",
       "category": "experience",
       "format": "pdf",
       "action": {
@@ -660,7 +662,7 @@
         "generator": "scripts/build-resource-pdfs.mjs",
         "note": "Adapted from Skyler's Discord guide."
       },
-      "lastVerified": "2026-11-04",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": true,
@@ -681,8 +683,8 @@
       "slug": "experience-to-college-applications",
       "status": "published",
       "title": "How Your Experience Carries Over to College Applications",
-      "description": "How your resume, your experiences, and the people you meet can help when you apply to college.",
-      "outcome": "You leave with a simple way to save your activities, stories, and contacts for college applications.",
+      "description": "How your jobs, projects and the people you meet can help when you apply to college.",
+      "outcome": "You have a simple way to save it all for your applications.",
       "category": "applying",
       "format": "pdf",
       "action": {
@@ -699,7 +701,7 @@
         "generator": "scripts/build-resource-pdfs.mjs",
         "note": "Written from Skyler's three points on 2026-11-05. Common App, University of California, and UT Austin facts checked on their official sites the same day. Recheck when the 2027-28 applications open."
       },
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": true,
@@ -722,8 +724,8 @@
       "slug": "five-free-credentials-before-graduation",
       "status": "published",
       "title": "5 Free Credentials for Your Resume",
-      "description": "Compare five free courses that award a certificate, badge, or credential. Pick one that backs up a project or skill you can show.",
-      "outcome": "You leave having picked one credential that matches a project.",
+      "description": "Free courses that give you a certificate or badge, with how old you have to be for each. Pick one that goes with something you want to make.",
+      "outcome": "You have one picked that fits a project.",
       "category": "credentials",
       "format": "pdf",
       "action": {
@@ -740,9 +742,9 @@
         "job": "creator-flow/CAPCUT HANDOFF/ARCHIVE/20260722-in-before-graduation-5-free-crede/job.json",
         "content": "src/data/resource-content/five-free-credentials-before-graduation.json",
         "generator": "scripts/build-resource-pdfs.mjs",
-        "note": "All five provider pages re-opened and confirmed live 2026-07-28. Cisco's skillsforall.com now redirects to netacad.com — the catalog and PDF use the current URL."
+        "note": "Rewritten 2026-12-30: HubSpot and Semrush are 18+ in their terms, so they're labeled and two options for ages 13+ were added."
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "SKILLS",
         "videoJobId": "20260722-in-before-graduation-5-free-crede"
@@ -765,8 +767,8 @@
       "slug": "high-school-resume-starter",
       "status": "published",
       "title": "High School Resume Template (No Experience Needed)",
-      "description": "Edit this one-page Word template, replace the prompts with your own information, and export it as a PDF.",
-      "outcome": "You leave with a resume you can fill in and export today.",
+      "description": "A one-page Word template for your first resume. Replace the brackets, delete what you don't need, and save it as a PDF.",
+      "outcome": "You have a resume you can fill in today.",
       "category": "resume",
       "format": "docx",
       "action": {
@@ -783,7 +785,7 @@
         "generator": "scripts/build-resume-template.py",
         "note": "Opens in Word, Google Docs, or Pages. Written to the corrected editorial rules: city/state only, no street address, ZIP, age, photo, or generic objective."
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": false,
@@ -803,27 +805,28 @@
       "slug": "ai-tools-guide",
       "status": "published",
       "title": "AI Tools for School and Job Search",
-      "description": "See which AI tool to use for studying, resumes, interview practice, outreach, and other common student tasks.",
-      "outcome": "You stop guessing which tool to open.",
+      "description": "Which AI tool to use for studying, resumes and interview practice, how old you have to be for each, and prompts to copy.",
+      "outcome": "You know which tool to open.",
       "category": "ai",
-      "format": "google-doc",
+      "format": "pdf",
       "action": {
-        "label": "Open AI tools guide",
-        "url": "https://docs.google.com/document/d/11LiRU32S09jeHYkVuENUWtJ7-YzAVyTis3rflA8Yli0/preview",
-        "external": true
+        "label": "Download AI guide",
+        "url": "/resources/ai-tools-for-school-and-jobs.pdf",
+        "download": true
       },
       "friction": [
-        "no-account",
-        "external"
+        "no-account"
       ],
       "source": {
-        "kind": "skillbridge-google-doc",
-        "note": "Skyler's AI Tools Guide, updated June 2026. Read-only /preview link — the owner ouid parameter from the original share URL is stripped. Anonymous access confirmed 2026-07-28. Contains its own privacy rule: never paste your full name plus address, passwords, school logins, or family financial info into an AI tool."
+        "kind": "skillbridge-original",
+        "content": "src/data/resource-content/ai-tools-for-school-and-jobs.json",
+        "generator": "scripts/build-resource-pdfs.mjs",
+        "note": "Replaced Skyler's June 2026 Google Doc on 2026-12-30. The Doc had old tool names and no age rules. The Doc itself was left alone."
       },
-      "lastVerified": "2026-07-28",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
-      "latest": false,
+      "latest": true,
       "group": "skills",
       "bestFor": "You need AI for a specific task",
       "searchTerms": [
@@ -839,10 +842,10 @@
     {
       "id": "linkedin-best-practices",
       "slug": "linkedin-best-practices",
-      "status": "published",
+      "status": "blocked",
       "title": "Build Your First LinkedIn Profile",
       "description": "Set up your photo, headline, About section, and experience so your profile does not look empty.",
-      "outcome": "You leave with a profile someone would want to reply to.",
+      "outcome": "A finished profile you can send to people.",
       "category": "networking",
       "format": "google-slides",
       "action": {
@@ -871,15 +874,16 @@
         "networking",
         "student linkedin",
         "empty profile"
-      ]
+      ],
+      "blockedReason": "Taken off the site 2026-12-30. LinkedIn for High Schoolers covers the same thing with better examples, the deck has empty slides, and one headline example names Skyler's school and club."
     },
     {
       "id": "linkedin-for-high-schoolers",
       "slug": "linkedin-for-high-schoolers",
       "status": "published",
       "title": "LinkedIn for High Schoolers",
-      "description": "An example profile you can build without a job or a founder title, section by section, plus a first message to send.",
-      "outcome": "You finish with a profile that says who you are and a first note that is easy to answer.",
+      "description": "A full example profile for a student with no job, section by section, plus a first message to send.",
+      "outcome": "Your profile says who you are and you have a first message to send.",
       "category": "networking",
       "format": "pdf",
       "action": {
@@ -897,7 +901,7 @@
         "content": "src/data/resource-content/linkedin-for-high-schoolers.json",
         "generator": "scripts/build-resource-pdfs.mjs"
       },
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-30",
       "cta": {
         "keyword": "LINKEDIN",
         "videoJobId": "20261122-linkedin-walkthrough"
@@ -907,12 +911,15 @@
       "group": "apply",
       "bestFor": "Setting up your first LinkedIn",
       "searchTerms": [
-        "LinkedIn profile",
+        "LinkedIn about section",
         "LinkedIn for high school",
         "LinkedIn headline",
-        "LinkedIn about section",
+        "LinkedIn profile",
+        "about section",
         "connection request note",
-        "first LinkedIn message"
+        "empty profile",
+        "first LinkedIn message",
+        "headline"
       ]
     },
     {
@@ -920,7 +927,7 @@
       "slug": "blank-resume-google-doc",
       "status": "published",
       "title": "Blank resume template (Google Doc)",
-      "description": "The same resume template as a Google Doc, so you can edit it in your browser.",
+      "description": "A blank resume you can edit in your browser. Make your own copy and delete any section you don't need.",
       "outcome": "An editable copy students can make in one click.",
       "category": "resume",
       "format": "google-doc",
@@ -938,7 +945,7 @@
         "kind": "skillbridge-google-doc",
         "note": "Anonymous access confirmed 2026-11-05. The contact line now reads 'City, State' and there is no Objective section."
       },
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
       "latest": false,
@@ -952,30 +959,32 @@
       ]
     },
     {
-      "id": "example-resume-google-doc",
-      "slug": "example-resume-google-doc",
+      "id": "high-school-resume-example",
+      "slug": "high-school-resume-example",
       "status": "published",
-      "title": "Filled-in example resume (Google Doc)",
-      "description": "A completed sample resume showing what each section looks like when it is filled in.",
-      "outcome": "A worked example to compare your own draft against.",
+      "title": "Filled-In High School Resume Example",
+      "description": "A finished resume for a made-up junior who's never had a formal job. Page 2 shows how she turned plain lines into better ones.",
+      "outcome": "You know what a finished one looks like.",
       "category": "resume",
-      "format": "google-doc",
+      "format": "docx",
       "action": {
-        "label": "Open the example",
-        "url": "https://docs.google.com/document/d/1KtsxBYsZRcVUBTL5-o-zxckuby4CZrti/preview",
-        "external": true
+        "label": "Download the example",
+        "url": "/resources/skillbridge-high-school-resume-example.docx",
+        "download": true
       },
       "friction": [
-        "external"
+        "no-account",
+        "editable"
       ],
       "source": {
-        "kind": "skillbridge-google-doc",
-        "note": "Anonymous access confirmed 2026-11-05. The person in it is fictional, so there is no real-privacy problem. The ZIP code and Objective section were removed on 2026-11-05. David owns this Doc."
+        "kind": "generated-template",
+        "generator": "scripts/build-high-school-resume-example.py",
+        "note": "Replaced the old Google Doc example on 2026-12-30, because it listed traits as skills and had no results. The Doc was left alone. Maya Torres is made up. The PDF is a Word export of the .docx."
       },
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-30",
       "cta": null,
       "featured": false,
-      "latest": false,
+      "latest": true,
       "group": "apply",
       "bestFor": "Seeing a finished example",
       "searchTerms": [
@@ -983,7 +992,11 @@
         "sample resume",
         "filled in resume",
         "what a resume looks like"
-      ]
+      ],
+      "readOnline": {
+        "label": "View it as a PDF",
+        "url": "/resources/skillbridge-high-school-resume-example.pdf"
+      }
     },
     {
       "id": "interviewing-pack",
