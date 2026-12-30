@@ -90,6 +90,24 @@ function renderRow(e) {
   </section>`;
 }
 
+// Shortest row: name, pay, deadline, who. Used when the guide sets `simple`.
+function renderSimpleRow(e) {
+  return `${e.section ? `<h2 class="list__section">${esc(e.section)}</h2>` : ''}<section class="row row--simple">
+    <div class="row__top">
+      <div>
+        <p class="item__provider">${esc(e.provider)}</p>
+        <h3>${esc(e.title)}</h3>
+      </div>
+      <a class="row__link" href="${esc(e.url)}">Official page${EXT_ICON}</a>
+    </div>
+    <div class="row__grid">
+      <p class="row__pay">${esc(e.pay)}</p>
+      <p class="row__due">${esc(e.deadline)}</p>
+    </div>
+    <p>${esc(e.who)}${e.odds ? ` <strong>${esc(e.odds)}.</strong>` : ''}</p>
+  </section>`;
+}
+
 function render(doc) {
   const glance = doc.glance
     ? `<section class="glance">
@@ -123,11 +141,19 @@ ${SYSTEM_CSS}
 .row p:not(.item__provider){margin-top:2.6pt;font-size:9.4pt;line-height:1.38;color:#43567A}
 .row p b{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:#155A8A;margin-right:2pt}
 .row p strong{font-weight:700;color:#1B3A6B}
+.row--simple{padding:9pt 0 10pt}
+.row--simple h3{font-size:12pt}
+.row--simple .row__grid{margin-top:2pt}
+.row--simple .row__pay,.row--simple .row__due{font-family:'Manrope',sans-serif;font-weight:700;color:#1B3A6B}
+.row--simple p:not(.item__provider){font-size:9.8pt}
+.simple .item__n{display:none}
+.simple .item__head{display:block}
+.simple .item__body{padding-left:0;margin-left:0}
 .glance{margin-top:12pt;padding:9pt 12pt 10pt;background:#EEF6FD;border-radius:6pt;break-inside:avoid}
 .glance h2{font-size:12pt}
 .glance ul{margin:5pt 0 0;padding:0;list-style:none;columns:2;column-gap:18pt}
 .glance li{padding:1.4pt 0;font-size:9.6pt;line-height:1.36;color:#1B3A6B;break-inside:avoid}
-</style></head><body>
+</style></head><body${doc.simple ? ' class="simple"' : ''}>
   <header class="mast">
     <div class="mast__brand"><img src="data:image/png;base64,${wordmark}" alt="SkillBridge" /></div>
     ${doc.fromVideo ? `<p class="mast__k">${esc(doc.fromVideo)}</p>` : ''}
@@ -138,7 +164,7 @@ ${SYSTEM_CSS}
   <p class="lede">${esc(doc.intro)}</p>
   ${top ? rule : ''}
   ${glance}
-  <div class="list">${doc.entries.map((e) => (e.pay ? renderRow(e) : renderEntry(e))).join('')}</div>
+  <div class="list">${doc.entries.map((e) => (e.pay ? (doc.simple ? renderSimpleRow(e) : renderRow(e)) : renderEntry(e))).join('')}</div>
   ${top ? '' : rule}
   <p class="verify"><b>Last verified ${esc(doc.verified)}.</b> ${esc(doc.verifyNote)}</p>
 </body></html>`;

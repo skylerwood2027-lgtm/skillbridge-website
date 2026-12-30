@@ -1,26 +1,19 @@
 {
   "slug": "paid-summer-programs-2027",
   "title": "Paid Summer Internships and Jobs for High Schoolers",
-  "subtitle": "Summer 2027. The pay, the deadlines, and how hard each one is to get.",
+  "subtitle": "Summer 2027. The pay, the deadline, and who can apply.",
   "fromVideo": "From the video: the paid programs most students miss",
-  "intro": "We checked these on their official websites on December 30, 2026. If a program hasn't posted its 2027 dates, we show last year's. We left out anything that charges tuition.",
+  "intro": "We checked these on their official websites on December 30, 2026. We left out anything that charges tuition. Tap Official page for the full rules.",
   "rulePosition": "top",
   "rule": {
-    "title": "How to use this list",
-    "body": "Pick your part, then apply to more than one. The famous programs are hard to get into. For most students, the city programs in Part 2 are the best shot.",
-    "items": [
-      "Better odds: a big city program or a lottery. Still no guarantee.",
-      "Competitive: about 1 in 5 to 1 in 10 get in, or the program calls itself competitive.",
-      "Long shot: about 1 in 20 or harder.",
-      "No numbers: the program doesn't share them, so plan as if it's competitive."
-    ]
+    "title": "Start here",
+    "body": "Find your area, then apply to more than one. For most students, the city jobs in Part 2 are the best shot."
   },
   "glance": {
     "title": "Next deadlines",
     "items": [
       "Jan 8: Kaiser KP LAUNCH (Northern California)",
       "Jan 11: Air Force Research Lab",
-      "Mid-January: Smithsonian opens",
       "Jan 24: Hutton Fisheries",
       "Jan 26: NIH (seniors only)",
       "Feb 5: Memorial Sloan Kettering",
@@ -34,373 +27,323 @@
   "entries": [
     {
       "section": "Part 1: Open to students in many states",
-      "n": "1",
-      "provider": "US Navy",
-      "title": "Science and Engineering Apprenticeship Program (SEAP)",
-      "pay": "$4,000 stipend for about 8 weeks, $4,500 if you come back",
-      "deadline": "Closed December 2, 2026 for summer 2027. It usually opens in mid-September, so save it for next year.",
-      "who": "Current high schoolers who finished 9th grade and will be 16 by the start. Graduating seniors can apply. US citizens, with some lab exceptions. Labs are around the country and you handle your own transportation.",
-      "odds": "Competitive.",
-      "oddsNote": "About 300 spots across 38 labs. No applicant numbers published.",
-      "url": "https://www.navalsteminterns.us/seap/"
-    },
-    {
-      "n": "2",
       "provider": "US Air Force",
       "title": "Air Force Research Laboratory (AFRL) Scholars",
-      "pay": "$506.80 a week for high schoolers at most sites, based on the latest session",
-      "deadline": "January 11, 2027, 11:59 PM Central. Open now. Some sites close earlier, so check yours.",
-      "who": "Upper-level high schoolers, 16 by the deadline, or 18 for California sites. US citizens only. Full time at an AFRL site, so check which sites have high school topics. You must be willing to relocate and arrange your own housing. Background check required.",
-      "odds": "No current numbers.",
-      "oddsNote": "Mentors rank applicants on STEM experience, classes, GPA and resume. Add a recommendation letter.",
-      "url": "https://afrlscholars.usra.edu/"
+      "pay": "$506.80 a week at most sites",
+      "deadline": "Apply by January 11, 2027. Some sites close earlier.",
+      "who": "Upper-level high schoolers, 16 by the deadline (18 for California sites). US citizens only. You arrange your own housing.",
+      "odds": "",
+      "url": "https://afrlscholars.usra.edu/",
+      "n": "1"
     },
     {
-      "n": "3",
       "provider": "American Fisheries Society",
       "title": "Hutton Junior Fisheries Biology Program",
-      "pay": "$3,000 stipend over 8 weeks at 32 hours a week",
-      "deadline": "January 24, 2027, 11:59 PM Pacific. Open now.",
-      "who": "Current juniors and seniors (classes of 2028 and 2027) who are 16 by January 24, 2027. No science classes needed. Available in all 50 states, but if they can't find you a mentor nearby, there's no internship. You get yourself there. The program's main goal is reaching students from groups underrepresented in fisheries science.",
-      "odds": "Competitive.",
-      "oddsNote": "30 students from 256 applications in 2022, about 1 in 8. You send a short essay, a 1 to 2 minute video, your transcript and a reference form.",
-      "url": "https://hutton.fisheries.org/"
+      "pay": "$3,000 for 8 weeks",
+      "deadline": "Apply by January 24, 2027",
+      "who": "Juniors and seniors who are 16 by January 24. All 50 states, if they can find you a mentor nearby.",
+      "odds": "Competitive, about 1 in 8",
+      "url": "https://hutton.fisheries.org/",
+      "n": "2"
     },
     {
-      "n": "4",
       "provider": "National Institutes of Health",
-      "title": "NIH Summer Internship Program (seniors only)",
-      "pay": "$2,840 a month for high school graduates on the current table, updated yearly",
-      "deadline": "January 26, 2027, noon ET. Two letters are due February 2, noon ET. Open now.",
-      "who": "Current seniors who graduate before starting. 18 by September 30, 2027. If you are 17 on June 1, you must live within 40 miles of an NIH campus. US citizens or permanent residents. No housing provided. Proof of health insurance required.",
-      "odds": "No official numbers.",
-      "oddsNote": "Researchers pick their own interns, so email the labs you want.",
-      "url": "https://www.training.nih.gov/research-training/pb/sip/"
+      "title": "NIH Summer Internship Program",
+      "pay": "$2,840 a month",
+      "deadline": "Apply by January 26, 2027, noon ET",
+      "who": "Seniors only, 18 by September 30, 2027. US citizens or permanent residents with health insurance. If you're 17 on June 1, you have to live within 40 miles of an NIH campus.",
+      "odds": "",
+      "url": "https://www.training.nih.gov/research-training/pb/sip/",
+      "n": "3"
     },
     {
-      "n": "5",
+      "provider": "NASA",
+      "title": "OSTEM Internships",
+      "pay": "Stipend, amount not listed",
+      "deadline": "Apply by March 1, 2027",
+      "who": "Seniors only, 18 by June 7, 2027, with a 3.0 GPA. US citizens only. You arrange your own housing.",
+      "odds": "",
+      "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+      "n": "4"
+    },
+    {
       "provider": "National Park Service and other public lands",
       "title": "Youth Conservation Corps",
-      "pay": "At least minimum wage, usually 40 hours a week",
-      "deadline": "2027 applications open late January or early February, and each park sets its own deadline. Yellowstone expects mid-February to March 1.",
-      "who": "Ages 15 through 18, US citizens or permanent residents. A paid outdoor summer job, not an office internship. You commute daily, except at Yellowstone.",
-      "odds": "No numbers.",
-      "oddsNote": "Each site hires on its own, so odds depend on the site near you.",
-      "url": "https://www.nps.gov/subjects/youthprograms/ycc.htm"
+      "pay": "At least minimum wage",
+      "deadline": "Opens late January or early February 2027. Each park sets its own deadline.",
+      "who": "Ages 15 to 18, US citizens or permanent residents. An outdoor job at a park near you.",
+      "odds": "",
+      "url": "https://www.nps.gov/subjects/youthprograms/ycc.htm",
+      "n": "5"
     },
     {
-      "n": "6",
       "provider": "American Chemical Society",
       "title": "Project SEED",
-      "pay": "$4,000 stipend",
-      "deadline": "Opens early February 2027. Closing date not posted. 2026 closed April 6.",
-      "who": "Preferably current sophomores, juniors or seniors with at least one chemistry class. Family income at or below 300% of the federal poverty guidelines, with proof. You need a host site you can commute to. Find a Location shows summer 2023 sites, so confirm yours is running.",
-      "odds": "Competitive.",
-      "oddsNote": "About 371 students from 1,685 applicants in 2024, about 1 in 5.",
-      "url": "https://www.acs.org/education/students/highschool/seed/apply.html"
+      "pay": "$4,000",
+      "deadline": "Opens early February 2027. 2026 closed April 6.",
+      "who": "Family income at or below 300% of the poverty line, and usually one chemistry class. You need a host site you can get to.",
+      "odds": "Competitive, about 1 in 5",
+      "url": "https://www.acs.org/education/students/highschool/seed/apply.html",
+      "n": "6"
     },
     {
-      "n": "7",
-      "provider": "NASA",
-      "title": "OSTEM Internships (seniors who will be 18)",
-      "pay": "Most interns get a stipend, based on grade level and session length. Amount not listed.",
-      "deadline": "March 1, 2027, 11:59 p.m. ET.",
-      "who": "Current seniors, for the summer right after graduation. 18 by the June 7, 2027 start, 3.0 GPA, US citizens only. You arrange your own housing. If you graduate after June 7, ask NASA first. Current juniors cannot apply.",
-      "odds": "No numbers for high schoolers.",
-      "oddsNote": "These internships are built for college-level students.",
-      "url": "https://www.nasa.gov/learning-resources/internship-programs/"
-    },
-    {
-      "n": "8",
       "provider": "US Army",
       "title": "Army STEM High School Internships (was AEOP)",
-      "pay": "A stipend for every intern. Set by site and length.",
+      "pay": "Stipend, depends on the site",
       "deadline": "Opening soon. Each listing has its own dates.",
-      "who": "Current high schoolers who are at least 14. Some listings want you older. US citizens or permanent residents. You have to be able to commute, since housing isn't provided.",
-      "odds": "Competitive.",
-      "oddsNote": "The Army says high school acceptance can be under 15%.",
-      "url": "https://armystem.us/internships"
+      "who": "Age 14 and up, some sites older. US citizens or permanent residents who can commute.",
+      "odds": "Competitive, can be under 15%",
+      "url": "https://armystem.us/internships",
+      "n": "7"
     },
     {
-      "n": "9",
       "provider": "US Senate",
       "title": "Senate Page Program, summer sessions",
-      "pay": "Paid on a $38,547 yearly salary basis, so you earn a share for your weeks. School-year housing costs $1,380 a month from pay. Ask about summer.",
-      "deadline": "Set by each senator's office, so call yours now. Summer sessions are June 6 to 25 and July 11 to 30, 2027.",
-      "who": "Rising juniors and seniors who are 16 or 17 on the appointment date, with a 3.0 GPA. A senator must sponsor you, and not all senators do. US citizens or permanent residents with a Social Security number.",
-      "odds": "Long shot.",
-      "oddsNote": "30 page positions for 100 senators. Extra commuter pages may be added in summer. Count not listed.",
-      "url": "https://pageprogram.senate.gov/apply/"
+      "pay": "A share of a $38,547 yearly salary",
+      "deadline": "Each senator sets a deadline, so call yours now",
+      "who": "Rising juniors and seniors, 16 or 17, with a 3.0 GPA. US citizens or permanent residents. A senator has to sponsor you.",
+      "odds": "Long shot, 30 spots",
+      "url": "https://pageprogram.senate.gov/apply/",
+      "n": "8"
+    },
+    {
+      "provider": "US Navy",
+      "title": "Science and Engineering Apprenticeship Program (SEAP)",
+      "pay": "$4,000 for about 8 weeks",
+      "deadline": "Closed for 2027. Usually opens in mid-September.",
+      "who": "Save this one for next year. You have to be 16 by the start and finished with 9th grade. US citizens, with a few exceptions.",
+      "odds": "Competitive",
+      "url": "https://www.navalsteminterns.us/seap/",
+      "n": "9"
     },
     {
       "section": "Part 2: Better odds, city summer jobs",
-      "n": "10",
       "provider": "New York City",
       "title": "Summer Youth Employment Program (SYEP)",
-      "pay": "2026: $17 an hour, 25 hours a week for 6 weeks at ages 16 to 24",
-      "deadline": "2027 not posted. 2026 deadline was March 13.",
-      "who": "NYC youth ages 14 to 24. Ages 14 and 15 earned up to $700 on paid projects. Free to apply.",
-      "odds": "Better odds.",
-      "oddsNote": "Random lottery, with 100,000 young people served in 2025.",
-      "url": "https://www.nyc.gov/site/dycd/services/jobs-internships/summer-youth-employment-program-syep.page"
+      "pay": "$17 an hour in 2026",
+      "deadline": "2027 not posted. 2026 closed March 13.",
+      "who": "Live in New York City, ages 14 to 24. Ages 14 and 15 earn less.",
+      "odds": "Better odds, lottery",
+      "url": "https://www.nyc.gov/site/dycd/services/jobs-internships/summer-youth-employment-program-syep.page",
+      "n": "10"
     },
     {
-      "n": "11",
       "provider": "Chicago",
       "title": "Chicago Youth Works (was One Summer Chicago)",
-      "pay": "Paid, but the rate depends on the program and is not listed. Library spots for younger teens are volunteer.",
-      "deadline": "2027 dates not posted, though the site says the application is open. Applications ran in spring 2026.",
-      "who": "Chicago residents ages 14 to 24. Most summer jobs are for ages 16 and up.",
-      "odds": "Better odds.",
-      "oddsNote": "The site lists about 31,100 opportunities and 53,900 applicants last year.",
-      "url": "https://www.chicagoyouthworks.org/"
+      "pay": "Paid, depends on the job",
+      "deadline": "2027 not posted. 2026 opened in spring.",
+      "who": "Live in Chicago, ages 14 to 24. Most summer jobs are for 16 and up.",
+      "odds": "Better odds",
+      "url": "https://www.chicagoyouthworks.org/",
+      "n": "11"
     },
     {
-      "n": "12",
       "provider": "Washington, DC",
       "title": "Marion Barry Summer Youth Employment Program",
-      "pay": "2026: $9 an hour at ages 16 to 21, $6.25 at ages 14 and 15",
+      "pay": "$9 an hour in 2026, $6.25 at ages 14 and 15",
       "deadline": "2027 not posted. 2026 closed March 6.",
-      "who": "DC residents ages 14 to 24. The pay is low for this list.",
-      "odds": "Better odds.",
-      "oddsNote": "In 2024, employers offered 26,382 slots for 13,960 eligible youth. Slots are employer maximums.",
-      "url": "https://summerjobs.dc.gov/page/mbsyep"
+      "who": "Live in DC, ages 14 to 24.",
+      "odds": "Better odds",
+      "url": "https://summerjobs.dc.gov/page/mbsyep",
+      "n": "12"
     },
     {
-      "n": "13",
       "provider": "Detroit",
       "title": "Grow Detroit's Young Talent",
-      "pay": "$12.50 to $15 an hour, or a $1,500 to $2,000 stipend. Up to 120 hours.",
-      "deadline": "2027 not posted. 2026 window was March 13 to May 15.",
-      "who": "Detroit residents ages 14 to 24, at any household income.",
-      "odds": "Better odds.",
-      "oddsNote": "Random lottery, but thousands apply and not everyone is picked.",
-      "url": "https://www.gdyt.org/youth"
+      "pay": "$12.50 to $15 an hour, or a stipend",
+      "deadline": "2027 not posted. 2026 ran March 13 to May 15.",
+      "who": "Live in Detroit, ages 14 to 24.",
+      "odds": "Better odds, lottery",
+      "url": "https://www.gdyt.org/youth",
+      "n": "13"
     },
     {
-      "n": "14",
       "provider": "Philadelphia",
       "title": "Career Connected Learning PHL (formerly WorkReady)",
-      "pay": "$1,300 to $1,500 depending on the program, school year and summer combined",
-      "deadline": "2027 not posted. Summer applications open between March and April each year. 2026 window was March 19 to April 30.",
-      "who": "Philadelphia residents ages 12 to 24, with priority for students in school.",
-      "odds": "Better odds.",
-      "oddsNote": "The city planned 8,000 summer placements in 2024. Spots are matched by fit.",
-      "url": "https://www.phila.gov/programs/career-connected-learning-phl-c2l-phl/frequently-asked-questions/"
+      "pay": "$1,300 to $1,500 total",
+      "deadline": "2027 not posted. 2026 ran March 19 to April 30.",
+      "who": "Live in Philadelphia, ages 12 to 24.",
+      "odds": "Better odds",
+      "url": "https://www.phila.gov/programs/career-connected-learning-phl-c2l-phl/frequently-asked-questions/",
+      "n": "14"
     },
     {
-      "n": "15",
       "provider": "Baltimore",
       "title": "YouthWorks",
-      "pay": "2026: $15 an hour",
-      "deadline": "January 4 to February 27, 2027.",
-      "who": "Baltimore City residents. The 2026 age range was 14 to 21. Program runs June 28 to July 30, 2027.",
-      "odds": "No numbers.",
-      "oddsNote": "No job is guaranteed, and applying early does not guarantee a spot.",
-      "url": "https://youthworks.oedworks.com/"
+      "pay": "$15 an hour in 2026",
+      "deadline": "Apply January 4 to February 27, 2027",
+      "who": "Live in Baltimore City. Ages were 14 to 21 in 2026.",
+      "odds": "",
+      "url": "https://youthworks.oedworks.com/",
+      "n": "15"
     },
     {
-      "n": "16",
       "provider": "Boston",
       "title": "futureBOS Youth Jobs (SuccessLink)",
-      "pay": "SuccessLink jobs: $15 an hour at ages 14 to 18, up to 25 hours a week in summer, per an archived city page. Other jobs may differ.",
-      "deadline": "2027 not posted. The city says to check back in March 2027.",
-      "who": "Boston youth ages 14 and up who are allowed to work. Check each listing for its rules.",
-      "odds": "No numbers.",
-      "oddsNote": "Employers hire as applications arrive, so apply early and to at least three jobs.",
-      "url": "https://www.boston.gov/departments/youth-employment-and-opportunity/youth-jobs"
+      "pay": "$15 an hour, per an older city page",
+      "deadline": "2027 not posted. Check back in March.",
+      "who": "Boston youth, 14 and up. Apply to at least three jobs, since employers hire as applications come in.",
+      "odds": "",
+      "url": "https://www.boston.gov/departments/youth-employment-and-opportunity/youth-jobs",
+      "n": "16"
     },
     {
-      "n": "17",
       "provider": "Los Angeles County",
       "title": "Youth@Work",
-      "pay": "$18.47 an hour for at least 140 hours, per the county in July 2026",
-      "deadline": "No fixed deadline posted. Fill out the county interest form, and a job center will contact you.",
-      "who": "LA County residents ages 14 to 24 in an eligible group, such as low-income households, foster youth or young people with disabilities.",
-      "odds": "No numbers.",
-      "oddsNote": "The county aimed to place at least 500 youth in summer 2026 roles. You must fit an eligible group.",
-      "url": "https://opportunity.lacounty.gov/youthatwork/"
+      "pay": "$18.47 an hour",
+      "deadline": "No deadline posted. Fill out the interest form.",
+      "who": "Live in LA County, ages 14 to 24, and in an eligible group, such as low-income or foster youth.",
+      "odds": "",
+      "url": "https://opportunity.lacounty.gov/youthatwork/",
+      "n": "17"
     },
     {
-      "n": "18",
       "provider": "Phoenix",
       "title": "Phoenix Youth R.I.S.E.",
-      "pay": "2026: $15.15 an hour for 80 hours over 4 weeks",
-      "deadline": "2027 not posted. The 2026 session ran June to July.",
-      "who": "Phoenix residents ages 16 to 24.",
-      "odds": "No numbers.",
-      "oddsNote": "First come, first served, so watch for the opening.",
-      "url": "https://www.phoenix.gov/administration/departments/hr/careers/internships/phoenix-youth-reach-and-invest-in-summer-employment--r-i-s-e--.html"
+      "pay": "$15.15 an hour in 2026",
+      "deadline": "2027 not posted. First come, first served.",
+      "who": "Live in Phoenix, ages 16 to 24.",
+      "odds": "",
+      "url": "https://www.phoenix.gov/administration/departments/hr/careers/internships/phoenix-youth-reach-and-invest-in-summer-employment--r-i-s-e--.html",
+      "n": "18"
     },
     {
-      "n": "19",
       "provider": "Seattle",
       "title": "Seattle Youth Employment Program",
-      "pay": "$22.14 an hour for up to 150 hours, the highest rate of the city programs here",
-      "deadline": "March 15 to April 30, 2027",
-      "who": "Ages 16 to 24 who live in Seattle or attend Seattle public schools, with household income at or below 80% of the area median.",
-      "odds": "Lottery for 275 spots.",
-      "oddsNote": "No applicant numbers published.",
-      "url": "https://www.seattle.gov/SYEP"
+      "pay": "$22.14 an hour",
+      "deadline": "Apply March 15 to April 30, 2027",
+      "who": "Ages 16 to 24, live in Seattle or go to a Seattle public school. Household income at or below 80% of the area median.",
+      "odds": "Lottery, 275 spots",
+      "url": "https://www.seattle.gov/SYEP",
+      "n": "19"
     },
     {
-      "n": "20",
       "title": "Not in one of these cities?",
-      "lead": "Many cities and counties run a program like these. Here is how to look for yours.",
-      "items": [
-        "Search your city or county name plus \"summer youth employment\".",
-        "Use the American Job Center Finder, then call your nearest center and ask about paid summer programs for high schoolers.",
-        "Ask your school counselor which local employers hired students last summer."
-      ],
-      "note": "Federal youth job funds focus on young people facing barriers to work, and at least 75% go to those out of school. Job centers can still point you to local programs.",
+      "lead": "Search your city or county name plus \"summer youth employment\", or call your nearest job center and ask about paid summer programs for high schoolers.",
       "action": {
         "label": "Find a center",
         "url": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx"
-      }
+      },
+      "n": "20"
     },
     {
       "section": "Part 3: Only if you live nearby",
-      "n": "21",
       "provider": "Northern California",
       "title": "Kaiser Permanente KP LAUNCH",
-      "pay": "$25 an hour, full time for 7 weeks (June 14 to July 30, 2027), the highest hourly rate on this list",
-      "deadline": "January 8, 2027, 5 PM Pacific. Open now.",
-      "who": "Current high schoolers, including 2027 graduates, who are 16 to 19 by June 1, 2027. Juniors and seniors get priority. Your permanent home has to be in Kaiser's Northern California service area, and you need to be allowed to work in the US. You can't apply if you're a dependent of a Kaiser employee or doctor. You get yourself there.",
-      "odds": "No numbers.",
-      "oddsNote": "You send a resume and a personal statement of up to 750 words, so start now. It's mostly office work, with little or no time with patients.",
-      "url": "https://kplaunch.kaiserpermanente.org/high-school-program/"
+      "pay": "$25 an hour for 7 weeks, full time",
+      "deadline": "Apply by January 8, 2027, 5 PM Pacific",
+      "who": "Ages 16 to 19 by June 1, living in Kaiser's Northern California area. Not open to dependents of Kaiser staff. You need a resume and a personal statement.",
+      "odds": "",
+      "url": "https://kplaunch.kaiserpermanente.org/high-school-program/",
+      "n": "21"
     },
     {
-      "n": "22",
       "provider": "New York City area",
       "title": "Memorial Sloan Kettering Summer Student Program",
-      "pay": "$1,200 stipend, June 29 to August 20, 2027",
-      "deadline": "February 5, 2027, 8 a.m. EST. Open now.",
-      "who": "Current juniors, 16 by June 2027, with a 3.5 GPA in science and a permanent address in NY, NJ or CT. Must be authorized to work in the US. No housing or transportation, and you have to be there all eight weeks.",
-      "odds": "Long shot.",
-      "oddsNote": "20 spots, 1,000+ applications, 2% acceptance rate.",
-      "url": "https://www.mskcc.org/education-training/summer-student"
+      "pay": "$1,200 for 8 weeks",
+      "deadline": "Apply by February 5, 2027, 8 AM EST",
+      "who": "Juniors only, 16 by June, with a 3.5 GPA in science. Your home address has to be in NY, NJ or CT.",
+      "odds": "Long shot, 2% get in",
+      "url": "https://www.mskcc.org/education-training/summer-student",
+      "n": "22"
     },
     {
-      "n": "23",
       "provider": "San Francisco",
       "title": "UCSF High School Intern Program",
-      "pay": "$4,500 for completing 8 weeks at 35 hours a week",
-      "deadline": "February 15, 2027. Opens January 15.",
-      "who": "Current juniors at San Francisco public or charter schools. No exceptions.",
-      "odds": "Competitive.",
-      "oddsNote": "25 spots and about 50 interviews. UCSF says acceptance does not depend on grades.",
-      "url": "https://sep.ucsf.edu/programs/high-school-students/intern-program/"
+      "pay": "$4,500 for 8 weeks",
+      "deadline": "Apply January 15 to February 15, 2027",
+      "who": "Juniors at San Francisco public or charter schools only.",
+      "odds": "Competitive, 25 spots",
+      "url": "https://sep.ucsf.edu/programs/high-school-students/intern-program/",
+      "n": "23"
     },
     {
-      "n": "24",
       "provider": "San Diego County",
       "title": "Salk Institute High School Summer Scholars",
-      "pay": "$18.35 an hour, 30 to 40 hours a week for 8 weeks (June 14 to August 6, 2027)",
-      "deadline": "February 15, 2027, 11:59 PM Pacific. Open now.",
-      "who": "San Diego County residents who go to high school there, 16 by June 14, 2027, with a 2.75 GPA and one biology class. If you're 16 or 17 you need a work permit.",
-      "odds": "Long shot.",
-      "oddsNote": "12 students from 250 applicants in 2022, about 1 in 20.",
-      "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars"
+      "pay": "$18.35 an hour for 8 weeks",
+      "deadline": "Apply by February 15, 2027",
+      "who": "Live and go to high school in San Diego County. 16 by June 14, a 2.75 GPA and one biology class.",
+      "odds": "Long shot, about 1 in 20",
+      "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars",
+      "n": "24"
     },
     {
-      "n": "25",
       "provider": "Illinois",
       "title": "Fermilab PRISM",
-      "pay": "$500 a week for 4 weeks, July 12 to August 6, 2027",
-      "deadline": "March 1, 2027. Opens January 12.",
-      "who": "Illinois students who are rising seniors or 2027 graduates. US citizens only. One letter from a STEM teacher or club advisor. Fermilab calls this a summer school. Proof of medical insurance required.",
-      "odds": "No numbers.",
-      "oddsNote": "No course prerequisites.",
-      "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/"
+      "pay": "$500 a week for 4 weeks",
+      "deadline": "Apply January 12 to March 1, 2027",
+      "who": "Illinois students who are rising seniors or 2027 graduates. US citizens only, with health insurance.",
+      "odds": "",
+      "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/",
+      "n": "25"
     },
     {
-      "n": "26",
-      "provider": "Washington, DC area",
-      "title": "Smithsonian Natural History Summer Internship",
-      "pay": "$3,500 stipend for 7 weeks, plus lunch",
-      "deadline": "Opens mid-January 2027. Closing date not posted. 2026 closed March 20.",
-      "who": "Grades 9 to 11, ages 14 to 18, within commuting distance in DC, Maryland or Virginia. The first week is online, then June 29 to August 6 in person.",
-      "odds": "No numbers.",
-      "oddsNote": "Includes non-science museum work.",
-      "url": "https://naturalhistory.si.edu/education/youth-programs/high-school-internship-program"
-    },
-    {
-      "n": "27",
-      "provider": "New York City",
-      "title": "The Met Summer High School Internship",
-      "pay": "2026: $1,100 stipend for 40 hours",
-      "deadline": "2027 not posted. 2026 deadline was March 13.",
-      "who": "Grade 10 or 11. The summer page says you must live and attend school in NY, NJ or CT, but a Met FAQ says New York City, so email them to confirm.",
-      "odds": "No official numbers.",
-      "oddsNote": "Plan on heavy competition.",
-      "url": "https://www.metmuseum.org/en/opportunities/internships/summer-internships-for-high-school-students"
-    },
-    {
-      "n": "28",
       "provider": "Seattle area",
       "title": "Fred Hutch Summer High School Internship",
-      "pay": "A financial award for finishing. Details go to applicants who interview.",
-      "deadline": "January 11 to March 8, 2027, 11:59 PM Pacific",
-      "who": "Rising seniors, 16 by the start, living in Greater Seattle or nearby. Runs June 22 to August 13.",
-      "odds": "Competitive.",
-      "oddsNote": "Fred Hutch calls it highly competitive. No numbers published. Designed for students without much research experience.",
-      "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html"
+      "pay": "Award when you finish, amount not listed",
+      "deadline": "Apply January 11 to March 8, 2027",
+      "who": "Rising seniors, 16 by the start, living in or near Greater Seattle.",
+      "odds": "Competitive",
+      "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html",
+      "n": "26"
     },
     {
-      "n": "29",
+      "provider": "Washington, DC area",
+      "title": "Smithsonian Natural History Summer Internship",
+      "pay": "$3,500 for 7 weeks, plus lunch",
+      "deadline": "Opens mid-January 2027. 2026 closed March 20.",
+      "who": "Grades 9 to 11, ages 14 to 18. You have to be able to commute from DC, Maryland or Virginia.",
+      "odds": "",
+      "url": "https://naturalhistory.si.edu/education/youth-programs/high-school-internship-program",
+      "n": "27"
+    },
+    {
+      "provider": "New York City",
+      "title": "The Met Summer High School Internship",
+      "pay": "$1,100 for 40 hours in 2026",
+      "deadline": "2027 not posted. 2026 closed March 13.",
+      "who": "Grades 10 and 11 in the New York City area. Email them to check that your address counts.",
+      "odds": "",
+      "url": "https://www.metmuseum.org/en/opportunities/internships/summer-internships-for-high-school-students",
+      "n": "28"
+    },
+    {
       "provider": "Los Angeles",
       "title": "Teen Gallery Guides at the Getty",
-      "pay": "A stipend for finishing the program. Amount not listed.",
-      "deadline": "Usually opens early February. No 2027 date posted.",
+      "pay": "Stipend, amount not listed",
+      "deadline": "Usually opens in early February",
       "who": "Sophomores and juniors at LA County high schools, 16 by the start, living within 25 miles of the Getty Center.",
-      "odds": "No numbers.",
-      "oddsNote": "",
-      "url": "https://www.getty.edu/education/teen-programs/teen-gallery-guides/"
+      "odds": "",
+      "url": "https://www.getty.edu/education/teen-programs/teen-gallery-guides/",
+      "n": "29"
     },
     {
-      "n": "30",
       "provider": "Multiple cities",
       "title": "DPR Construction Build Up High School Internship",
-      "pay": "Paid hourly with transportation stipends. Rate not listed.",
-      "deadline": "2027 details due early 2027.",
-      "who": "Rising juniors, rising seniors or May 2027 graduates who can commute to an active DPR jobsite. Family income below 80% of the area median.",
-      "odds": "No numbers.",
-      "oddsNote": "A good pick if you like building things more than labs.",
-      "url": "https://www.dpr.com/build-up-high-school-internship"
+      "pay": "Paid hourly, rate not listed",
+      "deadline": "2027 details due early 2027",
+      "who": "Rising juniors to 2027 graduates who live near a DPR jobsite. Family income below 80% of the area median.",
+      "odds": "",
+      "url": "https://www.dpr.com/build-up-high-school-internship",
+      "n": "30"
     },
     {
       "section": "Before you apply",
-      "n": "31",
       "title": "Get these ready this week",
-      "lead": "Most of these programs ask for the same few things.",
       "items": [
-        "Ask one teacher or coach for a recommendation now, before everyone else does.",
-        "Request an unofficial transcript from your school.",
-        "Make a one-page resume. School projects, clubs and part-time work all count.",
-        "If you are under 18, check whether you need a work permit. Some programs ask for one."
+        "Ask one teacher or coach for a recommendation.",
+        "Get an unofficial transcript from your school.",
+        "Make a one-page resume.",
+        "Under 18? Check if you need a work permit."
       ],
       "action": {
         "label": "Free application checklist",
-        "url": "https://joinskillbridge.com/resources/first-internship-application-kit.pdf",
-        "note": "Check your application before you send it."
-      }
-    },
-    {
-      "section": "Programs we cut, and why",
-      "n": "32",
-      "title": "These show up on a lot of lists",
-      "lead": "We checked these in November. Here is why they are not above.",
-      "items": [
-        "Lockheed Martin: its high school internship page listed no pay when we checked in November. If you live near a site, ask first.",
-        "Bank of America Student Leaders: the 2027 program requires being a rising college sophomore.",
-        "Jackson Laboratory Summer Student Program: it no longer accepts high school seniors.",
-        "Stanford SIMR: pay is limited and needs-based, and students from outside the Bay Area must show they have housing.",
-        "Boeing: it says it does not offer internships for high school students.",
-        "Google, Apple, Goldman Sachs, Citi and Wells Fargo: we found no public US internship for high schoolers."
-      ]
+        "url": "https://joinskillbridge.com/resources/first-internship-application-kit.pdf"
+      },
+      "n": "31"
     }
   ],
   "verified": "2026-12-30",
-  "verifyNote": "Programs change their rules and dates, so open the official page before you apply. The odds labels are our own judgment from the newest public numbers we could find."
+  "verifyNote": "Rules and dates change, so open the official page before you apply. We found no public US internships for high schoolers at Google, Apple or Goldman Sachs, and Boeing says it doesn't offer them.",
+  "simple": true
 }
