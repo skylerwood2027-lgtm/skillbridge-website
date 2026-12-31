@@ -180,7 +180,23 @@ const published = catalog.resources.filter((r) => r.status === 'published');
     </div>
   </section>
 
-  {/* 8. The Brief and 9. the footer come from BaseLayout. */}
+  <!-- 8. CLUB COACHING. Google indexes this page and not /club-coaching, so no
+       photos with members in them here. -->
+  <section class="clubs">
+    <div class="container clubs__row">
+      <img class="clubs__photo" src="/club/openhouse.webp" alt="Skyler speaking at our school's open house" width="1270" height="1630" loading="lazy" decoding="async" />
+      <div class="clubs__copy">
+        <h2 class="display clubs__title">Want help with your <i class="serif">club</i>?</h2>
+        <p class="clubs__line">
+          We built a club with over 210 members at our school. Now we coach students who want to
+          start or grow their own. The first call is free.
+        </p>
+        <a class="sb-btn sb-btn--primary clubs__go" href="/club-coaching">See club coaching</a>
+      </div>
+    </div>
+  </section>
+
+  {/* 9. The Brief and 10. the footer come from BaseLayout. */}
 </BaseLayout>
 
 <style>
@@ -547,4 +563,42 @@ const published = catalog.resources.filter((r) => r.status === 'published');
     text-underline-offset: 0.2em;
   }
   .library__link:hover { text-decoration-thickness: 3px; }
+
+  /* ---------------- 8. CLUB COACHING ---------------- */
+  .clubs {
+    background: var(--paper-deep);
+    padding-block: clamp(2.75rem, 2rem + 3vw, 4.5rem);
+  }
+  .clubs__row {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .clubs__photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 50% 12%;
+    border-radius: 10px;
+  }
+  .clubs__copy {
+    display: grid;
+    gap: 1.1rem;
+  }
+  .clubs__title { font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.5rem); }
+  .clubs__line { max-width: 32rem; }
+  .clubs__go { justify-self: start; }
+  @media (max-width: 30rem) {
+    .clubs__go {
+      justify-self: stretch;
+      margin-top: 0.4rem;
+    }
+  }
+  @media (min-width: 48rem) {
+    .clubs__row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 5rem);
+    }
+  }
 </style>
