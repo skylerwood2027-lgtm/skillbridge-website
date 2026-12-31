@@ -14,6 +14,8 @@ interface Props {
   title: string;
   description?: string;
   ogType?: string;
+  /** The picture shown when the link is shared, 1200x630. */
+  image?: string;
   /** Every page ends on the Brief band. Opt out only if a page supplies its own
       closing action (the /get pages do). */
   newsletter?: boolean;
@@ -27,13 +29,14 @@ const {
   title,
   description = siteConfig.description,
   ogType = 'website',
+  image = '/og.png',
   newsletter = false, // The Brief is paused until we run it (Skyler, 2026-12-14). Set true to bring the band back.
   header = 'full',
   footer = true,
   noindex = false,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? siteConfig.siteUrl).href;
-const ogImage = new URL('/og.png', Astro.site ?? siteConfig.siteUrl).href;
+const ogImage = new URL(image, Astro.site ?? siteConfig.siteUrl).href;
 ---
 
 <!doctype html>

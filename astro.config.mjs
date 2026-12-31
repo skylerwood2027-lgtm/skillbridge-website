@@ -17,6 +17,6 @@ export default defineConfig({
     '/resources/everything-we-use': '/resources/skillbridge-starter-toolkit',
   },
 
-  // The /get pages are DM landing pages (noindex), so they stay out of the sitemap.
-  integrations: [sitemap({ filter: (page) => !page.includes('/get/') })],
+  // The /get pages and /club-coaching are only opened from a link we send (noindex), so they stay out of the sitemap.
+  integrations: [sitemap({ filter: (page) => !page.includes('/get/') && !page.includes('/club-coaching') })],
 });

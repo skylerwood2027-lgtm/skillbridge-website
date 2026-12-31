@@ -137,6 +137,18 @@ async function main() {
     changes.push(`new: ${entry.title} (${entry.views})`);
   }
 
+  // Followers, rounded down to the thousand. Keep the last count if this one call fails.
+  let followers = data.totals.followers;
+  if (fixtureArg === -1) {
+    try {
+      const { followers_count: count } = await graph(`${process.env.IG_USER_ID}?fields=followers_count`, process.env.IG_TOKEN);
+      if (count >= 1000) followers = `${(Math.floor(count / 1000) * 1000).toLocaleString('en-US')}+`;
+    } catch (err) {
+      console.error(`followers not updated: ${err.message ?? err}`);
+    }
+  }
+  if (followers !== data.totals.followers) changes.push(`followers: ${data.totals.followers} → ${followers}`);
+
   const totalLabel = `${formatViews(total)}+`;
   if (totalLabel !== data.totals.reelViews) changes.push(`total: ${data.totals.reelViews} → ${totalLabel}`);
   if (!changes.length) {
@@ -145,6 +157,7 @@ async function main() {
   }
   data.totals = {
     reelViews: totalLabel,
+    followers,
     asOf: today,
     note: `Sum of views across all ${live.length} Reels from the Instagram API on ${today} was ${total.toLocaleString('en-US')}; shown rounded down.`,
   };

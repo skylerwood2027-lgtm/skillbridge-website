@@ -1,0 +1,705 @@
+---
+// Unlisted. We send this link to a club leader (and their parent). Not in the
+// nav, footer, sitemap or search. Everything else on the site stays free.
+//
+// One idea runs through the page: a dot is a person.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Logo from '../components/Logo.astro';
+import ReelCard from '../components/ReelCard.astro';
+import siteConfig from '../config.json';
+import reelData from '../data/reels.json';
+
+// Paste a Google Calendar booking page link into config.json as "clubBookingUrl"
+// and the calendar replaces the short form in the last section.
+const bookingUrl = siteConfig.clubBookingUrl;
+const bookingEmbed = bookingUrl && `${bookingUrl.split('?')[0]}?gv=true`;
+const email = 'support@joinskillbridge.com';
+
+const FIRST = 20;
+const MEMBERS = 210;
+
+const reels = ['certs-healthcare', 'resume', 'reel-dgwdv9jtwt', 'linkedin-noob-pro', 'reel-dgvs3k3pple', 'reel-dher6ewn1sb']
+  .map((id) => reelData.reels.find((r) => r.id === id)!)
+  .filter(Boolean);
+
+// Everything we can help with. Each line is something our own club did.
+const blueprint = [
+  { name: 'Getting it approved', what: 'How to pitch the club to your school, find a teacher to sponsor it, and ask for a room and a budget.' },
+  { name: 'Your officer team', what: 'Which officers you need, how to interview them, and what each one does every week.' },
+  { name: 'Getting members', what: 'Flyers, announcements, LinkedIn posts and a table at your open house.' },
+  { name: 'Meetings', what: 'A 20-minute talk, then something to do. We plan the first few with you.' },
+  { name: 'Guest speakers', what: 'How to find alumni on LinkedIn, what to write to them, and what to send them before they come.' },
+  { name: 'Keeping members', what: 'Surveys, points, prizes and awards at the end of the year.' },
+  { name: 'Raising money', what: 'A two-week fundraiser your members can run, with a script for what to say.' },
+  { name: 'Handing it off', what: 'How to train the next officers so the club is still there after you graduate.' },
+];
+
+const speakers = [
+  { who: 'A recruiter at', where: 'Zoox' },
+  { who: 'A senior sales manager at', where: 'Verkada' },
+  { who: 'A principal technical consultant at', where: 'LinkedIn' },
+];
+
+const steps = [
+  { name: 'Free call', time: '25 min', what: "Tell us about your club, or the one you want to start. You'll leave with one thing to try next, even if you don't sign up." },
+  { name: 'Kickoff', time: '45 min', what: 'One of us becomes your coach. You go through the blueprint together and choose what to do first.' },
+  { name: 'Every week', time: '30 min', what: 'You go over what got done, work out what went wrong and plan the next week. You can text your coach between calls.' },
+];
+
+const plan = [
+  { job: 'Ask five people why they stopped coming', who: 'President', by: 'Mon' },
+  { job: 'Plan a 20-minute talk and an activity', who: 'Vice president', by: 'Wed' },
+  { job: 'Edit our flyer for your club and put it up', who: 'Marketing officer', by: 'Thu' },
+  { job: 'Write down who came to the meeting', who: 'Secretary', by: 'Fri' },
+];
+
+const questions = [
+  {
+    q: 'What does it cost?',
+    a: "The first call is free. If we think we can help, we'll tell you the monthly price on that call. If you sign up, you pay one month at a time and can stop anytime.",
+  },
+  {
+    q: 'Do you run the club for us?',
+    a: 'No. You and your officers run it. We help you build the team, plan the meetings and use the flyers and templates we made for our club.',
+  },
+  {
+    q: 'How much work is it each week?',
+    a: 'One 30-minute call, plus the jobs you and your coach pick for that week. Your officers split those jobs, so it isn\'t all on you.',
+  },
+  {
+    q: "What if I don't have a club yet?",
+    a: "That's fine. We'll start with how to pitch it to your school and find your first officers.",
+  },
+];
+
+const needs = ['Starting a club', 'Getting people to come', 'Getting officers to do their jobs', 'Finding speakers', 'Raising money', 'Something else'];
+const times = ['After school', 'Evenings', 'Weekends'];
+---
+
+<BaseLayout
+  title="Coaching for high school clubs — SkillBridge"
+  description="One-on-one coaching from two students who built a 210-member club at their school. The first call is free."
+  image="/club/share.jpg"
+  header="minimal"
+  footer={false}
+  newsletter={false}
+  noindex
+>
+  <div class="coach">
+    <section class="hero">
+      <div class="container hero__inner">
+        <Logo variant="white" />
+        <h1 class="hero__title">Start a club, or grow the one you have.</h1>
+        <div class="hero__side">
+          <p class="hero__lede">
+            We're Skyler and David, two high school students who built the biggest club at our school. One of us will coach
+            you one on one while you build yours.
+          </p>
+          <div class="hero__act">
+            <a class="sb-btn sb-btn--ondark sb-btn--tall" href="#book" data-book>Book a free call</a>
+            <p>25 minutes, on video. You'll leave with one thing to try, even if you don't sign up.</p>
+          </div>
+        </div>
+      </div>
+      <picture>
+        <source media="(max-width: 47.99rem)" srcset="/club/stage-phone.webp" width="1200" height="702" />
+        <img
+          class="hero__photo"
+          src="/club/stage-2400.webp"
+          srcset="/club/stage-1400.webp 1400w, /club/stage-2400.webp 2400w"
+          sizes="100vw"
+          width="2400"
+          height="1008"
+          alt="Skyler and David speaking to a full room at one of our club's meetings"
+          fetchpriority="high"
+        />
+      </picture>
+    </section>
+
+    <section class="grew">
+      <div class="container">
+        <h2 class="grew__title">
+          <span>About {FIRST} people came to our first meeting.</span>
+          <span class="grew__now">Now we have more than {MEMBERS} members.</span>
+        </h2>
+        <div
+          class="grew__dots"
+          role="img"
+          aria-label={`${MEMBERS} dots, one per member. The first ${FIRST} are white, for the people at our first meeting.`}
+          data-dots
+        >
+          {Array.from({ length: MEMBERS }, (_, i) => <i class:list={[{ first: i < FIRST }]} style={`--i:${Math.max(0, i - FIRST)}`} />)}
+        </div>
+        <p class="grew__key">Every dot is a person.</p>
+      </div>
+    </section>
+
+    <section class="plan">
+      <div class="container">
+        <h2 class="display">Here's the blueprint. We'll help you build all of it.</h2>
+        <p class="plan__intro">You and your officers run the club. We help you pick officers, give them clear jobs and change the plan when people stop showing up.</p>
+        <ul class="plan__rooms">
+          {blueprint.map((b) => (
+            <li>
+              <h3>{b.name}</h3>
+              <p>{b.what}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="container how">
+      <div class="how__steps">
+        <h2 class="display">How it works</h2>
+        <ol class="steps">
+          {steps.map((s) => (
+            <li>
+              <h3>{s.name}</h3>
+              <span class="steps__time">{s.time}</span>
+              <p>{s.what}</p>
+            </li>
+          ))}
+        </ol>
+        <p class="how__month">
+          <b>By the end of the first month,</b> you'll have your next two meetings planned, a job for every officer, and our
+          flyers and announcements edited for your club. If you're starting from zero, you'll have a pitch for your school
+          and a plan for finding your first officers.
+        </p>
+        <p class="how__back">
+          <b>If it isn't helping,</b> tell us within two weeks of the kickoff and we'll give your first month back.
+        </p>
+        <a class="sb-btn sb-btn--primary sb-btn--tall how__btn" href="#book">Book a free call</a>
+      </div>
+      <div class="how__show">
+        <img
+          class="how__photo"
+          src="/club/coach.webp"
+          width="1200"
+          height="1408"
+          alt="Skyler helping a member with his resume at a meeting"
+          loading="lazy"
+        />
+        <figure class="sheet">
+          <figcaption>
+            <b>What your officers could do this week</b>
+            <span>Example, for a club where people stopped coming</span>
+          </figcaption>
+          <table>
+            <thead>
+              <tr><th scope="col">Job</th><th scope="col">Who</th><th scope="col">By</th></tr>
+            </thead>
+            <tbody>
+              {plan.map((p) => (
+                <tr>
+                  <td>{p.job}</td>
+                  <td>{p.who}</td>
+                  <td>{p.by}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </figure>
+      </div>
+    </section>
+
+    <section class="officers">
+      <div class="officers__text">
+        <h2 class="display">The officers we trained run our club now.</h2>
+        <p>
+          At first, Skyler made the slides, the flyers and the announcements alone. The officers had titles but
+          weren't doing anything.
+        </p>
+        <p>
+          So we gave each officer a job with a due date and a short form to fill out every week. Now they plan and run
+          the club almost without us.
+        </p>
+      </div>
+      <img
+        class="officers__photo"
+        src="/club/officer.webp"
+        width="1400"
+        height="1643"
+        alt="One of our officers helping members with their resumes"
+        loading="lazy"
+      />
+    </section>
+
+    <section class="stage">
+      <img
+        class="stage__photo"
+        src="/club/openhouse.webp"
+        width="1270"
+        height="1630"
+        alt="Skyler speaking at a podium on stage, in front of families at our school's open house"
+        loading="lazy"
+      />
+      <div class="stage__text">
+        <h2 class="display">Our school asked Skyler to speak at open house.</h2>
+        <p>
+          About 1,000 families came. The other speakers were our school's president, the principal, the student body
+          president and the head of enrollment. It was the first year two students got to speak.
+        </p>
+        <p>
+          Skyler talked about how running the club taught him to lead. While he was on stage, our officers ran the club's
+          table.
+        </p>
+        <a class="stage__watch" href="https://www.youtube.com/watch?v=AZzjtPtX3Y0&t=1279s" target="_blank" rel="noopener noreferrer">Watch the speech (4 minutes)</a>
+      </div>
+    </section>
+
+    <section class="container members">
+      <h2 class="display">At least 20 members got jobs or internships using our resources.</h2>
+      <img
+        class="members__photo"
+        src="/club/members-2200.webp"
+        srcset="/club/members-1200.webp 1200w, /club/members-2200.webp 2200w"
+        sizes="(min-width: 78rem) 1200px, 100vw"
+        width="2200"
+        height="1386"
+        alt="Members working on their resumes together at a meeting"
+        loading="lazy"
+      />
+      <div class="members__facts">
+        <div>
+          <h3>What members do at meetings</h3>
+          <p>
+            They rewrite each other's resumes, set up LinkedIn, practice interviews and get professional headshots.
+          </p>
+        </div>
+        <div>
+          <h3>Pitching to a sales manager</h3>
+          <p>
+            Teams had 20 minutes to come up with a sales pitch. A senior sales manager who went to our school gave them
+            feedback and picked the winner.
+          </p>
+        </div>
+        <div>
+          <h3>$800+ raised for our school</h3>
+          <p>
+            Members called alumni from a spreadsheet and sold them coffee. Some of the people they called graduated more
+            than 40 years ago.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alumni">
+      <div class="container">
+        <h2 class="display">Alumni come back to teach our members for free.</h2>
+        <ul class="alumni__list">
+          {speakers.map((s) => (
+            <li>
+              <span>{s.who}</span>
+              <b>{s.where}</b>
+            </li>
+          ))}
+        </ul>
+        <div class="alumni__foot">
+          <p>
+            We found them on LinkedIn, at career day and through our school's alumni office. We'll show you how to find
+            alumni from your school and what to write to them.
+          </p>
+          <figure>
+            <blockquote>“I really like how we get to meet and get advice from alumni who work in these jobs. It's really cool.”</blockquote>
+            <figcaption>A member of our club</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="online">
+      <div class="container online__text">
+        <h2 class="display">We also run SkillBridge, with {reelData.totals.followers} followers and {reelData.totals.reelViews} views.</h2>
+        <p>
+          We started it to share our club's resources with students at other schools, and those are still free. We'll
+          help you decide what to post so people at your school hear about your club.
+        </p>
+      </div>
+      <ul class="online__reels" aria-label="Some of our videos">
+        {reels.map((r) => (
+          <li>
+            <a href={r.url} target="_blank" rel="noopener noreferrer" aria-label={`Watch "${r.title}" on Instagram`}>
+              <ReelCard reel={r} loading="lazy" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="container ask">
+      <h2 class="display">Questions</h2>
+      <dl class="ask__list">
+        {questions.map((item) => (
+          <div>
+            <dt>{item.q}</dt>
+            <dd>{item.a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="book" id="book">
+      <div class:list={['container', 'book__inner', { 'book__inner--cal': bookingEmbed }]}>
+        <div class="book__text">
+          <h2 class="display">Book your free call</h2>
+          <p>
+            {bookingEmbed
+              ? 'Pick a time with Skyler. We\'ll send you a link to the video call.'
+              : "Tell us about your club and when you can talk. We'll write back with a time."}
+          </p>
+        </div>
+        {
+          bookingEmbed ? (
+            <div>
+              <iframe class="book__cal" src={bookingEmbed} title="Pick a time for your free call" loading="lazy" />
+              <p class="book__alt">
+                Calendar not loading, or no time works? <a href={bookingUrl} target="_blank" rel="noopener noreferrer">Open it in a new tab</a>,
+                {' '}<a href="https://ig.me/m/realskillbridge" target="_blank" rel="noopener noreferrer">message us on Instagram</a> or
+                {' '}<a href={`mailto:${email}?subject=${encodeURIComponent('Free call about my club')}`}>email us</a>.
+              </p>
+            </div>
+          ) : (
+            <form class="form" data-form data-email={email}>
+              <fieldset>
+                <legend>What do you want help with?</legend>
+                <div class="form__opts form__opts--2">
+                  {needs.map((p) => (
+                    <label><input type="checkbox" name="need" value={p} /> <span>{p}</span></label>
+                  ))}
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>When can you talk?</legend>
+                <div class="form__opts form__opts--3">
+                  {times.map((t) => (
+                    <label><input type="checkbox" name="time" value={t} /> <span>{t}</span></label>
+                  ))}
+                </div>
+              </fieldset>
+              <label class="form__club">
+                <span>Your club and school</span>
+                <input type="text" name="club" autocomplete="off" maxlength="120" />
+              </label>
+              <div class="form__send">
+                <button class="sb-btn sb-btn--primary sb-btn--tall" type="submit">Send on Instagram</button>
+                <a class="sb-btn sb-btn--tall form__mail" href={`mailto:${email}?subject=${encodeURIComponent('Free call about my club')}`} data-mail>Send by email</a>
+              </div>
+              <p class="form__hint">For Instagram, we copy your answers and open our chat. Paste them there and send.</p>
+              <p class="form__status" role="status" data-status></p>
+            </form>
+          )
+        }
+        <p class="book__note">Skyler and David run SkillBridge. Our school doesn't run or sponsor it.</p>
+      </div>
+    </section>
+
+    <div class="bar" data-bar hidden>
+      <a class="sb-btn sb-btn--primary" href="#book">Book a free call</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  // The dots: 20 are lit, then the other 190 fill in once, when they're on screen.
+  // Everything is lit by default, so no script or less motion just shows the end.
+  const dots = document.querySelector<HTMLElement>('[data-dots]');
+  if (dots && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    dots.classList.add('wait');
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (!e.isIntersecting) return;
+        dots.classList.remove('wait');
+        io.disconnect();
+      },
+      { threshold: 0.4 },
+    );
+    io.observe(dots);
+  }
+
+  // Phones: keep the booking button in reach once the first one scrolls away,
+  // and drop it when the booking section is on screen.
+  const bar = document.querySelector<HTMLElement>('[data-bar]');
+  const targets = [document.querySelector('[data-book]'), document.querySelector('#book')];
+  if (bar && targets.every(Boolean)) {
+    const seen = new Set<Element>();
+    const watch = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
+      bar.hidden = seen.size > 0;
+    });
+    targets.forEach((t) => watch.observe(t!));
+  }
+
+  // Nothing is stored or sent from here. The form writes the message, and the
+  // person sends it from their own Instagram or email.
+  const form = document.querySelector<HTMLFormElement>('[data-form]');
+  if (form) {
+    const mail = form.querySelector<HTMLAnchorElement>('[data-mail]')!;
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const message = () => {
+      const d = new FormData(form);
+      return [
+        'Hi! I want to book the free call about my club.',
+        `Club and school: ${d.get('club') || ''}`,
+        `What I want help with: ${d.getAll('need').join(', ')}`,
+        `When I can talk: ${d.getAll('time').join(', ')}`,
+      ].join('\n');
+    };
+    form.addEventListener('input', () => {
+      mail.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent('Free call about my club')}&body=${encodeURIComponent(message())}`;
+    });
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        // Start the copy, then open the chat in the same tap. Phones block a
+        // window that opens after a wait.
+        const copied = navigator.clipboard.writeText(message());
+        window.open('https://ig.me/m/realskillbridge', '_blank');
+        await copied;
+        status.textContent = "Copied. Paste it in our chat and send it. We'll reply with a time.";
+      } catch {
+        status.textContent = `Your browser blocked the copy. Send this to @realskillbridge: ${message()}`;
+      }
+    });
+  }
+</script>
+
+<style>
+  /* This page opens on the photo, so its wordmark sits on it. */
+  :global(body:has(.coach) .site-header) { display: none; }
+  .coach { overflow-x: clip; }
+  .coach .display { text-wrap: balance; }
+  .coach h3 { font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.7rem); line-height: 1.12; }
+  .coach ::selection { background: var(--blue); color: var(--ink); }
+  .coach .display + p { margin-top: 1.4rem; }
+  /* ---- hero: both of us in front of a full room ---- */
+  .hero { --focus-ring: var(--blue); background: var(--dark); color: var(--white); }
+  .hero__inner { padding-block: 0.6rem clamp(1.75rem, 1.2rem + 2vw, 3rem); }
+  .hero__title { margin-top: clamp(1.25rem, 0.6rem + 2.4vw, 2.75rem); color: var(--white); font-size: clamp(3rem, 13.4vw, 6rem); line-height: 0.94; letter-spacing: -0.04em; text-wrap: balance; }
+  .hero__side { margin-top: 1.4rem; display: grid; gap: 1.4rem; }
+  .hero__lede { max-width: 31rem; font-size: 1.14em; color: rgba(255, 255, 255, 0.92); text-wrap: pretty; }
+  .hero__act .sb-btn { width: 100%; }
+  .hero__act p { margin-top: 0.7rem; color: rgba(255, 255, 255, 0.82); }
+  .hero__photo { width: 100%; height: auto; }
+
+  /* ---- 20 to 210 ---- */
+  .grew { background: var(--dark); color: var(--white); padding-block: clamp(2.5rem, 1.5rem + 4vw, 5rem) var(--band); }
+  .grew__title { color: var(--white); font-size: clamp(2.1rem, 1.3rem + 3.6vw, 4.25rem); line-height: 1.02; letter-spacing: -0.03em; }
+  .grew__title span { display: block; text-wrap: balance; }
+  .grew__now { color: var(--blue); }
+  .grew__dots { margin-top: clamp(2rem, 1.5rem + 2.5vw, 3.5rem); display: grid; grid-template-columns: repeat(15, 1fr); gap: clamp(0.4rem, 0.9vw, 0.8rem); }
+  .grew__dots i { aspect-ratio: 1; border-radius: 50%; background: var(--blue); transition: background-color 420ms var(--ease) calc(var(--i) * 9ms), transform 420ms var(--ease) calc(var(--i) * 9ms); }
+  .grew__dots i.first { background: var(--white); }
+  .grew__dots.wait i:not(.first) { background: rgba(255, 255, 255, 0.12); transform: scale(0.45); transition: none; }
+  .grew__key { margin-top: 1.5rem; color: var(--white-74); }
+
+  /* ---- the blueprint: eight rooms, drawn like a floor plan ---- */
+  .plan {
+    --focus-ring: var(--blue);
+    --line-w: rgba(255, 255, 255, 0.72);
+    background-color: var(--navy);
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--white);
+    padding-block: var(--band);
+  }
+  .plan .display { color: var(--white); max-width: 15em; }
+  .plan__intro { max-width: 36rem; font-size: 1.1em; color: rgba(255, 255, 255, 0.9); }
+  .plan__rooms { margin-top: 2.25rem; display: grid; border: 2px solid var(--line-w); }
+  .plan__rooms li { position: relative; padding: 1.25rem 1.2rem 1.35rem; }
+  .plan__rooms li:not(:first-child) { border-top: 2px solid var(--line-w); }
+  .plan__rooms h3 { color: var(--white); }
+  .plan__rooms p { margin-top: 0.5rem; max-width: 30rem; font-size: 1.04em; color: rgba(255, 255, 255, 0.88); }
+
+  /* ---- officers ---- */
+  .officers { display: grid; }
+  .officers__photo { order: -1; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 45%; }
+  .officers__text { padding: 2.5rem var(--gutter) 0; display: grid; gap: 1.1rem; }
+  .officers__text p { max-width: 34rem; font-size: 1.08em; }
+  .officers .display + p { margin-top: 0.4rem; }
+
+  /* ---- open house: the photo's own dark becomes the section ---- */
+  .stage { margin-top: var(--band); background: #070a14; color: var(--white); display: grid; }
+  .stage__photo { width: 100%; height: auto; }
+  .stage__text { padding: 2.25rem var(--gutter) var(--band); display: grid; gap: 1.1rem; }
+  .stage .display { color: var(--white); }
+  .stage__text p { max-width: 34rem; font-size: 1.08em; color: rgba(255, 255, 255, 0.92); }
+  .stage .display + p { margin-top: 0.4rem; }
+  .stage__watch { --focus-ring: var(--blue); justify-self: start; display: inline-flex; align-items: center; min-height: 44px; font-size: 1.08em; font-weight: 700; color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* ---- members ---- */
+  .members { padding-block: var(--band); }
+  .members .display { max-width: 15em; }
+  .members__photo { margin-top: 2rem; width: 100%; height: auto; border-radius: 8px; }
+  .members__facts { margin-top: 2rem; display: grid; gap: 1.75rem; }
+  .members__facts p { margin-top: 0.55rem; max-width: 34rem; color: var(--ink-70); }
+
+  /* ---- alumni ---- */
+  .alumni { background: var(--dark); color: var(--white); padding-block: var(--band); }
+  .alumni .display { color: var(--white); max-width: 14em; }
+  .alumni__list { margin-top: 2.25rem; }
+  .alumni__list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 1.5rem; padding-block: 0.95rem; border-top: 1px solid var(--white-18); }
+  .alumni__list span { font-size: 1.08em; color: rgba(255, 255, 255, 0.86); }
+  .alumni__list b { font-family: var(--font-head); font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.25rem); line-height: 1; letter-spacing: -0.04em; color: var(--blue); }
+  .alumni__foot { margin-top: 1.5rem; display: grid; gap: 2rem; }
+  .alumni__foot p { max-width: 32rem; font-size: 1.08em; color: rgba(255, 255, 255, 0.92); }
+  .alumni figure { margin: 0; }
+  .alumni blockquote { margin: 0; font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: clamp(1.45rem, 1.25rem + 0.9vw, 1.95rem); line-height: 1.22; max-width: 22em; text-indent: -0.4em; padding-left: 0.4em; }
+  .alumni figcaption { margin-top: 0.6rem; padding-left: 0.7em; color: rgba(255, 255, 255, 0.78); }
+
+  /* ---- SkillBridge ---- */
+  .online { --focus-ring: var(--navy); background: var(--light); padding-block: var(--band); }
+  .online__text .display { max-width: 16em; }
+  .online__text p { max-width: 36rem; font-size: 1.06em; }
+  .online__reels {
+    margin-top: 2.25rem;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: clamp(10.5rem, 17vw, 14.5rem);
+    gap: 0.9rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2));
+    padding-block: 4px;
+    scrollbar-width: none;
+  }
+  .online__reels li { scroll-snap-align: center; }
+  .online__reels a { display: block; border-radius: 22px; }
+
+  /* ---- how it works + a sample plan ---- */
+  .how { padding-block: var(--band); display: grid; gap: 2.75rem; }
+  .steps { list-style: none; padding: 0; margin-top: 1.75rem; }
+  .steps li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0.3rem 1rem; padding-block: 1.1rem; border-top: 1px solid var(--ink-16); }
+  .how__month { padding-top: 1.1rem; border-top: 1px solid var(--ink-16); max-width: 34rem; }
+  .how__back { margin-top: 1rem; max-width: 34rem; }
+  .how__btn { margin-top: 1.6rem; width: 100%; }
+  .steps__time { font-family: var(--font-head); font-weight: 700; color: var(--navy); }
+  .steps p { grid-column: 1 / -1; max-width: 31rem; color: var(--ink-70); }
+  .how__photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 30% 30%; border-radius: 8px; }
+  .sheet { position: relative; margin: -3.5rem 0.75rem 0; background: #fff; border-radius: 4px; padding: clamp(1.25rem, 1rem + 1.4vw, 2.25rem); box-shadow: 0 2px 4px rgba(13, 27, 42, 0.06), 0 24px 48px -16px rgba(27, 58, 107, 0.26); }
+  .sheet figcaption b { display: block; font-family: var(--font-head); font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.75rem); letter-spacing: -0.02em; line-height: 1.1; }
+  .sheet figcaption span { display: block; margin-top: 0.35rem; color: var(--ink-70); }
+  .sheet table { width: 100%; margin-top: 1.25rem; border-collapse: collapse; text-align: left; }
+  .sheet th { font-weight: 700; padding: 0 0.75rem 0.5rem 0; border-bottom: 2px solid var(--navy); }
+  .sheet td { padding: 0.85rem 0.75rem 0.85rem 0; border-bottom: 1px solid var(--ink-16); vertical-align: top; }
+  .sheet tbody tr:last-child td { border-bottom: 0; padding-bottom: 0; }
+  .sheet td + td { color: var(--ink-70); }
+  .sheet tr > :last-child { padding-right: 0; }
+
+  /* ---- questions ---- */
+  .ask { padding-block: var(--band); }
+  .ask__list { margin-top: 1.75rem; }
+  .ask__list > div { padding-block: 1.25rem; border-top: 1px solid var(--ink-16); }
+  .ask dt { font-family: var(--font-head); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.015em; }
+  .ask dd { margin: 0.4rem 0 0; max-width: 38rem; color: var(--ink-70); }
+
+  /* ---- booking ---- */
+  .book { --focus-ring: var(--blue); background: var(--dark); color: var(--white); padding-block: var(--band); }
+  .book__inner { display: grid; gap: 2rem; }
+  .book__text .display { color: var(--white); }
+  .book__text p { margin-top: 1.1rem; max-width: 30rem; color: rgba(255, 255, 255, 0.86); font-size: 1.08em; }
+  .book__alt { margin-top: 1rem; color: rgba(255, 255, 255, 0.86); }
+  .book__alt a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+  .book__cal { display: block; width: 100%; height: 83rem; border: 0; border-radius: 8px; background: #fff; }
+  .form { --focus-ring: var(--navy); background: var(--paper); color: var(--ink); border-radius: 12px; padding: clamp(1.25rem, 1rem + 1.5vw, 2.25rem); display: grid; gap: 1.5rem; }
+  .form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+  .form legend, .form__club span { padding: 0; font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.015em; }
+  .form__opts { margin-top: 0.7rem; display: grid; gap: 0.5rem; }
+  .form__opts label { display: flex; align-items: center; gap: 0.6rem; min-height: 50px; padding: 0.5rem 0.85rem; border: 1.5px solid var(--ink-16); border-radius: 8px; background: #fff; cursor: pointer; line-height: 1.2; }
+  .form__opts label:hover { border-color: var(--navy); }
+  .form__opts label:has(:checked) { border-color: var(--navy); background: var(--light); }
+  .form__opts input { accent-color: var(--navy); width: 1.15rem; height: 1.15rem; flex: none; margin: 0; }
+  .form__hint { margin-top: -0.6rem; color: var(--ink-70); }
+  .book__note { color: rgba(255, 255, 255, 0.74); }
+  .form__club { display: grid; gap: 0.6rem; }
+  .form__club input { min-height: 50px; width: 100%; padding: 0.5rem 0.85rem; border: 1.5px solid var(--ink-16); border-radius: 8px; background: #fff; color: var(--ink); caret-color: var(--navy); font: inherit; }
+  .form__send { display: grid; gap: 0.6rem; }
+  .form__mail { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); }
+  .form__mail:hover { background: var(--light); }
+  .form__status { white-space: pre-line; }
+  .form__status:empty { display: none; }
+
+  .bar { position: fixed; inset: auto 0 0; z-index: 20; padding: 0.6rem var(--gutter) calc(0.6rem + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--ink-16); }
+  .bar[hidden] { display: none; }
+  .bar .sb-btn { width: 100%; }
+
+  @media (min-width: 40rem) {
+    .hero__act { display: flex; align-items: center; gap: 1.25rem; }
+    .hero__act .sb-btn, .how__btn { width: auto; }
+    .hero__act p { margin-top: 0; max-width: 19rem; }
+    .form__opts--2 { grid-template-columns: 1fr 1fr; }
+    .form__opts--3 { grid-template-columns: repeat(3, 1fr); }
+    .form__send { grid-template-columns: 1fr 1fr; }
+    .bar { display: none; }
+  }
+
+  @media (min-width: 48rem) {
+    .hero__title { font-size: clamp(4rem, 7.6vw, 6rem); }
+    .grew__dots { grid-template-columns: repeat(35, 1fr); }
+    .book__cal { height: 56rem; }
+    .plan__rooms { grid-template-columns: repeat(2, 1fr); }
+    .plan__rooms li:nth-child(2) { border-top: 0; }
+    .plan__rooms li:nth-child(even) { border-left: 2px solid var(--line-w); }
+    .members__facts { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  }
+
+  @media (min-width: 60rem) {
+    .hero__side { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 3rem; }
+
+    /* Twelve columns, uneven rooms, and a door drawn into each one. */
+    .plan__rooms { margin-top: 3rem; grid-template-columns: repeat(12, 1fr); }
+    .plan__rooms li { min-height: 12.5rem; padding: 1.6rem 1.7rem 2.6rem; border-left: 2px solid var(--line-w); }
+    .plan__rooms li:nth-child(-n + 3) { border-top: 0; }
+    .plan__rooms li:is(:nth-child(1), :nth-child(4), :nth-child(7)) { border-left: 0; }
+    .plan__rooms li:nth-child(1) { grid-column: span 5; }
+    .plan__rooms li:nth-child(2) { grid-column: span 4; }
+    .plan__rooms li:nth-child(3) { grid-column: span 3; }
+    .plan__rooms li:nth-child(4) { grid-column: span 3; }
+    .plan__rooms li:nth-child(5) { grid-column: span 5; }
+    .plan__rooms li:nth-child(6) { grid-column: span 4; }
+    .plan__rooms li:nth-child(7) { grid-column: span 5; }
+    .plan__rooms li:nth-child(8) { grid-column: span 7; }
+    .plan__rooms li::before {
+      content: '';
+      position: absolute;
+      right: 1.6rem;
+      bottom: -2px;
+      width: 38px;
+      height: 2px;
+      background: var(--navy);
+    }
+    .plan__rooms li::after {
+      content: '';
+      position: absolute;
+      right: 1.6rem;
+      bottom: 0;
+      width: 38px;
+      height: 38px;
+      border: solid rgba(255, 255, 255, 0.4);
+      border-width: 1px 1px 0 0;
+      border-top-right-radius: 100%;
+      box-shadow: -2px 0 0 -0.5px var(--line-w);
+    }
+
+    .officers { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .officers__photo { order: 0; aspect-ratio: auto; height: 100%; max-height: 46rem; }
+    .officers__text { align-content: center; padding: var(--band) clamp(3rem, 5vw, 5rem) var(--band) max(var(--gutter), calc((100vw - var(--container)) / 2)); }
+
+    .stage { margin-top: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .stage__photo { height: 100%; max-height: 54rem; object-fit: cover; object-position: 50% 30%; }
+    .stage__text { align-content: center; padding: var(--band) max(var(--gutter), calc((100vw - var(--container)) / 2)) var(--band) clamp(3rem, 5vw, 5rem); }
+
+    .members__facts { gap: 3.5rem; }
+    .alumni__foot { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); }
+
+    .how { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); align-items: center; }
+    .how__photo { aspect-ratio: 6 / 5; }
+    .sheet { margin: -6rem 0 0 -3rem; width: calc(100% + 1rem); }
+    .ask { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2.5rem; }
+    .ask__list { margin-top: 0; }
+    .book__inner:not(.book__inner--cal) .book__note { grid-column: 2; margin-top: -0.75rem; }
+    .book__inner:not(.book__inner--cal) { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: clamp(3rem, 6vw, 6rem); align-items: center; }
+  }
+</style>

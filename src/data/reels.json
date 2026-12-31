@@ -2,6 +2,7 @@
   "_readme": "Real @realskillbridge Reels. Views are read from the @realskillbridge Reels grid on Instagram on the date in viewsAsOf (rounded down); show a count only where views is not null. Thumbnails in /public/reels are 9:16 (540x960). The homepage shows these in order, and the first one is the hero card.",
   "totals": {
     "reelViews": "7.7M+",
+    "followers": "21,000+",
     "asOf": "2026-12-31",
     "note": "Sum of views across all 93 Reels from the Instagram API on 2026-12-31 was 7,780,018; shown rounded down."
   },
