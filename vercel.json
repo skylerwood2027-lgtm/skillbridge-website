@@ -5,6 +5,11 @@
       "source": "/thinkneuro",
       "destination": "https://www.thinkneuro.org/access-application-tn30977080",
       "permanent": false
+    },
+    {
+      "source": "/resources/skillbridge-high-school-resume-starter.docx",
+      "destination": "/resources/skillbridge-no-job-resume-template.docx",
+      "permanent": false
     }
   ]
 }

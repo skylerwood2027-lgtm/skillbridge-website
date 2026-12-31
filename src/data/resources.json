@@ -766,14 +766,14 @@
       "id": "high-school-resume-starter",
       "slug": "high-school-resume-starter",
       "status": "published",
-      "title": "High School Resume Template (No Experience Needed)",
-      "description": "A one-page Word template for your first resume. Replace the brackets, delete what you don't need, and save it as a PDF.",
+      "title": "Resume Template If You've Never Had a Job",
+      "description": "For your first resume, if you've never had an official job. Babysitting, clubs and helping at a family business all count. Page 1 is blank and page 2 is a finished example.",
       "outcome": "You have a resume you can fill in today.",
       "category": "resume",
       "format": "docx",
       "action": {
         "label": "Download resume template",
-        "url": "/resources/skillbridge-high-school-resume-starter.docx",
+        "url": "/resources/skillbridge-no-job-resume-template.docx",
         "download": true
       },
       "friction": [
@@ -782,7 +782,7 @@
       ],
       "source": {
         "kind": "generated-template",
-        "generator": "scripts/build-resume-template.py",
+        "generator": "scripts/build-no-job-resume-template.py",
         "note": "Opens in Word, Google Docs, or Pages. Written to the corrected editorial rules: city/state only, no street address, ZIP, age, photo, or generic objective."
       },
       "lastVerified": "2026-12-30",
@@ -790,7 +790,7 @@
       "featured": false,
       "latest": false,
       "group": "apply",
-      "bestFor": "You are writing your first resume",
+      "bestFor": "You've never had an official job",
       "searchTerms": [
         "resume template",
         "cv",

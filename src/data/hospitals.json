@@ -1,6 +1,6 @@
 {
-  "_note": "The page the healthcare Reel's DM opens (/hospitals). Every date and age was read on the hospital's own page on 2026-12-30. Check again before reposting.",
-  "checked": "December 30, 2026",
+  "_note": "The page the healthcare Reel's DM opens (/hospitals). Every date and age was read on the hospital's own page on 2026-12-30 (Memorial Hermann on 2026-12-31, no 2027 date posted yet). Check again before reposting.",
+  "checked": "December 30 and 31, 2026",
   "hospitals": [
     {
       "id": "cook",
@@ -17,6 +17,15 @@
       "when": "January 4 to 31",
       "who": "You have to be 15 or older.",
       "url": "https://towerhealth.org/locations/reading-hospital/volunteers/summer-junior-volunteer-program"
+    },
+    {
+      "id": "memorial-hermann",
+      "name": "Memorial Hermann Northeast",
+      "place": "Humble, Texas",
+      "when": "Opens in January, no exact date yet",
+      "note": "In 2026 it opened January 29 at 12:01 AM and filled up by 3:15 PM, so check their page every few days.",
+      "who": "You have to be 15 or older.",
+      "url": "https://volunteer.memorialhermann.org/custom/501/detailed_view?type=hospitals&id=542"
     },
     {
       "id": "nationwide",
