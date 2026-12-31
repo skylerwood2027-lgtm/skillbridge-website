@@ -17,6 +17,9 @@ export default defineConfig({
     '/resources/everything-we-use': '/resources/skillbridge-starter-toolkit',
   },
 
+  // Links marked data-astro-prefetch load on hover or touch, so the page is ready when it opens.
+  prefetch: true,
+
   // The /get pages and /club-coaching (members' photos) are noindex, so they stay out of the sitemap.
   integrations: [sitemap({ filter: (page) => !page.includes('/get/') && !page.includes('/club-coaching') })],
 });

@@ -28,7 +28,7 @@ const links = [
         <>
           <nav class="site-nav" id="site-menu" aria-label="Primary">
             {links.map((l) => (
-              <a class="site-nav__link" href={l.href} aria-current={isActive(l.href) ? 'page' : undefined}>
+              <a class="site-nav__link" href={l.href} data-astro-prefetch={l.href.includes('#') ? 'false' : true} aria-current={isActive(l.href) ? 'page' : undefined}>
                 {l.label}
               </a>
             ))}

@@ -275,3 +275,17 @@ html.js .reveal[data-delay='5'] { transition-delay: 0.35s; }
   }
   html.js .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* ---- page to page ----------------------------------------------------------
+   The browser fades one page into the next, and the menu holds still. No script:
+   a browser without it, or a visitor who asked for less motion, just gets the page. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .site-header:not(.site-header--minimal) { view-transition-name: site-header; }
+  /* The old page clears first, so its words never sit on top of the new ones. */
+  ::view-transition-old(root) { animation: page-out 110ms ease-out both; mix-blend-mode: normal; }
+  ::view-transition-new(root) { animation: page-in 300ms 80ms ease-out both; mix-blend-mode: normal; }
+  ::view-transition-old(site-header):only-child { animation: page-out 110ms ease-out both; }
+}
+@keyframes page-out { to { opacity: 0; } }
+@keyframes page-in { from { opacity: 0; } }
