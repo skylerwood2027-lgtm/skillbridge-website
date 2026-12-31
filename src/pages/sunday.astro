@@ -1,0 +1,53 @@
+---
+// The weekly resume prompt from the "1 resume line every Sunday" Reel. The DM for
+// SUNDAY opens this.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/sunday-prompt.json';
+---
+
+<HandoutPage
+  title="The Sunday resume prompt for ChatGPT — SkillBridge"
+  description="Paste this prompt once, tell ChatGPT what you did each week, and it writes one line for your resume."
+  jump={[{ id: 'prompt', label: 'Prompt' }, { id: 'setup', label: 'Setup' }, { id: 'remind', label: 'Reminder' }, { id: 'example', label: 'Example' }]}
+  follow={`Follow ${siteConfig.handle} for more ways to use AI for your career.`}
+  page="sunday"
+>
+  <Fragment slot="title">The <i class="serif">Sunday</i> resume prompt.</Fragment>
+  <Fragment slot="lede">
+    Paste it once. Then tell ChatGPT what you did each week, and by summer you have a list of lines to pick from.
+  </Fragment>
+
+  <section class="hsec" id="prompt">
+    <h2 class="hsec__name">The prompt</h2>
+    <p class="msg">{data.prompt}</p>
+    <CopyButton text={data.prompt} label="Copy the prompt" count="sunday:prompt" />
+  </section>
+
+  <section class="hsec" id="setup">
+    <h2 class="hsec__name">Setup</h2>
+    <ol class="steps">{data.steps.map((s) => <li>{s}</li>)}</ol>
+  </section>
+
+  <section class="hsec" id="remind">
+    <h2 class="hsec__name">If you'll forget</h2>
+    <p class="hsec__why">{data.remind}</p>
+    <p class="msg">{data.remindText}</p>
+    <CopyButton text={data.remindText} label="Copy the reminder" count="sunday:reminder" />
+  </section>
+
+  <section class="hsec" id="example">
+    <h2 class="hsec__name">What it looks like</h2>
+    <dl class="chat">{data.example.map(([who, said]) => <div><dt>{who}</dt><dd>{said}</dd></div>)}</dl>
+  </section>
+</HandoutPage>
+
+<style>
+  .msg { margin-top: 1.2rem; max-width: 40rem; padding: 1.15rem; background: var(--white); border: 1px solid var(--ink-16); border-radius: 6px; white-space: pre-line; }
+  .steps { display: grid; gap: 0.8rem; margin-top: 1.2rem; padding-left: 1.4rem; max-width: 36rem; }
+  .steps li::marker { font-family: var(--font-head); font-weight: 700; }
+  .chat { display: grid; gap: 1.1rem; margin-top: 1.2rem; max-width: 36rem; }
+  .chat dt { font-family: var(--font-head); font-weight: 700; }
+  .chat dd { margin: 0.2rem 0 0; }
+</style>

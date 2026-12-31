@@ -1,0 +1,74 @@
+---
+// Teen volunteer dates from the "Get healthcare experience" Reel. The DM for
+// HOSPITAL opens this. Listed in the order they close.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/hospitals.json';
+---
+
+<HandoutPage
+  title="Hospital volunteer dates for high school students, summer 2027 — SkillBridge"
+  description="When five hospitals take teen volunteer applications for summer 2027, how old you have to be, and what to do if yours isn't on the list."
+  jump={[{ id: 'dates', label: 'Dates' }, { id: 'other', label: 'My hospital isn’t here' }, { id: 'explorer', label: 'Explorer posts' }, { id: 'nurse', label: 'Ask a nurse' }]}
+  follow={`Follow ${siteConfig.handle} for the next career.`}
+  page="hospitals"
+>
+  <Fragment slot="title">Hospital volunteer dates for <i class="serif">summer 2027</i>.</Fragment>
+  <Fragment slot="lede">
+    These are in the order they close. We read each hospital's page on {data.checked}, so check it again before you apply.
+  </Fragment>
+
+  <section class="hsec" id="dates">
+    <h2 class="hsec__name">When to apply</h2>
+    <ul class="hosp">
+      {data.hospitals.map((h) => (
+        <li>
+          <h3 class="hosp__name">{h.name}</h3>
+          <p class="hosp__place">{h.place}</p>
+          <p class="hosp__when">{h.when}</p>
+          {h.note && <p>{h.note}</p>}
+          <p>{h.who}</p>
+          <a class="hosp__link" href={h.url} target="_blank" rel="noopener noreferrer" data-count={`hospitals:${h.id}`}>Open their page</a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="hsec" id="other">
+    <h2 class="hsec__name">If yours isn't here</h2>
+    <p class="hsec__why">
+      Search your hospital's name and “teen volunteer” or “junior volunteer”. If you can't find a date, call or email the volunteer office and ask:
+    </p>
+    <p class="msg">{data.office}</p>
+    <CopyButton text={data.office} label="Copy this message" count="hospitals:office" />
+  </section>
+
+  <section class="hsec" id="explorer">
+    <h2 class="hsec__name">Explorer posts</h2>
+    <p class="hsec__why">
+      Some hospitals, fire departments and EMS crews run an Explorer post, which is a club for people ages 14 to 20 who want to try the job. It can cost about $50 a year, and each post sets its own rules.
+    </p>
+    <a class="hosp__link" href="https://www.exploring.org/" target="_blank" rel="noopener noreferrer" data-count="hospitals:exploring">Look for one near you</a>
+  </section>
+
+  <section class="hsec" id="nurse">
+    <h2 class="hsec__name">Ask a nurse or a doctor</h2>
+    <p class="hsec__why">Start with someone your family already knows. Change anything that doesn't sound like you.</p>
+    <p class="msg">{data.nurse}</p>
+    <CopyButton text={data.nurse} label="Copy this message" count="hospitals:nurse" />
+    <h3 class="hosp__name hosp__ask">Questions to ask them</h3>
+    <ul class="asks">{data.questions.map((q) => <li>{q}</li>)}</ul>
+  </section>
+</HandoutPage>
+
+<style>
+  .hosp { list-style: none; display: grid; gap: 2rem; margin-top: 1.4rem; padding: 0; max-width: 36rem; }
+  .hosp__name { font-family: var(--font-head); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.015em; }
+  .hosp__place { color: var(--ink-70); }
+  .hosp__when { margin-top: 0.5rem; font-weight: 700; font-size: 1.12rem; }
+  .hosp__link { display: inline-block; margin-top: 0.6rem; padding-block: 0.35rem; font-weight: 600; text-underline-offset: 0.2em; }
+  .hosp__ask { margin-top: 1.8rem; }
+  .asks { list-style: disc; display: grid; gap: 0.6rem; margin-top: 0.8rem; padding-left: 1.2rem; max-width: 36rem; }
+  .msg { margin-top: 1.2rem; max-width: 40rem; padding: 1.15rem; background: var(--white); border: 1px solid var(--ink-16); border-radius: 6px; }
+</style>

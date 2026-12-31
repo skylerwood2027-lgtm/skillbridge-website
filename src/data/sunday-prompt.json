@@ -1,0 +1,30 @@
+{
+  "_note": "The page the ChatGPT Reel's DM opens (/sunday). The prompt is word for word the one shown at the end of the video.",
+  "prompt": "Every Sunday I'll tell you what I did that week: school, clubs, jobs, helping at home, anything.\n\nAsk me for the numbers, like how many people, how much, or how often. Ask what part I did myself.\n\nThen write one line for my resume. Start with what I did, use plain words, and don't make anything up. If I don't know a number, leave it out.\n\nWhen I say \"list\", show me every line so far with its date.",
+  "steps": [
+    "Open a new chat in ChatGPT and paste the prompt. A free account works.",
+    "Rename the chat “Resume lines” so you can find it again.",
+    "Every Sunday, go back to that same chat and say what you did. A messy voice message is fine.",
+    "Answer its questions, then read the line. If it says something you didn't do, tell it to take that out."
+  ],
+  "remind": "On the ChatGPT website, click Scheduled in the sidebar, make a new one, and paste this. Set it to every Sunday. A free account can have three of these.",
+  "remindText": "Every Sunday, ask me what I did this week so we can write one line for my resume.",
+  "example": [
+    [
+      "You",
+      "I helped set up the food drive and a bunch of people came."
+    ],
+    [
+      "ChatGPT",
+      "How many people came, and what part did you do?"
+    ],
+    [
+      "You",
+      "About 60. I set up the tables and sorted the cans."
+    ],
+    [
+      "ChatGPT",
+      "Set up a food drive that 60 people came to"
+    ]
+  ]
+}

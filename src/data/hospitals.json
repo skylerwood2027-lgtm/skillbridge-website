@@ -1,0 +1,54 @@
+{
+  "_note": "The page the healthcare Reel's DM opens (/hospitals). Every date and age was read on the hospital's own page on 2026-12-30. Check again before reposting.",
+  "checked": "December 30, 2026",
+  "hospitals": [
+    {
+      "id": "cook",
+      "name": "Cook Children's",
+      "place": "Fort Worth and Prosper, Texas",
+      "when": "January 1 to 10",
+      "who": "You have to be 15 to 18 by June 7.",
+      "url": "https://www.cookchildrens.org/giving/volunteers/junior-volunteers"
+    },
+    {
+      "id": "reading",
+      "name": "Reading Hospital",
+      "place": "Reading, Pennsylvania",
+      "when": "January 4 to 31",
+      "who": "You have to be 15 or older.",
+      "url": "https://towerhealth.org/locations/reading-hospital/volunteers/summer-junior-volunteer-program"
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide Children's",
+      "place": "Columbus, Ohio",
+      "when": "February 1 at 5 PM to February 2 at 5 PM",
+      "note": "That's 24 hours, so set an alarm.",
+      "who": "You have to be 15 by June 1.",
+      "url": "https://www.nationwidechildrens.org/giving/get-involved/volunteering/teen-volunteers"
+    },
+    {
+      "id": "atlanta",
+      "name": "Children's Healthcare of Atlanta",
+      "place": "Atlanta, Georgia",
+      "when": "February 1 at 10 AM to February 5 at 4 PM",
+      "who": "Ages 15 to 18.",
+      "url": "https://www.choa.org/donors-and-volunteers/volunteer/teen-volunteers"
+    },
+    {
+      "id": "chkd",
+      "name": "Children's Hospital of The King's Daughters",
+      "place": "Norfolk, Virginia",
+      "when": "Opens March 1",
+      "who": "The age rules are on their page.",
+      "url": "https://www.chkd.org/support-us/volunteer/junior-volunteers/"
+    }
+  ],
+  "office": "Hi, my name is [your name] and I'm a [grade] at [your school]. Do you take high school volunteers in the summer? If you do, when does the application open and how old do I have to be? Thank you!",
+  "nurse": "Hi [their name], it's [your name]. I'm thinking about going into healthcare, and I'd love to see what your day looks like. Could I follow you for a day sometime, or ask you a few questions for 10 minutes?",
+  "questions": [
+    "What part of your job did nobody warn you about?",
+    "What did you do in high school that helped?",
+    "If you were starting over, would you pick the same job?"
+  ]
+}

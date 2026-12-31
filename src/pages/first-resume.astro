@@ -1,0 +1,50 @@
+---
+// The template from the "10/10 Resume with no job" Reel. The DM for RESUME on
+// that Reel opens this. The picture is the resume shown in the video.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import Glyph from '../components/Glyph.astro';
+import siteConfig from '../config.json';
+
+const file = '/resources/skillbridge-no-job-resume-template.docx';
+const steps = [
+  'Put your city and state at the top. Skip your street address and photo.',
+  'Under Experience, list what you did for free too: babysitting, your club, helping at a family business.',
+  'For each one, write what you did, how many, and how often.',
+  'Add one project. If you don’t have one, start one this weekend.',
+  'For skills, only put what somebody could test you on.',
+  'Add one free certificate, then check that it all fits on one page.',
+];
+---
+
+<HandoutPage
+  title="Resume template for students with no job — SkillBridge"
+  description="A one-page Word resume template for high school students who have never had a job, with the filled-in example from our video."
+  jump={[{ id: 'template', label: 'Template' }, { id: 'steps', label: 'How to fill it in' }]}
+  follow={`Follow ${siteConfig.handle} for resume lines for every career.`}
+  page="first-resume"
+>
+  <Fragment slot="title">A resume for when you've <i class="serif">never had a job</i>.</Fragment>
+  <Fragment slot="lede">
+    Page 1 is the blank template and page 2 is the one from the video. It opens in Word, Google Docs or Pages.
+  </Fragment>
+
+  <section class="hsec" id="template">
+    <h2 class="hsec__name">The template</h2>
+    <a class="sb-btn sb-btn--primary sb-btn--tall dl" href={file} download><Glyph name="download" />Download the Word file</a>
+    <p class="hsec__why">Download not starting? Tap ··· at the top and choose Open in browser.</p>
+    <img class="pic" src="/handouts/first-resume.webp" alt="The example resume from the video: education, experience, one project, skills and one certificate on a single page." width="1028" height="1024" loading="lazy" />
+  </section>
+
+  <section class="hsec" id="steps">
+    <h2 class="hsec__name">How to fill it in</h2>
+    <ol class="steps">{steps.map((s) => <li>{s}</li>)}</ol>
+    <p class="hsec__note">Need a certificate? <a href="/certs" data-count="first-resume:certs">Here are free ones</a>.</p>
+  </section>
+</HandoutPage>
+
+<style>
+  .dl { margin-top: 1.3rem; }
+  .pic { display: block; width: 100%; max-width: 34rem; height: auto; margin-top: 1.5rem; border: 1px solid var(--ink-16); border-radius: 6px; }
+  .steps { display: grid; gap: 0.8rem; margin-top: 1.2rem; padding-left: 1.4rem; max-width: 36rem; }
+  .steps li::marker { font-family: var(--font-head); font-weight: 700; }
+</style>
