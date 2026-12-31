@@ -1,0 +1,45 @@
+---
+// The messages from the "8 of 10 interns" Reel. The DM for INTERN opens this.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/intern-messages.json';
+---
+
+<HandoutPage
+  title="Internship messages to copy — SkillBridge"
+  description="Five short messages to send at your first internship: answering your boss, offering an idea, and working with another intern."
+  jump={data.tips.map((t) => ({ id: t.id, label: t.jump }))}
+  follow={`Follow ${siteConfig.handle} for part two: what to say when you call a business.`}
+  page="intern"
+>
+  <Fragment slot="title">Internship <i class="serif">messages</i> to copy.</Fragment>
+  <Fragment slot="lede">
+    My internship let 8 of 10 interns go, and I stayed. Here are messages for all three tips in the video. They work in a club too, just send them to your president or advisor.
+  </Fragment>
+
+  {data.tips.map((t) => (
+    <section class="hsec" id={t.id}>
+      <h2 class="hsec__name">{t.name}</h2>
+      <p class="hsec__why">{t.why}</p>
+      {t.messages.map((m) => (
+        <div class="one">
+          <p class="msg">{m.text}</p>
+          <CopyButton text={m.text} label="Copy this" count={`intern:${m.count}`} />
+        </div>
+      ))}
+    </section>
+  ))}
+
+  <section class="hsec" id="guide">
+    <h2 class="hsec__name">Starting soon?</h2>
+    <p class="hsec__why">Our 3-page guide has what to say when you're stuck and how to ask for a reference before you leave.</p>
+    <a class="sb-btn sb-btn--secondary guide" href="/resources/first-internship-on-the-job-guide.pdf">Open the guide</a>
+  </section>
+</HandoutPage>
+
+<style>
+  .one + .one { margin-top: 2rem; }
+  .msg { margin-top: 1.2rem; max-width: 40rem; padding: 1.15rem; background: var(--white); border: 1px solid var(--ink-16); border-radius: 6px; }
+  .guide { margin-top: 1.3rem; }
+</style>
