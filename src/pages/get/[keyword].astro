@@ -24,12 +24,16 @@ const { resource } = Astro.props as { resource: Resource };
 const keyword = resource.cta!.keyword;
 const shortName = shortNames[keyword] ?? resource.title;
 
+// A Google Docs version of the same file goes first: on a phone it's easier to
+// keep and edit than a downloaded Word file.
+const googleDoc = (resource as { googleDocUrl?: string }).googleDocUrl;
+
 // Facts line: the format's label from resources.json, and the page count we
 // measured from the real file.
 const formats = catalog.formats as Record<string, { label: string; action: string }>;
 const stats = statsData as Record<string, { pages?: number }>;
 const pages = stats[resource.id]?.pages;
-const facts = [formats[resource.format]?.label, pages && `${pages} ${pages === 1 ? 'page' : 'pages'}`].filter(Boolean);
+const facts = [googleDoc ? 'Google Doc or Word file' : formats[resource.format]?.label, pages && `${pages} ${pages === 1 ? 'page' : 'pages'}`].filter(Boolean);
 const label = (r: Resource) => downloadLabel(r.format, formats[r.format]?.action);
 
 // Only these two have a picture of the document.
@@ -62,7 +66,15 @@ const next = others.find((r) => r.category === resource.category) ?? others.find
         <p class="get__name">{resource.title}</p>
         <p class="get__facts">{facts.join(' · ')}</p>
 
-        <a class="sb-btn sb-btn--primary sb-btn--tall get__download" href={resource.action.url} download>
+        {
+          googleDoc && (
+            <a class="sb-btn sb-btn--primary sb-btn--tall get__download" href={googleDoc} data-count={`files:${resource.id}-google-doc`}>
+              <Glyph name="external" />
+              Make a copy in Google Docs
+            </a>
+          )
+        }
+        <a class={`sb-btn sb-btn--tall get__download ${googleDoc ? 'sb-btn--secondary' : 'sb-btn--primary'}`} href={resource.action.url} download>
           <Glyph name="download" />
           {label(resource)}
         </a>
@@ -73,7 +85,7 @@ const next = others.find((r) => r.category === resource.category) ?? others.find
             </p>
           )
         }
-        <p class="get__help">Download not starting? Tap ··· at the top and choose Open in browser.</p>
+        <p class="get__help">{googleDoc ? 'Google Docs will ask you to sign in. Not opening?' : 'Download not starting?'} Tap ··· at the top and choose Open in browser.</p>
       </div>
 
       {
@@ -160,6 +172,7 @@ const next = others.find((r) => r.category === resource.category) ?? others.find
     margin-top: 1.25rem;
     font-size: 1.125rem;
   }
+  .get__download + .get__download { margin-top: 0.75rem; }
   .get__alt { margin-top: 0.2rem; }
   /* No PDF link between them: the help line needs its own air under the button. */
   .get__download + .get__help { margin-top: 0.9rem; }
@@ -232,6 +245,7 @@ const next = others.find((r) => r.category === resource.category) ?? others.find
     .get__download,
     .get__follow { width: auto; }
     .get__download { min-width: 20rem; }
+    .get__download:has(+ .get__download) { margin-right: 0.5rem; }
   }
   @media (min-width: 60rem) {
     .get__top {

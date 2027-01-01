@@ -5,6 +5,7 @@ import HandoutPage from '../layouts/HandoutPage.astro';
 import Glyph from '../components/Glyph.astro';
 import siteConfig from '../config.json';
 
+const googleDoc = 'https://docs.google.com/document/d/1FECrcRhPzSJ5wSetoLPg4MhpKvyTs_G8TJL-9QZadB0/copy';
 const file = '/resources/skillbridge-no-job-resume-template.docx';
 const steps = [
   'Put your city and state at the top. Skip your street address and photo.',
@@ -18,7 +19,7 @@ const steps = [
 
 <HandoutPage
   title="Resume template for students with no job — SkillBridge"
-  description="A one-page Word resume template for high school students who have never had a job, with the filled-in example from our video."
+  description="A one-page resume template for Google Docs or Word, for high school students who have never had a job, with the filled-in example from our video."
   jump={[{ id: 'template', label: 'Template' }, { id: 'steps', label: 'How to fill it in' }]}
   follow={`Follow ${siteConfig.handle} for resume lines for every career.`}
   page="first-resume"
@@ -30,9 +31,12 @@ const steps = [
 
   <section class="hsec" id="template">
     <h2 class="hsec__name">The template</h2>
-    <a class="sb-btn sb-btn--primary sb-btn--tall dl" href={file} download><Glyph name="download" />Download the Word file</a>
-    <p class="hsec__why">Page 1 is blank and page 2 is the one from the video. It opens in Word, Google Docs or Pages.</p>
-    <p class="hsec__why">Download not starting? Tap ··· at the top and choose Open in browser.</p>
+    <div class="dl">
+      <a class="sb-btn sb-btn--primary sb-btn--tall" href={googleDoc} data-count="first-resume:google-doc"><Glyph name="external" />Make a copy in Google Docs</a>
+      <a class="sb-btn sb-btn--secondary" href={file} download><Glyph name="download" />Download the Word file</a>
+    </div>
+    <p class="hsec__why">Page 1 is blank and page 2 is the one from the video. Google Docs will ask you to sign in, then the copy is yours to edit.</p>
+    <p class="hsec__why">Not opening? Tap ··· at the top and choose Open in browser. If a school account won't let you copy it, use your own or get the Word file.</p>
     <img class="pic" src="/handouts/first-resume.webp" alt="The example resume from the video: education, experience, one project, skills and one certificate on a single page." width="1028" height="1024" loading="lazy" />
   </section>
 
@@ -44,7 +48,7 @@ const steps = [
 </HandoutPage>
 
 <style>
-  .dl { margin-top: 1.3rem; }
+  .dl { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.3rem; }
   .pic { display: block; width: 100%; max-width: 34rem; height: auto; margin-top: 1.5rem; border: 1px solid var(--ink-16); border-radius: 6px; }
   .steps { display: grid; gap: 0.8rem; margin-top: 1.2rem; padding-left: 1.4rem; max-width: 36rem; }
   .steps li::marker { font-family: var(--font-head); font-weight: 700; }
