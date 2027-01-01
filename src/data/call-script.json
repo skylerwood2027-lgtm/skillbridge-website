@@ -1,0 +1,46 @@
+{
+  "_note": "The page the \"internship when you don't know anybody\" Reel's DM opens (/call, keyword CALL). Same order as the video. Blanks are in [brackets].",
+  "before": [
+    "Write down ten small businesses near you, even if they're not hiring.",
+    "Look at each one's Instagram and write down three things you'd post for them.",
+    "Keep the phone number and your three ideas in front of you when you dial."
+  ],
+  "call": [
+    {
+      "when": "Somebody picks up",
+      "say": "Hi, I'm [your name], a junior at [your school]. Who runs your Instagram over there?",
+      "tip": "Write down the name of whoever picks up, so you can ask for them next time."
+    },
+    {
+      "when": "You get the right person",
+      "say": "Hi, I'm [your name], a junior at [your school]. I have three ideas for your Instagram. Can I send them over?",
+      "tip": "Ask for the best email address and read it back to them."
+    },
+    {
+      "when": "They ask for one right now",
+      "say": "Sure. I'd post [your best idea], because [why their customers would like it]."
+    },
+    {
+      "when": "They like the ideas",
+      "say": "I'd love to make them for you. Could I intern with you this spring?",
+      "tip": "You can ask this on the call or after they've read your email. Know which days you're free, because they'll ask."
+    }
+  ],
+  "else": [
+    { "when": "\"Just send an email.\"", "say": "Sure, what's the best address? I'll send it tonight." },
+    { "when": "\"They're not here right now.\"", "say": "When's a good time to call back, and who should I ask for?" },
+    { "when": "\"We're not hiring.\"", "say": "That's okay. Can I still send you the three ideas?" },
+    { "when": "You get the voicemail", "say": "Hi, I'm [your name], a junior at [your school]. I have three ideas for your Instagram. My number is [your number]. Again, that's [your name] at [your number]. Thank you!" }
+  ],
+  "email": {
+    "subject": "Three ideas for your Instagram",
+    "body": [
+      "Hi [their name],",
+      "I'm [your name], the junior from [your school] who called today. Here are my three ideas for your Instagram:",
+      "1. [idea]\n2. [idea]\n3. [idea]",
+      "If you like any of them, I'd love to make the first one for you. Could I intern with you this spring?",
+      "Thank you,\n[your full name]\n[your number]"
+    ]
+  },
+  "back": "Hi, it's [your name] from [your school]. I sent over three ideas for your Instagram last week. Did you get a chance to look at them?"
+}

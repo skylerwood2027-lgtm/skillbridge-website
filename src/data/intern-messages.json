@@ -1,5 +1,5 @@
 {
-  "_note": "The page the internship Reel's DM opens (/intern). Same three tips as the video, in the same order. The first two messages match first-internship-on-the-job-guide.pdf.",
+  "_note": "The page the internship Reel's DM opens (/intern). Same three tips as the video, in the same order. The first message matches first-internship-on-the-job-guide.pdf.",
   "tips": [
     {
       "id": "answer",
@@ -14,10 +14,10 @@
       "id": "idea",
       "jump": "Bring an idea",
       "name": "Bring an idea",
-      "why": "After a meeting I offered to write the summary. Nobody had asked me to.",
+      "why": "Pick something your boss didn't ask for, and keep it small so it's easy to say yes.",
       "messages": [
-        { "text": "Want me to send everyone a summary of the meeting and who's doing what? I can have it out tonight.", "count": "summary" },
-        { "text": "Hey, I think there's a faster way to do this. Can I try it on a few and show you?", "count": "faster" }
+        { "text": "Hey, I think there's a faster way to do this. Can I try it on a few and show you?", "count": "faster" },
+        { "text": "I had an idea for [what you're working on]. Can I show you a quick version on Friday?", "count": "quick-version" }
       ]
     },
     {

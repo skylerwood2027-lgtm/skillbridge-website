@@ -2,6 +2,36 @@
   "_note": "The 'Free certificates for every career' Reel series. Each career's three links are the ones its DM sends, checked when that Reel was made. Add a career before its Reel posts (the DM button opens its section) and add \"reel\" once it's up; /certs and the homepage Reel cards read this file.",
   "careers": [
     {
+      "id": "aviation",
+      "part": 11,
+      "name": "Aviation",
+      "for": "Want to be a pilot, an air traffic controller or fix planes?",
+      "courses": [
+        {
+          "title": "Recreational drone safety test (TRUST)",
+          "by": "FAA, run by Pilot Institute",
+          "facts": "About 30 minutes · certificate at the end · any age",
+          "what": "The rules for flying a drone for fun. You need it by law, even if the drone was a gift.",
+          "url": "https://trust.pilotinstitute.com/"
+        },
+        {
+          "title": "Say It Right: Mastering Radio Communications",
+          "by": "AOPA Air Safety Institute",
+          "facts": "40 minutes · completion certificate · 13+",
+          "what": "How pilots talk to the tower and how to call for help.",
+          "url": "https://www.aopa.org/training-and-safety/online-learning/online-courses/say-it-right"
+        },
+        {
+          "title": "Engineering job simulation",
+          "by": "British Airways, on Forage",
+          "facts": "2 to 3 hours · certificate at the end · 16+",
+          "what": "You read a plane's error reports, figure out what's broken and plan the repair.",
+          "url": "https://www.theforage.com/simulations/british-airways/engineering-y2tt"
+        }
+      ],
+      "note": "Save your drone certificate as soon as you get it. The test sites don't keep a copy, so if you lose it you have to take the test again. For Say It Right, make the free AOPA account and skip the free trial, which asks for a credit card."
+    },
+    {
       "id": "science",
       "part": 10,
       "name": "Science",

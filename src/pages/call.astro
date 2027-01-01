@@ -1,0 +1,85 @@
+---
+// The phone call from the "internship when you don't know anybody" Reel. The DM for CALL opens this.
+import HandoutPage from '../layouts/HandoutPage.astro';
+import CopyButton from '../components/CopyButton.astro';
+import siteConfig from '../config.json';
+import data from '../data/call-script.json';
+
+const lines = (l: { when: string; say: string }[]) => l.map((x) => `${x.when}:\n${x.say}`).join('\n\n');
+const wholeCall = [lines(data.call), 'IF THEY SAY SOMETHING ELSE', lines(data.else), `Call back in a week:\n${data.back}`].join('\n\n');
+const email = `Subject: ${data.email.subject}\n\n${data.email.body.join('\n\n')}`;
+---
+
+<HandoutPage
+  title="The internship call, word for word — SkillBridge"
+  description="What to say when you call a small business for a high school internship, what to say if they turn you down, and the email to send that night."
+  jump={[
+    { id: 'before', label: 'Before you call' },
+    { id: 'say', label: 'The call' },
+    { id: 'else', label: 'If they say no' },
+    { id: 'email', label: 'The email' },
+  ]}
+  follow={`Follow ${siteConfig.handle} for more internship help.`}
+  page="call"
+>
+  <Fragment slot="title">The internship call, <i class="serif">word for word</i>.</Fragment>
+  <Fragment slot="lede">
+    Put in your own name, grade and school. I made cold calls at my internship and most of them went nowhere, so get through all ten.
+  </Fragment>
+
+  <section class="hsec" id="before">
+    <h2 class="hsec__name">Before you call</h2>
+    <ol class="prep">{data.before.map((b) => <li>{b}</li>)}</ol>
+    <p class="hsec__note">Don't call right when they open. If it's a restaurant, call between lunch and dinner.</p>
+  </section>
+
+  <section class="hsec" id="say">
+    <h2 class="hsec__name">The call</h2>
+    {data.call.map((c) => (
+      <div class="one">
+        <h3 class="when">{c.when}</h3>
+        <p class="msg">{c.say}</p>
+        {c.tip && <p class="tip">{c.tip}</p>}
+      </div>
+    ))}
+  </section>
+
+  <section class="hsec" id="else">
+    <h2 class="hsec__name">If they say something else</h2>
+    {data.else.map((c) => (
+      <div class="one">
+        <h3 class="when">{c.when}</h3>
+        <p class="msg">{c.say}</p>
+      </div>
+    ))}
+    <CopyButton text={wholeCall} label="Copy the whole call" count="call:script" />
+  </section>
+
+  <section class="hsec" id="email">
+    <h2 class="hsec__name">The email you send that night</h2>
+    <p class="msg msg--mail"><b>Subject:</b> {data.email.subject}{'\n\n'}{data.email.body.join('\n\n')}</p>
+    <CopyButton text={email} label="Copy the email" count="call:email" />
+    <div class="one">
+      <h3 class="when">A week later, call back</h3>
+      <p class="msg">{data.back}</p>
+    </div>
+  </section>
+
+  <section class="hsec" id="more">
+    <h2 class="hsec__name">Not into Instagram?</h2>
+    <p class="hsec__why">Use something you can do, like their website, their flyers or their spreadsheets, and ask who runs that instead.</p>
+    <p class="hsec__note">If you're under 18, ask your school office if your state wants a work permit before you start.</p>
+    <a class="sb-btn sb-btn--secondary guide" href="/resources/find-a-high-school-internship.pdf">More ways to find one</a>
+  </section>
+</HandoutPage>
+
+<style>
+  .prep { display: grid; gap: 0.6rem; margin-top: 1rem; padding-left: 1.4rem; max-width: 34rem; }
+  .prep li::marker { font-family: var(--font-head); font-weight: 700; }
+  .one { margin-top: 1.6rem; }
+  .when { font-size: 1.1rem; letter-spacing: -0.01em; }
+  .msg { margin-top: 0.6rem; max-width: 40rem; padding: 1.15rem; background: var(--white); border: 1px solid var(--ink-16); border-radius: 6px; }
+  .msg--mail { margin-top: 1.2rem; white-space: pre-line; }
+  .tip { margin-top: 0.6rem; max-width: 34rem; color: var(--ink-70); }
+  .guide { margin-top: 1.3rem; }
+</style>
